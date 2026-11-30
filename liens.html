@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Liens des supports · PHP orienté objet B1 DEV</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #eceef2; --tile: #ffffff; --ink: #16181d; --muted: #4a5060; --line: #dde1e8;
+  --accent: #2563eb; --accent-ink: #ffffff;
+  --blue: #e8efff; --peach: #ffeede; --code: #f3f5f9; --green: #15803d;
+  --font: "Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.6 var(--font); }
+main { max-width: 900px; margin: 0 auto; padding: 32px 16px 64px; display: grid; gap: 16px; }
+h1 { margin: 0; font-size: 28px; line-height: 1.2; }
+h2 { margin: 0; font-size: 17px; }
+p { margin: 0; color: var(--muted); }
+.tile { background: var(--tile); border-radius: 24px; padding: 20px; display: grid; gap: 12px; min-width: 0; }
+label { font-weight: 700; }
+input {
+  width: 100%; padding: 10px 14px; border: 1px solid var(--line); border-radius: 12px;
+  background: var(--code); color: var(--ink); font: 13px var(--mono);
+}
+.row {
+  display: grid; grid-template-columns: 100px minmax(0, 1fr) auto; gap: 12px; align-items: center;
+  background: var(--blue); border-radius: 16px; padding: 10px 12px;
+}
+.row.formateur { background: var(--peach); }
+.badge { font-size: 12px; font-weight: 800; text-align: center; background: var(--tile); border-radius: 999px; padding: 3px 8px; }
+.url { font: 12.5px/1.5 var(--mono); color: var(--ink); overflow-wrap: anywhere; user-select: all; }
+.actions { display: flex; gap: 8px; }
+button, .btn {
+  border: 1px solid transparent; border-radius: 999px; padding: 7px 16px; cursor: pointer;
+  font: 700 13px var(--font); text-decoration: none; white-space: nowrap;
+}
+button { background: var(--accent); color: var(--accent-ink); }
+button.ok { background: var(--green); }
+.btn { background: var(--tile); color: var(--ink); border-color: var(--line); }
+button:focus-visible, .btn:focus-visible, input:focus-visible, .url:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+.top { justify-self: start; }
+.vide { opacity: .6; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+@media (max-width: 640px) {
+  .row { grid-template-columns: minmax(0, 1fr); }
+  .badge { justify-self: start; }
+}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Liens des supports</h1>
+    <p>PHP orienté objet · B1 DEV</p>
+  </header>
+
+  <section class="tile">
+    <label for="base">Adresse de base du site</label>
+    <input id="base" type="url" spellcheck="false">
+    <p>Modifiez cette adresse si les supports sont hébergés ailleurs : tous les liens se mettent à jour.</p>
+    <button type="button" id="tout" class="top">Copier tous les liens étudiants</button>
+  </section>
+
+  <div id="liste" style="display:grid;gap:16px"></div>
+  <div id="annonce" class="sr" aria-live="polite"></div>
+</main>
+
+<script>
+// Pour ajouter un support : complétez "etudiants" et/ou "formateur" avec le chemin du fichier.
+const SEANCES = [
+  { n: 1, titre: "Bien démarrer", etudiants: "index.html" },
+  { n: 2, titre: "Classes et objets", etudiants: "seance2/seance-02-classes-objets.html" },
+  { n: 3, titre: "Héritage et interfaces",
+    etudiants: "seance3/seance-03-heritage-interfaces.html",
+    formateur: "seance3/seance-03-heritage-interfaces-formateur.html" },
+  { n: 4, titre: "Composer et exceptions",
+    etudiants: "seance4/seance-04-composer-namespaces.html",
+    formateur: "seance4/seance-04-composer-namespaces-formateur.html" },
+  { n: 5 }, { n: 6 }, { n: 7 }, { n: 8 },
+];
+
+const BASE_PAR_DEFAUT = "https://gabistam.github.io/PHP/";
+const CLE = "liens-php-base";
+
+const champ = document.getElementById("base");
+const liste = document.getElementById("liste");
+const annonce = document.getElementById("annonce");
+
+function lireBase() {
+  try { return localStorage.getItem(CLE) || BASE_PAR_DEFAUT; } catch { return BASE_PAR_DEFAUT; }
+}
+
+function url(chemin) {
+  const base = champ.value.trim() || BASE_PAR_DEFAUT;
+  return base.replace(/\/*$/, "/") + chemin;
+}
+
+function nom(seance) {
+  return "Séance " + seance.n + (seance.titre ? " · " + seance.titre : "");
+}
+
+function el(balise, classe, texte) {
+  const e = document.createElement(balise);
+  if (classe) e.className = classe;
+  if (texte) e.textContent = texte;
+  return e;
+}
+
+async function copier(texte, bouton) {
+  let reussi = false;
+  try {
+    await navigator.clipboard.writeText(texte);
+    reussi = true;
+  } catch {
+    // Repli pour les navigateurs qui refusent l'API presse-papiers
+    const zone = el("textarea");
+    zone.value = texte;
+    document.body.append(zone);
+    zone.select();
+    reussi = document.execCommand("copy");
+    zone.remove();
+    bouton.focus();
+  }
+  bouton.dataset.libelle ||= bouton.textContent;
+  bouton.textContent = reussi ? "Copié ✓" : "Échec : sélectionnez le lien";
+  bouton.classList.toggle("ok", reussi);
+  annonce.textContent = bouton.textContent;
+  clearTimeout(bouton.minuteur);
+  bouton.minuteur = setTimeout(() => {
+    bouton.textContent = bouton.dataset.libelle;
+    bouton.classList.remove("ok");
+    annonce.textContent = "";
+  }, 1600);
+}
+
+function ligne(seance, type, chemin) {
+  const rang = el("div", "row " + type);
+  const adresse = el("a", "url", url(chemin));
+  adresse.href = url(chemin);
+  adresse.target = "_blank";
+  adresse.rel = "noopener";
+
+  const bouton = el("button", "", "Copier");
+  bouton.type = "button";
+  bouton.setAttribute("aria-label", "Copier le lien " + type + " de la séance " + seance.n);
+  bouton.addEventListener("click", () => copier(url(chemin), bouton));
+
+  const apercu = el("a", "btn", "Aperçu");
+  apercu.href = chemin;
+  apercu.target = "_blank";
+  apercu.rel = "noopener";
+
+  const actions = el("div", "actions");
+  actions.append(bouton, apercu);
+  rang.append(el("span", "badge", type === "formateur" ? "Formateur" : "Étudiants"), adresse, actions);
+  return rang;
+}
+
+function afficher() {
+  liste.replaceChildren(...SEANCES.map((seance) => {
+    const bloc = el("section", "tile");
+    bloc.append(el("h2", "", nom(seance)));
+    if (seance.etudiants) bloc.append(ligne(seance, "etudiants", seance.etudiants));
+    if (seance.formateur) bloc.append(ligne(seance, "formateur", seance.formateur));
+    if (!seance.etudiants && !seance.formateur) {
+      bloc.classList.add("vide");
+      bloc.append(el("p", "", "Pas encore de support."));
+    }
+    return bloc;
+  }));
+}
+
+document.getElementById("tout").addEventListener("click", (evenement) => {
+  const texte = SEANCES
+    .filter((seance) => seance.etudiants)
+    .map((seance) => nom(seance) + " : " + url(seance.etudiants))
+    .join("\n");
+  copier(texte, evenement.currentTarget);
+});
+
+champ.value = lireBase();
+champ.addEventListener("input", () => {
+  try { localStorage.setItem(CLE, champ.value.trim()); } catch {}
+  afficher();
+});
+afficher();
+</script>
+</body>
+</html>
