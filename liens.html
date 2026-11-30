@@ -12,7 +12,7 @@
 :root {
   --bg: #eceef2; --tile: #ffffff; --ink: #16181d; --muted: #4a5060; --line: #dde1e8;
   --accent: #2563eb; --accent-ink: #ffffff;
-  --blue: #e8efff; --peach: #ffeede; --code: #f3f5f9; --green: #15803d;
+  --blue: #e8efff; --peach: #ffeede; --green: #15803d;
   --font: "Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
   --mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
   color-scheme: light;
@@ -24,11 +24,6 @@ h1 { margin: 0; font-size: 28px; line-height: 1.2; }
 h2 { margin: 0; font-size: 17px; }
 p { margin: 0; color: var(--muted); }
 .tile { background: var(--tile); border-radius: 24px; padding: 20px; display: grid; gap: 12px; min-width: 0; }
-label { font-weight: 700; }
-input {
-  width: 100%; padding: 10px 14px; border: 1px solid var(--line); border-radius: 12px;
-  background: var(--code); color: var(--ink); font: 13px var(--mono);
-}
 .row {
   display: grid; grid-template-columns: 100px minmax(0, 1fr) auto; gap: 12px; align-items: center;
   background: var(--blue); border-radius: 16px; padding: 10px 12px;
@@ -44,7 +39,7 @@ button, .btn {
 button { background: var(--accent); color: var(--accent-ink); }
 button.ok { background: var(--green); }
 .btn { background: var(--tile); color: var(--ink); border-color: var(--line); }
-button:focus-visible, .btn:focus-visible, input:focus-visible, .url:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+button:focus-visible, .btn:focus-visible, .url:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
 .top { justify-self: start; }
 .vide { opacity: .6; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
@@ -62,9 +57,7 @@ button:focus-visible, .btn:focus-visible, input:focus-visible, .url:focus-visibl
   </header>
 
   <section class="tile">
-    <label for="base">Adresse de base du site</label>
-    <input id="base" type="url" spellcheck="false">
-    <p>Modifiez cette adresse si les supports sont hébergés ailleurs : tous les liens se mettent à jour.</p>
+    <p>Adresses publiées sur GitHub Pages.</p>
     <button type="button" id="tout" class="top">Copier tous les liens étudiants</button>
   </section>
 
@@ -75,8 +68,12 @@ button:focus-visible, .btn:focus-visible, input:focus-visible, .url:focus-visibl
 <script>
 // Pour ajouter un support : complétez "etudiants" et/ou "formateur" avec le chemin du fichier.
 const SEANCES = [
-  { n: 1, titre: "Bien démarrer", etudiants: "index.html" },
-  { n: 2, titre: "Classes et objets", etudiants: "seance2/seance-02-classes-objets.html" },
+  { n: 1, titre: "Bien démarrer",
+    etudiants: "index.html",
+    formateur: "seance1/seance-01-bien-demarrer-formateur.html" },
+  { n: 2, titre: "Classes et objets",
+    etudiants: "seance2/seance-02-classes-objets.html",
+    formateur: "seance2/seance-02-classes-objets-formateur.html" },
   { n: 3, titre: "Héritage et interfaces",
     etudiants: "seance3/seance-03-heritage-interfaces.html",
     formateur: "seance3/seance-03-heritage-interfaces-formateur.html" },
@@ -86,20 +83,14 @@ const SEANCES = [
   { n: 5 }, { n: 6 }, { n: 7 }, { n: 8 },
 ];
 
-const BASE_PAR_DEFAUT = "https://gabistam.github.io/PHP/";
-const CLE = "liens-php-base";
+// Adresse du site publié sur GitHub Pages
+const SITE = "https://gabistam.github.io/PHP/";
 
-const champ = document.getElementById("base");
 const liste = document.getElementById("liste");
 const annonce = document.getElementById("annonce");
 
-function lireBase() {
-  try { return localStorage.getItem(CLE) || BASE_PAR_DEFAUT; } catch { return BASE_PAR_DEFAUT; }
-}
-
 function url(chemin) {
-  const base = champ.value.trim() || BASE_PAR_DEFAUT;
-  return base.replace(/\/*$/, "/") + chemin;
+  return SITE + chemin;
 }
 
 function nom(seance) {
@@ -152,13 +143,13 @@ function ligne(seance, type, chemin) {
   bouton.setAttribute("aria-label", "Copier le lien " + type + " de la séance " + seance.n);
   bouton.addEventListener("click", () => copier(url(chemin), bouton));
 
-  const apercu = el("a", "btn", "Aperçu");
-  apercu.href = chemin;
-  apercu.target = "_blank";
-  apercu.rel = "noopener";
+  const ouvrir = el("a", "btn", "Ouvrir");
+  ouvrir.href = url(chemin);
+  ouvrir.target = "_blank";
+  ouvrir.rel = "noopener";
 
   const actions = el("div", "actions");
-  actions.append(bouton, apercu);
+  actions.append(bouton, ouvrir);
   rang.append(el("span", "badge", type === "formateur" ? "Formateur" : "Étudiants"), adresse, actions);
   return rang;
 }
@@ -185,11 +176,6 @@ document.getElementById("tout").addEventListener("click", (evenement) => {
   copier(texte, evenement.currentTarget);
 });
 
-champ.value = lireBase();
-champ.addEventListener("input", () => {
-  try { localStorage.setItem(CLE, champ.value.trim()); } catch {}
-  afficher();
-});
 afficher();
 </script>
 </body>
