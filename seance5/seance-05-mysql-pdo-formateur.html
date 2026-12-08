@@ -2120,11 +2120,11 @@ INSERT INTO emprunteur (nom, email) VALUES
       <div class="tuto-texte"><p>Le mot de passe du compte ne doit jamais être écrit dans le code ni envoyé sur Git. On installe <code>vlucas/phpdotenv</code> (comme en séance 4), on écrit les identifiants dans <code>.env</code> à la racine du projet, et on demande à Git d’ignorer ce fichier.</p></div>
       <p class="file">Terminal</p><pre class="code "><code>$ composer require vlucas/phpdotenv
 …
-Using version ^5.6 for vlucas/phpdotenv</code></pre><p class="file">.env (remplacez le mot de passe par le vôtre)</p><pre class="code "><code data-hl>DB_HOST=127.0.0.1
+Using version ^5.8 for vlucas/phpdotenv</code></pre><p class="file">.env (remplacez le mot de passe par le vôtre)</p><pre class="code "><code data-hl>DB_HOST=127.0.0.1
 DB_NAME=materiotheque
 DB_USER=materio
 DB_PASS=votre-mot-de-passe</code></pre><p class="file">.gitignore</p><pre class="code "><code data-hl>/vendor/
-.env</code></pre><p class="tuto-test"><b>Vérifier :</b> <code>composer.json</code> contient maintenant <code>"vlucas/phpdotenv": "^5.6"</code> dans <code>require</code>.</p>
+.env</code></pre><p class="tuto-test"><b>Vérifier :</b> <code>composer.json</code> contient maintenant <code>"vlucas/phpdotenv": "^5.8"</code> dans <code>require</code>.</p>
     </article><article class="tile s4 tuto-etape">
       <div class="tile-head"><span class="tuto-num">03</span><div><p class="eyebrow">Étape 3 · Notion 02</p><h3 class="section-title sm">La connexion à la base</h3></div></div>
       <div class="tuto-texte"><p><code>Database</code> est fournie : elle fabrique la connexion PDO à partir du <code>.env</code>, une seule fois pour tout le script. Recopiez-la, puis testez-la avec un petit script qui compte les équipements (formule BONUS de l’aide-mémoire).</p></div>

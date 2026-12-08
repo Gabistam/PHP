@@ -1,0 +1,14 @@
+/* Mise en page simple de la Matériothèque */
+body { font-family: system-ui, sans-serif; max-width: 820px; margin: 40px auto; padding: 0 20px; color: #16181d; background: #eceef2; }
+h1 { margin-bottom: 4px; }
+h2 { margin-top: 32px; }
+.date { color: #5b6270; margin-top: 0; }
+table { width: 100%; border-collapse: collapse; background: #fff; border-radius: 12px; overflow: hidden; }
+th, td { text-align: left; padding: 10px 14px; border-bottom: 1px solid #e3e6eb; }
+th { background: #e8efff; }
+.badge { display: inline-block; padding: 3px 10px; border-radius: 999px; font-size: 14px; font-weight: 600; }
+.disponible, .en_cours { background: #e2f6ea; color: #14532d; }
+.sorti { background: #ffeede; color: #7c2d12; }
+.en_retard { background: #ffe8e6; color: #991b1b; }
+.refus li { background: #fff; padding: 8px 14px; margin-bottom: 6px; border-radius: 10px; list-style: none; }
+.refus { padding: 0; }
