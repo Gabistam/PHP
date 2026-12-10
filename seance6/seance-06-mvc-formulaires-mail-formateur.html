@@ -1231,11 +1231,17 @@ declare(strict_types=1);
 
 // Les réglages du site, au même endroit. Ce fichier est chargé en haut de chaque page.
 
+// Les mails partent vers Mailpit (serveur SMTP de test, interface sur http://localhost:8025)
+ini_set(&#x27;SMTP&#x27;, &#x27;localhost&#x27;);
+ini_set(&#x27;smtp_port&#x27;, &#x27;1025&#x27;);
+
 session_start();   // pour passer le prénom à la page « merci » après la redirection
 
 const CAFE_NOM = &#x27;Le Petit Café&#x27;;
 const CAFE_EMAIL = &#x27;contact@petitcafe.test&#x27;;           // qui reçoit les messages du formulaire
-const CAFE_EXPEDITEUR = &#x27;Le Petit Café &lt;site@petitcafe.test&gt;&#x27;;   // l&#x27;adresse qui ENVOIE les mails du site</code></pre><p class="file">Terminal · Mailpit</p><pre class="code "><code>Installer Mailpit (une seule fois)
+const CAFE_EXPEDITEUR = &#x27;Le Petit Café &lt;site@petitcafe.test&gt;&#x27;;   // l&#x27;adresse qui ENVOIE les mails du site
+
+?&gt;</code></pre><p class="file">Terminal · Mailpit</p><pre class="code "><code>Installer Mailpit (une seule fois)
   Windows : https://github.com/axllent/mailpit/releases → mailpit-windows-amd64.zip,
             dézipper, double-cliquer sur mailpit.exe (une fenêtre noire reste ouverte)
   Mac     : brew install mailpit, puis lancer : mailpit
@@ -1251,7 +1257,72 @@ Lancer PHP en lui indiquant Mailpit (à la place de php -S habituel)
 </article>
 <article class="tile s2">
   <div class="tile-head"><span class="icon-bg t-rose" aria-hidden="true"><svg class="ico" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 2v7.527a2 2 0 0 1-.211.896L4.72 20.55a1 1 0 0 0 .9 1.45h12.76a1 1 0 0 0 .9-1.45l-5.069-10.127A2 2 0 0 1 14 9.527V2"/><path d="M8.5 2h7"/><path d="M7 16h10"/></svg></span><div><p class="eyebrow">Exemple 2</p><h3 class="section-title sm">Le formulaire de contact envoie deux mails</h3></div></div>
-  <p class="file">public/contact.php (la partie PHP, avant le formulaire HTML)</p><pre class="code "><code data-hl>&lt;?php
+  <p class="file">vue/contact.php</p><pre class="code "><code data-hl>&lt;?php
+// Variables reçues :
+//   $sujets  : la liste des sujets [&#x27;valeur&#x27; =&gt; &#x27;Libellé&#x27;]
+//   $saisie  : ce que le visiteur a tapé (vide au premier affichage)
+//   $erreurs : un message par champ refusé, et &#x27;envoi&#x27; si le mail n’est pas parti
+/** @var array&lt;string, string&gt; $sujets */
+/** @var array&lt;string, string&gt; $saisie */
+/** @var array&lt;string, string&gt; $erreurs */
+?&gt;
+&lt;!doctype html&gt;
+&lt;html lang=&quot;fr&quot;&gt;
+
+&lt;head&gt;
+    &lt;meta charset=&quot;utf-8&quot;&gt;
+    &lt;title&gt;Contact – &lt;?= htmlspecialchars(CAFE_NOM) ?&gt;&lt;/title&gt;
+&lt;/head&gt;
+
+&lt;body&gt;
+    &lt;h1&gt;Nous écrire&lt;/h1&gt;
+
+    &lt;?php if (isset($erreurs[&#x27;envoi&#x27;])): ?&gt;
+    &lt;p&gt;&lt;b&gt;&lt;?= htmlspecialchars($erreurs[&#x27;envoi&#x27;]) ?&gt;&lt;/b&gt;&lt;/p&gt;
+    &lt;?php endif; ?&gt;
+
+    &lt;!-- novalidate : on coupe la vérification du navigateur pour tester celle de PHP --&gt;
+    &lt;form method=&quot;post&quot; action=&quot;contact.php&quot; novalidate&gt;
+        &lt;p&gt;
+            &lt;label&gt;Nom
+                &lt;input name=&quot;nom&quot; value=&quot;&lt;?= htmlspecialchars($saisie[&#x27;nom&#x27;]) ?&gt;&quot; maxlength=&quot;60&quot; required&gt;
+            &lt;/label&gt;
+            &lt;?php if (isset($erreurs[&#x27;nom&#x27;])): ?&gt;&lt;br&gt;&lt;small&gt;&lt;?= htmlspecialchars($erreurs[&#x27;nom&#x27;]) ?&gt;&lt;/small&gt;&lt;?php endif; ?&gt;
+        &lt;/p&gt;
+
+        &lt;p&gt;
+            &lt;label&gt;Email
+                &lt;input type=&quot;email&quot; name=&quot;email&quot; value=&quot;&lt;?= htmlspecialchars($saisie[&#x27;email&#x27;]) ?&gt;&quot; required&gt;
+            &lt;/label&gt;
+            &lt;?php if (isset($erreurs[&#x27;email&#x27;])): ?&gt;&lt;br&gt;&lt;small&gt;&lt;?= htmlspecialchars($erreurs[&#x27;email&#x27;]) ?&gt;&lt;/small&gt;&lt;?php endif; ?&gt;
+        &lt;/p&gt;
+
+        &lt;p&gt;
+            &lt;label&gt;Sujet
+                &lt;select name=&quot;sujet&quot;&gt;
+                    &lt;?php foreach ($sujets as $valeur =&gt; $libelle): ?&gt;
+                    &lt;!-- selected : on remet le choix du visiteur quand le formulaire revient --&gt;
+                    &lt;option value=&quot;&lt;?= htmlspecialchars($valeur) ?&gt;&quot; &lt;?= $saisie[&#x27;sujet&#x27;] === $valeur ? &#x27;selected&#x27; : &#x27;&#x27; ?&gt;&gt;
+                        &lt;?= htmlspecialchars($libelle) ?&gt;
+                    &lt;/option&gt;
+                    &lt;?php endforeach; ?&gt;
+                &lt;/select&gt;
+            &lt;/label&gt;
+            &lt;?php if (isset($erreurs[&#x27;sujet&#x27;])): ?&gt;&lt;br&gt;&lt;small&gt;&lt;?= htmlspecialchars($erreurs[&#x27;sujet&#x27;]) ?&gt;&lt;/small&gt;&lt;?php endif; ?&gt;
+        &lt;/p&gt;
+
+        &lt;p&gt;
+            &lt;label&gt;Message&lt;br&gt;
+                &lt;textarea name=&quot;message&quot; rows=&quot;6&quot; cols=&quot;50&quot; required&gt;&lt;?= htmlspecialchars($saisie[&#x27;message&#x27;]) ?&gt;&lt;/textarea&gt;
+            &lt;/label&gt;
+            &lt;?php if (isset($erreurs[&#x27;message&#x27;])): ?&gt;&lt;br&gt;&lt;small&gt;&lt;?= htmlspecialchars($erreurs[&#x27;message&#x27;]) ?&gt;&lt;/small&gt;&lt;?php endif; ?&gt;
+        &lt;/p&gt;
+
+        &lt;button&gt;Envoyer&lt;/button&gt;
+    &lt;/form&gt;
+&lt;/body&gt;
+
+&lt;/html&gt;</code></pre><p class="file">public/contact.php</p><pre class="code "><code data-hl>&lt;?php
 declare(strict_types=1);
 
 // Cette page affiche le formulaire (GET) ET le reçoit (POST).
@@ -1305,7 +1376,11 @@ if ($_SERVER[&#x27;REQUEST_METHOD&#x27;] === &#x27;POST&#x27;) {
         $erreurs[&#x27;envoi&#x27;] = &#x27;Le message n’a pas pu partir. Réessayez dans un instant.&#x27;;
     }
     http_response_code(422);   // la saisie est refusée : le formulaire est réaffiché, rempli
-}</code></pre><p class="file">Résultat · dans Mailpit (http://localhost:8025)</p><pre class="code "><code>De : Le Petit Café &lt;site@petitcafe.test&gt;
+}
+
+// 4. Afficher le formulaire : vide (GET) ou rempli avec les erreurs (POST refusé)
+require __DIR__ . &#x27;/../vue/contact.php&#x27;;
+?&gt;</code></pre><p class="file">Résultat · dans Mailpit (http://localhost:8025)</p><pre class="code "><code>De : Le Petit Café &lt;site@petitcafe.test&gt;
 À  : contact@petitcafe.test           Sujet : Nouveau message : Réservation
 Répondre à : lina@exemple.fr
     Nom : Lina Haddad
