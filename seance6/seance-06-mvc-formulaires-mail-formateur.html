@@ -313,6 +313,9 @@ pre.code.txt-wrap code { white-space: pre-wrap; overflow-wrap: anywhere; }
 .regles { margin: 0; padding: 0; list-style: none; display: grid; gap: 10px; font-size: 14px; counter-reset: r; }
 .regles li { counter-increment: r; padding-left: 34px; position: relative; }
 .regles li::before { content: counter(r); position: absolute; left: 0; top: 0; width: 22px; height: 22px; border-radius: 7px; background: var(--peach); color: var(--f2); font-weight: 800; font-size: 12px; display: grid; place-items: center; }
+/* affichage complet : exercices et tuiles de code en pleine largeur, aucune ligne coupée */
+.tile.s2.exo, .tile.s2:has(pre.code), .tile.exo + aside.tile.s2 { grid-column: 1 / -1; }
+pre.code code { white-space: pre-wrap; overflow-wrap: anywhere; }
 </style>
 </head>
 <body>
@@ -584,17 +587,7 @@ echo &#x27;&lt;h1&gt;Genre : &#x27; . htmlspecialchars($genre) . &#x27;&lt;/h1&g
 foreach ($livres as $l) {                                                      // 7
     echo &#x27;&lt;p&gt;&#x27; . htmlspecialchars($l[&#x27;titre&#x27;]) . &#x27;&lt;/p&gt;&#x27;;                       // 8
 }</code></pre>
-  <div class="corrige-formateur"><p class="label">Corrigé</p><p class="file">Réponses</p><pre class="code on-tint txt-wrap"><code>1 · C   lire la demande ($_GET)        → LivreController::index()
-2 · M   la connexion                    → Database (identifiants dans le .env)
-3 · M   la phrase SQL                   → LivreRepository::findByGenre()
-4 · M   exécuter avec la valeur         → LivreRepository::findByGenre()
-5 · M   lire les lignes                 → LivreRepository::findByGenre()
-6 · V   le titre de la page             → templates/livre/index.php
-7 · V   la boucle d&#x27;affichage           → templates/livre/index.php
-8 · V   une ligne de HTML               → templates/livre/index.php
-
-Le contrôleur ne garde que deux choses :
-$genre = $_GET[&#x27;genre&#x27;] ?? &#x27;roman&#x27;;
+  <div class="corrige-formateur"><p class="label">Corrigé</p><p class="file">Réponses</p><table class="grille"><thead><tr><th>N°</th><th>Couche</th><th>Ce que fait le code</th><th>Où il va</th></tr></thead><tbody><tr><td>1</td><td>C</td><td>lire la demande (<code>$_GET</code>)</td><td><code>LivreController::index()</code></td></tr><tr><td>2</td><td>M</td><td>la connexion</td><td><code>Database</code> (identifiants dans le <code>.env</code>)</td></tr><tr><td>3</td><td>M</td><td>la phrase SQL</td><td><code>LivreRepository::findByGenre()</code></td></tr><tr><td>4</td><td>M</td><td>exécuter avec la valeur</td><td><code>LivreRepository::findByGenre()</code></td></tr><tr><td>5</td><td>M</td><td>lire les lignes</td><td><code>LivreRepository::findByGenre()</code></td></tr><tr><td>6</td><td>V</td><td>le titre de la page</td><td><code>templates/livre/index.php</code></td></tr><tr><td>7</td><td>V</td><td>la boucle d’affichage</td><td><code>templates/livre/index.php</code></td></tr><tr><td>8</td><td>V</td><td>une ligne de HTML</td><td><code>templates/livre/index.php</code></td></tr></tbody></table><p>Le contrôleur ne garde que deux choses :</p><pre class="code on-tint"><code data-hl>$genre = $_GET[&#x27;genre&#x27;] ?? &#x27;roman&#x27;;
 $this-&gt;render(&#x27;livre/index&#x27;, [&#x27;genre&#x27; =&gt; $genre, &#x27;livres&#x27; =&gt; $this-&gt;livres-&gt;findByGenre($genre)]);</code></pre><p class="note">Les lignes 3 à 5 forment une seule méthode de repository, qui renverrait des objets <code>Livre</code> plutôt que des tableaux. Dans la vue, la boucle s’écrirait <code>&lt;?php foreach ($livres as $livre): ?&gt;</code> … <code>&lt;?php endforeach; ?&gt;</code> (notion 04). La page faisait déjà bien une chose : elle échappait les textes avec <code>htmlspecialchars()</code>.</p></div>
 </article>
 <article class="tile s2 exo" data-sec="mvc">
@@ -833,13 +826,7 @@ class ContactController
 3. Quelle est l&#x27;adresse de la fiche de Sophie (id 3) ?
 4. Combien de fichiers le navigateur peut-il ouvrir directement ?
 5. Que se passe-t-il pour un contact qui n&#x27;existe pas (id 99) ?</code></pre>
-  <div class="corrige-formateur"><p class="label">Corrigé</p><p class="file">Réponses</p><pre class="code on-tint txt-wrap"><code>                PHP glissé                              MVC
-1.              public/index.php, en haut               src/ContactRepository.php, findAll()
-2.              inc/entete.php                          le layout (vues/, ou templates/layout.php)
-3.              /contact.php?id=3                       /contacts/3
-4.              2 (index.php, contact.php)              1 (index.php, le front controller)
-5.              contact.php teste false : code 404      find() renvoie null : sans test, erreur fatale ;
-                et « Contact introuvable »              avec un test dans show(), page 404</code></pre><p class="note">Retenez la question 4 : en PHP glissé, chaque fichier de <code>public/</code> est une page accessible ; en MVC, il n’y en a qu’un. C’est pourquoi, dans les deux cas, ce qui ne doit pas être ouvert (connexion, morceaux communs, vues) reste <b>hors de</b> <code>public/</code>.</p></div>
+  <div class="corrige-formateur"><p class="label">Corrigé</p><p class="file">Réponses</p><table class="grille"><thead><tr><th>Question</th><th>PHP glissé</th><th>MVC</th></tr></thead><tbody><tr><td>1</td><td><code>public/index.php</code>, en haut</td><td><code>src/ContactRepository.php</code>, <code>findAll()</code></td></tr><tr><td>2</td><td><code>inc/entete.php</code></td><td>le layout (<code>vues/</code>, ou <code>templates/layout.php</code>)</td></tr><tr><td>3</td><td><code>/contact.php?id=3</code></td><td><code>/contacts/3</code></td></tr><tr><td>4</td><td>2 (<code>index.php</code>, <code>contact.php</code>)</td><td>1 (<code>index.php</code>, le front controller)</td></tr><tr><td>5</td><td><code>contact.php</code> teste <code>false</code> : code 404 et « Contact introuvable »</td><td><code>find()</code> renvoie <code>null</code> : sans test, erreur fatale ; avec un test dans <code>show()</code>, page 404</td></tr></tbody></table><p class="note">Retenez la question 4 : en PHP glissé, chaque fichier de <code>public/</code> est une page accessible ; en MVC, il n’y en a qu’un. C’est pourquoi, dans les deux cas, ce qui ne doit pas être ouvert (connexion, morceaux communs, vues) reste <b>hors de</b> <code>public/</code>.</p></div>
 </article>
 <article class="tile s2 exo" data-sec="structures">
   <div class="tile-head"><span class="icon-bg t-lilac" aria-hidden="true"><svg class="ico" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.17 6.81a1 1 0 0 0-3.99-3.99L3.84 16.17a2 2 0 0 0-.5.83l-1.32 4.35a.5.5 0 0 0 .62.62l4.35-1.32a2 2 0 0 0 .83-.5z"/><path d="m15 5 4 4"/></svg></span><div><p class="eyebrow">Exercice 3</p><h3 class="section-title sm">Une page de plus, dans chaque structure</h3></div>
@@ -903,24 +890,8 @@ f) reste dans public/ : la feuille de style est un fichier statique</code></pre>
     <span class="ctx-fr">Fil rouge</span><span class="niv niv-m">Moyen</span>
     <label class="done"><input type="checkbox" id="done-structures-5" data-done="structures-5"><span>Fait</span></label></div>
   <p>Complétez le tableau pour la Matériothèque, puis justifiez en deux phrases pourquoi elle passe au MVC, alors que le site du café reste en PHP glissé.</p>
-  <p class="label">Code de départ</p><p class="file">Questions</p><pre class="code  txt-wrap"><code>Critère                                    PHP glissé        MVC
-Temps pour écrire la première page            ?                 ?
-Retrouver où est une phrase SQL               ?                 ?
-Ajouter une 10e page sur les équipements      ?                 ?
-Changer le design de toutes les pages         ?                 ?
-Comprendre le projet pour un nouveau venu     ?                 ?
-Adresses lisibles (/equipements/2)            ?                 ?</code></pre>
-  <div class="corrige-formateur"><p class="label">Corrigé</p><p class="file">Réponses</p><pre class="code on-tint txt-wrap"><code>Critère                                    PHP glissé              MVC
-Temps pour écrire la première page            court                   plus long (routeur, layout)
-Retrouver où est une phrase SQL               chercher dans les pages un seul endroit : Repository
-Ajouter une 10e page sur les équipements      recopier du SQL         route + action + vue
-Changer le design de toutes les pages         en-tête commun : facile layout : facile
-Comprendre le projet pour un nouveau venu     facile s&#x27;il est petit   facile s&#x27;il connaît le MVC
-Adresses lisibles (/equipements/2)            non (?id=2)             oui
-
-La Matériothèque a une base, des règles et de nombreuses pages sur les mêmes données :
-le MVC évite les copies et range chaque chose. Le café a trois pages et un formulaire :
-le PHP glissé suffit, le MVC serait plus long sans rien apporter.</code></pre><p class="note">Il n’y a pas de « bonne » structure dans l’absolu : il y a celle qui convient à la taille du projet. En entreprise, la plupart des applications utilisent un framework MVC (Symfony, Laravel) ; les sites vitrines et les petites pages restent souvent en PHP simple, ou dans un CMS.</p></div>
+  <p class="label">Code de départ</p><p class="file">Questions</p><table class="grille"><thead><tr><th>Critère</th><th>PHP glissé</th><th>MVC</th></tr></thead><tbody><tr><td>Temps pour écrire la première page</td><td>?</td><td>?</td></tr><tr><td>Retrouver où est une phrase SQL</td><td>?</td><td>?</td></tr><tr><td>Ajouter une 10e page sur les équipements</td><td>?</td><td>?</td></tr><tr><td>Changer le design de toutes les pages</td><td>?</td><td>?</td></tr><tr><td>Comprendre le projet pour un nouveau venu</td><td>?</td><td>?</td></tr><tr><td>Adresses lisibles (<code>/equipements/2</code>)</td><td>?</td><td>?</td></tr></tbody></table>
+  <div class="corrige-formateur"><p class="label">Corrigé</p><p class="file">Réponses</p><table class="grille"><thead><tr><th>Critère</th><th>PHP glissé</th><th>MVC</th></tr></thead><tbody><tr><td>Temps pour écrire la première page</td><td>court</td><td>plus long (routeur, layout)</td></tr><tr><td>Retrouver où est une phrase SQL</td><td>chercher dans les pages</td><td>un seul endroit : Repository</td></tr><tr><td>Ajouter une 10e page sur les équipements</td><td>recopier du SQL</td><td>route + action + vue</td></tr><tr><td>Changer le design de toutes les pages</td><td>en-tête commun : facile</td><td>layout : facile</td></tr><tr><td>Comprendre le projet pour un nouveau venu</td><td>facile s’il est petit</td><td>facile s’il connaît le MVC</td></tr><tr><td>Adresses lisibles (<code>/equipements/2</code>)</td><td>non (<code>?id=2</code>)</td><td>oui</td></tr></tbody></table><p>La Matériothèque a une base, des règles et de nombreuses pages sur les mêmes données : le MVC évite les copies et range chaque chose. Le café a trois pages et un formulaire : le PHP glissé suffit, le MVC serait plus long sans rien apporter.</p><p class="note">Il n’y a pas de « bonne » structure dans l’absolu : il y a celle qui convient à la taille du projet. En entreprise, la plupart des applications utilisent un framework MVC (Symfony, Laravel) ; les sites vitrines et les petites pages restent souvent en PHP simple, ou dans un CMS.</p></div>
 </article>
 <aside class="tile s4 t-mint">
   <div class="tile-head"><span class="icon-bg t-white" aria-hidden="true"><svg class="ico" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v16a2 2 0 0 0 2 2h16"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></svg></span><h3 class="section-title sm">Bilan de la section</h3></div>

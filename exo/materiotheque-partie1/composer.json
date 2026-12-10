@@ -1,0 +1,11 @@
+{
+    "name": "campus/materiotheque",
+    "description": "Gestion des prêts de matériel du campus",
+    "type": "project",
+    "require": {
+        "php": ">=8.2"
+    },
+    "autoload": {
+        "psr-4": { "App\\": "src/" }
+    }
+}

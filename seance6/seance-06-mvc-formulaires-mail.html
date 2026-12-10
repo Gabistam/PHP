@@ -313,6 +313,9 @@ pre.code.txt-wrap code { white-space: pre-wrap; overflow-wrap: anywhere; }
 .regles { margin: 0; padding: 0; list-style: none; display: grid; gap: 10px; font-size: 14px; counter-reset: r; }
 .regles li { counter-increment: r; padding-left: 34px; position: relative; }
 .regles li::before { content: counter(r); position: absolute; left: 0; top: 0; width: 22px; height: 22px; border-radius: 7px; background: var(--peach); color: var(--f2); font-weight: 800; font-size: 12px; display: grid; place-items: center; }
+/* affichage complet : exercices et tuiles de code en pleine largeur, aucune ligne coupée */
+.tile.s2.exo, .tile.s2:has(pre.code), .tile.exo + aside.tile.s2 { grid-column: 1 / -1; }
+pre.code code { white-space: pre-wrap; overflow-wrap: anywhere; }
 </style>
 </head>
 <body>
@@ -820,13 +823,7 @@ f) la feuille de style style.css</code></pre>
     <span class="ctx-fr">Fil rouge</span><span class="niv niv-m">Moyen</span>
     <label class="done"><input type="checkbox" id="done-structures-5" data-done="structures-5"><span>Fait</span></label></div>
   <p>Complétez le tableau pour la Matériothèque, puis justifiez en deux phrases pourquoi elle passe au MVC, alors que le site du café reste en PHP glissé.</p>
-  <p class="label">Code de départ</p><p class="file">Questions</p><pre class="code  txt-wrap"><code>Critère                                    PHP glissé        MVC
-Temps pour écrire la première page            ?                 ?
-Retrouver où est une phrase SQL               ?                 ?
-Ajouter une 10e page sur les équipements      ?                 ?
-Changer le design de toutes les pages         ?                 ?
-Comprendre le projet pour un nouveau venu     ?                 ?
-Adresses lisibles (/equipements/2)            ?                 ?</code></pre>
+  <p class="label">Code de départ</p><p class="file">Questions</p><table class="grille"><thead><tr><th>Critère</th><th>PHP glissé</th><th>MVC</th></tr></thead><tbody><tr><td>Temps pour écrire la première page</td><td>?</td><td>?</td></tr><tr><td>Retrouver où est une phrase SQL</td><td>?</td><td>?</td></tr><tr><td>Ajouter une 10e page sur les équipements</td><td>?</td><td>?</td></tr><tr><td>Changer le design de toutes les pages</td><td>?</td><td>?</td></tr><tr><td>Comprendre le projet pour un nouveau venu</td><td>?</td><td>?</td></tr><tr><td>Adresses lisibles (<code>/equipements/2</code>)</td><td>?</td><td>?</td></tr></tbody></table>
   
 </article>
 <aside class="tile s4 t-mint">
