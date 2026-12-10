@@ -1144,7 +1144,41 @@ Lancer PHP en lui indiquant Mailpit (à la place de php -S habituel)
 </article>
 <article class="tile s2">
   <div class="tile-head"><span class="icon-bg t-rose" aria-hidden="true"><svg class="ico" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 2v7.527a2 2 0 0 1-.211.896L4.72 20.55a1 1 0 0 0 .9 1.45h12.76a1 1 0 0 0 .9-1.45l-5.069-10.127A2 2 0 0 1 14 9.527V2"/><path d="M8.5 2h7"/><path d="M7 16h10"/></svg></span><div><p class="eyebrow">Exemple 2</p><h3 class="section-title sm">Le formulaire de contact envoie deux mails</h3></div></div>
-  <p class="file">public/contact.php (extrait : après la validation)</p><pre class="code "><code data-hl>    // 3. Tout est bon : deux mails, puis la redirection vers « merci »
+  <p class="file">public/contact.php (la partie PHP, avant le formulaire HTML)</p><pre class="code "><code data-hl>&lt;?php
+declare(strict_types=1);
+
+// Cette page affiche le formulaire (GET) ET le reçoit (POST).
+require __DIR__ . &#x27;/../inc/config.php&#x27;;
+require __DIR__ . &#x27;/../inc/mail.php&#x27;;
+
+$sujets = [&#x27;reservation&#x27; =&gt; &#x27;Réservation&#x27;, &#x27;privatisation&#x27; =&gt; &#x27;Privatisation&#x27;, &#x27;autre&#x27; =&gt; &#x27;Autre question&#x27;];
+$saisie = [&#x27;nom&#x27; =&gt; &#x27;&#x27;, &#x27;email&#x27; =&gt; &#x27;&#x27;, &#x27;sujet&#x27; =&gt; &#x27;reservation&#x27;, &#x27;message&#x27; =&gt; &#x27;&#x27;];   // le formulaire vide
+$erreurs = [];
+
+if ($_SERVER[&#x27;REQUEST_METHOD&#x27;] === &#x27;POST&#x27;) {
+    // 1. Lire ce qui a été envoyé, sans les espaces autour
+    $saisie = [
+        &#x27;nom&#x27; =&gt; trim($_POST[&#x27;nom&#x27;] ?? &#x27;&#x27;),
+        &#x27;email&#x27; =&gt; trim($_POST[&#x27;email&#x27;] ?? &#x27;&#x27;),
+        &#x27;sujet&#x27; =&gt; $_POST[&#x27;sujet&#x27;] ?? &#x27;&#x27;,
+        &#x27;message&#x27; =&gt; trim($_POST[&#x27;message&#x27;] ?? &#x27;&#x27;),
+    ];
+
+    // 2. Vérifier chaque champ : un message d&#x27;erreur par champ refusé
+    if ($saisie[&#x27;nom&#x27;] === &#x27;&#x27; || mb_strlen($saisie[&#x27;nom&#x27;]) &gt; 60) {
+        $erreurs[&#x27;nom&#x27;] = &#x27;Indiquez votre nom (60 caractères au plus)&#x27;;
+    }
+    if (!filter_var($saisie[&#x27;email&#x27;], FILTER_VALIDATE_EMAIL)) {
+        $erreurs[&#x27;email&#x27;] = &#x27;Indiquez une adresse email valide&#x27;;
+    }
+    if (!array_key_exists($saisie[&#x27;sujet&#x27;], $sujets)) {      // seulement une valeur de la liste
+        $erreurs[&#x27;sujet&#x27;] = &#x27;Choisissez un sujet dans la liste&#x27;;
+    }
+    if (mb_strlen($saisie[&#x27;message&#x27;]) &lt; 10 || mb_strlen($saisie[&#x27;message&#x27;]) &gt; 2000) {
+        $erreurs[&#x27;message&#x27;] = &#x27;Écrivez un message de 10 à 2000 caractères&#x27;;
+    }
+
+    // 3. Tout est bon : deux mails, puis la redirection vers « merci »
     if ($erreurs === []) {
         $sujet = $sujets[$saisie[&#x27;sujet&#x27;]];
 
@@ -1163,7 +1197,8 @@ Lancer PHP en lui indiquant Mailpit (à la place de php -S habituel)
         }
         $erreurs[&#x27;envoi&#x27;] = &#x27;Le message n’a pas pu partir. Réessayez dans un instant.&#x27;;
     }
-    http_response_code(422);   // la saisie est refusée : le formulaire est réaffiché, rempli</code></pre><p class="file">Résultat · dans Mailpit (http://localhost:8025)</p><pre class="code "><code>De : Le Petit Café &lt;site@petitcafe.test&gt;
+    http_response_code(422);   // la saisie est refusée : le formulaire est réaffiché, rempli
+}</code></pre><p class="file">Résultat · dans Mailpit (http://localhost:8025)</p><pre class="code "><code>De : Le Petit Café &lt;site@petitcafe.test&gt;
 À  : contact@petitcafe.test           Sujet : Nouveau message : Réservation
 Répondre à : lina@exemple.fr
     Nom : Lina Haddad
