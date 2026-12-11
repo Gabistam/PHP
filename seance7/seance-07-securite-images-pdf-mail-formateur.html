@@ -242,6 +242,8 @@ pre.code.txt-wrap code { white-space: pre-wrap; overflow-wrap: anywhere; }
 .copier.ko { color: var(--f2); background: var(--peach); border-color: #fed7aa; }
 .copie-statut { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 @media print { .copier { display: none; } }
+/* synthèse 1 : le point de reprise, pour qui a fini la séance 6 */
+.tuto-etape .tuto-texte p.tuto-reprise { padding: 12px 16px; border-radius: 16px; background: #e8efff; color: #1e3a8a; }
 .schema-zoom img { max-height: 640px; width: auto; max-width: 100%; margin: 0 auto; }   /* images en portrait */
 .schema-loupe { position: absolute; right: 12px; bottom: 12px; width: 32px; height: 32px; border-radius: 10px; background: #fff; color: #16181d; display: grid; place-items: center; box-shadow: 0 1px 3px rgba(0,0,0,.12); }
 .schema figcaption { margin-top: 8px; font-size: 13px; color: #5b6270; display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
@@ -359,7 +361,7 @@ table.contextes td:nth-child(2), table.contextes td:nth-child(3) { min-width: 21
     <div class="tile s3 hero hero-tile">
       <span class="badge">Séance 7 · B1 DEV · PHP orienté objet</span>
       <h1>Des mini-applications à formulaires&nbsp;: <em>sécurité</em>, images, authentification, mail et PDF</h1>
-      <p class="sub">Une séance de pratique. D’abord les deux réflexes de sécurité de tout formulaire : contre l’XSS et contre le CSRF. Puis quatre nouveautés, chacune présentée par un <b>tutoriel de démo complet</b> (une mini-application à reproduire en copiant le code), puis travaillée en exercices : recevoir une image, créer des comptes et s’y connecter, envoyer un mail en HTML, créer un PDF. Les synthèses : toute la séance dans la Matériothèque, en MVC et sans Composer (recherche, photos, comptes et tableau de bord, mail, PDF), puis une mini-application qui réunit tout.</p>
+      <p class="sub">Une séance de pratique. D’abord les deux réflexes de sécurité de tout formulaire : contre l’XSS et contre le CSRF. Puis quatre nouveautés, chacune présentée par un <b>tutoriel de démo complet</b> (une mini-application à reproduire en copiant le code), puis travaillée en exercices : recevoir une image, créer des comptes et s’y connecter, envoyer un mail en HTML, créer un PDF. Les synthèses : la Matériothèque complète, en MVC et sans Composer, avec toute la séance (recherche, photos, comptes et tableau de bord, mail, PDF), puis une mini-application qui réunit tout.</p>
       <div class="pills">
         <span class="pill b">Version formateur · corrigés inclus</span>
         <span class="pill p">5 notions</span>
@@ -368,7 +370,7 @@ table.contextes td:nth-child(2), table.contextes td:nth-child(3) { min-width: 21
         <span class="pill r">2 synthèses</span>
       </div>
       <div class="pills"><span class="fam-tag f5">f5 · Sécurité</span><span class="fam-tag f2">f2 · Fichiers et documents</span><span class="fam-tag f3">f3 · Mail</span></div>
-      <details class="corrige-toggle data-toggle"><summary><span class="when-closed">Voir le déroulé de la séance</span><span class="when-open">Masquer le déroulé</span></summary><div class="corrige-body"><ol class="programme"><li><span class="etape">01</span><span>Notion 01 : sécurité, XSS et CSRF (schémas, simulateurs, échapper selon l’endroit, vrai ou faux) ; mini-app : sécuriser le livre d’or</span></li><li><span class="etape">02</span><span>Notion 02 : recevoir une image ; démo : les objets trouvés ; mini-app : la galerie photo</span></li><li><span class="etape">03</span><span>Pause</span></li><li><span class="etape">04</span><span>Notion 03 : l’authentification ; démo : l’espace membre du club jeux ; mini-app : changer son mot de passe</span></li><li><span class="etape">05</span><span>Notion 04 : envoyer un mail en HTML ; démo : la commande à emporter, réservée aux membres ; mini-app : la réservation au café</span></li><li><span class="etape">06</span><span>Notion 05 : créer un PDF ; démo : le menu du jour en PDF ; mini-app : l’attestation de présence</span></li><li><span class="etape">07</span><span>Synthèse 1 : la Matériothèque avec toute la séance, sans Composer : recherche, photos, comptes, tableau de bord, mail d’alerte, fiche PDF (tutoriel)</span></li><li><span class="etape">08</span><span>Synthèse 2 : TP inscription à un atelier (photo, badge PDF, mail)</span></li><li><span class="etape">09</span><span>Bilan</span></li></ol></div></details>
+      <details class="corrige-toggle data-toggle"><summary><span class="when-closed">Voir le déroulé de la séance</span><span class="when-open">Masquer le déroulé</span></summary><div class="corrige-body"><ol class="programme"><li><span class="etape">01</span><span>Notion 01 : sécurité, XSS et CSRF (schémas, simulateurs, échapper selon l’endroit, vrai ou faux) ; mini-app : sécuriser le livre d’or</span></li><li><span class="etape">02</span><span>Notion 02 : recevoir une image ; démo : les objets trouvés ; mini-app : la galerie photo</span></li><li><span class="etape">03</span><span>Pause</span></li><li><span class="etape">04</span><span>Notion 03 : l’authentification ; démo : l’espace membre du club jeux ; mini-app : changer son mot de passe</span></li><li><span class="etape">05</span><span>Notion 04 : envoyer un mail en HTML ; démo : la commande à emporter, réservée aux membres ; mini-app : la réservation au café</span></li><li><span class="etape">06</span><span>Notion 05 : créer un PDF ; démo : le menu du jour en PDF ; mini-app : l’attestation de présence</span></li><li><span class="etape">07</span><span>Synthèse 1 : la Matériothèque complète, sans Composer, fichier par fichier : recherche, photos, comptes, tableau de bord, mail d’alerte, fiche PDF (tutoriel ; point de reprise à l’étape 5 pour qui a fini la séance 6)</span></li><li><span class="etape">08</span><span>Synthèse 2 : TP inscription à un atelier (photo, badge PDF, mail)</span></li><li><span class="etape">09</span><span>Bilan</span></li></ol></div></details>
     </div>
     <div class="tile s1 t-mint result">
       <div class="tile-head"><span class="icon-bg t-white" aria-hidden="true"><svg class="ico" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></span><h2 class="section-title sm">Progression</h2></div>
@@ -1896,7 +1898,7 @@ function creerMiniature(string $source, string $cible, int $largeur): void
    si $erreur === &#x27;&#x27; : creerMiniature($_FILES[&#x27;photo&#x27;][&#x27;tmp_name&#x27;], __DIR__ . &#x27;/photos/profil.jpg&#x27;, 200)
    (on part directement du fichier temporaire : pas besoin de rangerImage), puis header(&#x27;Location: /profil.php&#x27;).
 3. L&#x27;affichage : &lt;?php if (is_file(__DIR__ . &#x27;/photos/profil.jpg&#x27;)): ?&gt; &lt;img src=&quot;/photos/profil.jpg?&lt;?= time() ?&gt;&quot;&gt; &lt;?php endif; ?&gt;
-   (?&lt;?= time() ?&gt; : une adresse différente à chaque fois, pour que le navigateur ne garde pas l&#x27;ancienne image)</code></pre><p class="note">C’est exactement ce que fait la Matériothèque dans le tutoriel (synthèse 1, étapes 5 et 6) : une photo nommée d’après l’équipement, réduite par GD directement depuis le fichier temporaire. Le même service y sert ensuite à la photo de profil (étape 12).</p></div>
+   (?&lt;?= time() ?&gt; : une adresse différente à chaque fois, pour que le navigateur ne garde pas l&#x27;ancienne image)</code></pre><p class="note">C’est exactement ce que fait la Matériothèque dans le tutoriel (synthèse 1, étapes 5 et 6) : une photo nommée d’après l’équipement, réduite par GD directement depuis le fichier temporaire. Le même service y sert ensuite à la photo de profil (étape 9).</p></div>
 </article>
 <aside class="tile s2 t-mint">
   <div class="tile-head"><span class="icon-bg t-white" aria-hidden="true"><svg class="ico" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v16a2 2 0 0 0 2 2h16"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></svg></span><h3 class="section-title sm">Bilan de la section</h3></div>
@@ -4529,13 +4531,13 @@ $pdf-&gt;stream($fichier, [&#x27;Attachment&#x27; =&gt; $telecharger]);</code></
   </div>
   <div class="grid">
 <details class="sub" open>
-  <summary><span class="sum-ico t-mint" aria-hidden="true"><svg class="ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><path d="M4 22v-7"/></svg></span>Synthèse 1 · Tutoriel : la Matériothèque, avec toute la séance<span class="chev" aria-hidden="true"></span></summary>
+  <summary><span class="sum-ico t-mint" aria-hidden="true"><svg class="ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><path d="M4 22v-7"/></svg></span>Synthèse 1 · Tutoriel : la Matériothèque complète, avec toute la séance<span class="chev" aria-hidden="true"></span></summary>
   <div class="grid">
     <article class="tile s3 t-lilac exo" data-sec="synthese">
-      <div class="tile-head"><span class="icon-bg t-white" aria-hidden="true"><svg class="ico" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15.39 4.39a1 1 0 0 0 1.68-.474 2.5 2.5 0 1 1 3.014 3.015 1 1 0 0 0-.474 1.68l1.683 1.682a2.414 2.414 0 0 1 0 3.414L19.61 15.39a1 1 0 0 1-1.68-.474 2.5 2.5 0 1 0-3.014 3.015 1 1 0 0 1 .474 1.68l-1.683 1.682a2.414 2.414 0 0 1-3.414 0L8.61 19.61a1 1 0 0 0-1.68.474 2.5 2.5 0 1 1-3.014-3.015 1 1 0 0 0 .474-1.68l-1.683-1.682a2.414 2.414 0 0 1 0-3.414L4.39 8.61a1 1 0 0 1 1.68.474 2.5 2.5 0 1 0 3.014-3.015 1 1 0 0 1-.474-1.68l1.683-1.682a2.414 2.414 0 0 1 3.414 0z"/></svg></span><div><p class="eyebrow">Tutoriel guidé · fil rouge</p><h3 class="section-title">Recherche, photos, comptes et tableau de bord, mail, fiche PDF</h3></div>
+      <div class="tile-head"><span class="icon-bg t-white" aria-hidden="true"><svg class="ico" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15.39 4.39a1 1 0 0 0 1.68-.474 2.5 2.5 0 1 1 3.014 3.015 1 1 0 0 0-.474 1.68l1.683 1.682a2.414 2.414 0 0 1 0 3.414L19.61 15.39a1 1 0 0 1-1.68-.474 2.5 2.5 0 1 0-3.014 3.015 1 1 0 0 1 .474 1.68l-1.683 1.682a2.414 2.414 0 0 1-3.414 0L8.61 19.61a1 1 0 0 0-1.68.474 2.5 2.5 0 1 1-3.014-3.015 1 1 0 0 0 .474-1.68l-1.683-1.682a2.414 2.414 0 0 1 0-3.414L4.39 8.61a1 1 0 0 1 1.68.474 2.5 2.5 0 1 0 3.014-3.015 1 1 0 0 1-.474-1.68l1.683-1.682a2.414 2.414 0 0 1 3.414 0z"/></svg></span><div><p class="eyebrow">Tutoriel guidé · fil rouge</p><h3 class="section-title">Le projet complet : recherche, photos, comptes et tableau de bord, mail, fiche PDF</h3></div>
         <span class="niv niv-f">Tutoriel guidé</span>
         <label class="done"><input type="checkbox" id="done-s7-tuto-formulaires" data-done="s7-tuto-formulaires"><span>Fait</span></label></div>
-      <p>La Matériothèque de la séance 6 avait un seul formulaire, ouvert à tous. Ce tutoriel lui ajoute <b>toute la séance 7</b>, dans l’ordre des notions : une <b>recherche</b> sans faille (formulaire GET), une <b>photo</b> pour chaque équipement, les <b>comptes</b> de l’équipe avec la connexion et l’ajout réservé, un <b>tableau de bord</b> où chacun modifie ses informations et sa <b>photo de profil</b>, un <b>mail d’alerte</b> en HTML quand un compte change, et la <b>fiche PDF</b> de chaque équipement, avec sa photo. Chaque ajout reste rangé selon le MVC, et le tout tourne <b>sans Composer</b> : le projet charge lui-même ses classes. Tout le code a été exécuté, étape par étape.</p>
+      <p>Ce tutoriel construit la Matériothèque <b>complète</b>, depuis un dossier vide, avec <b>toute la séance 7</b> : une <b>recherche</b> sans faille (formulaire GET), une <b>photo</b> pour chaque équipement, les <b>comptes</b> de l’équipe avec la connexion et l’ajout réservé, un <b>tableau de bord</b> où chacun modifie ses informations et sa <b>photo de profil</b>, un <b>mail d’alerte</b> en HTML quand un compte change, et la <b>fiche PDF</b> de chaque équipement. Chaque bloc est un fichier entier, à copier-coller ; le tout est rangé selon le MVC et tourne <b>sans Composer</b>. <b>Point de reprise</b> : si vous êtes allé au bout de la synthèse de la séance 6, commencez à l’étape 5. Tout le code a été exécuté.</p>
     </article>
     <article class="tile s1">
       <div class="tile-head"><span class="icon-bg t-blue" aria-hidden="true"><svg class="ico" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></span><h3 class="section-title sm">Notions mobilisées</h3></div>
@@ -4544,29 +4546,491 @@ $pdf-&gt;stream($fichier, [&#x27;Attachment&#x27; =&gt; $telecharger]);</code></
     </article>
     <article class="tile s2">
       <div class="tile-head"><span class="icon-bg t-peach" aria-hidden="true"><svg class="ico" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 12h11"/><path d="M10 18h11"/><path d="M10 6h11"/><path d="M4 10h2"/><path d="M4 6h1v4"/><path d="M6 18H4c0-1 2-2 2-3s-1-1.5-2-1"/></svg></span><h3 class="section-title sm">Le parcours</h3></div>
-      <ol class="steps"><li>Étape 1 : le point de départ, sans Composer.</li><li>Étapes 2 à 4 : la recherche, sans faille (notion 01).</li><li>Étapes 5 et 6 : la photo des équipements (notion 02).</li><li>Étapes 7 à 9 : les comptes, la connexion, l’ajout réservé (notion 03).</li><li>Étapes 10 à 12 : le tableau de bord : informations et photo de profil.</li><li>Étape 13 : le mail d’alerte (notion 04).</li><li>Étape 14 : la fiche PDF, avec la photo (notion 05).</li><li>Étape 15 : le bilan.</li></ol>
+      <ol class="steps"><li>Étapes 1 à 4 : le socle, la Matériothèque de la séance 6.</li><li>Étape 5 : <b>point de reprise</b> pour qui a fini la séance 6 ; se passer de Composer.</li><li>Étape 6 : la recherche (notion 01).</li><li>Étape 7 : la photo des équipements (notion 02).</li><li>Étape 8 : les comptes et la connexion (notion 03).</li><li>Étape 9 : le tableau de bord, les informations, la photo de profil.</li><li>Étape 10 : le mail d’alerte (notion 04).</li><li>Étape 11 : la fiche PDF (notion 05).</li><li>Étape 12 : l’assemblage, et le site se lance.</li><li>Étapes 13 et 14 : le tour complet, le bilan.</li></ol>
     </article>
     <article class="tile s2">
       <div class="tile-head"><span class="icon-bg t-mint" aria-hidden="true"><svg class="ico" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg></span><h3 class="section-title sm">Ça fonctionne si…</h3></div>
       <ul class="checks crit"><li>Le site tourne sans <code>vendor/</code> ni <code>composer.json</code> : <code>src/autoload.php</code> charge nos classes.</li><li>Les filtres de la recherche se combinent ; aucune saisie n’est collée dans le SQL ; tout texte affiché passe par <code>e()</code>.</li><li>Une photo d’équipement est facultative ; un fichier qui n’est pas une image est refusé (422).</li><li>Sans connexion, l’ajout et le tableau de bord mènent à la connexion ; un échec de connexion donne un seul message.</li><li>Le tableau de bord modifie le prénom, l’adresse (valide, et unique) et la photo de profil ; l’en-tête suit.</li><li>Chaque modification des informations envoie un mail HTML à l’ancienne adresse.</li><li>Le PDF s’ouvre dans le navigateur, avec la photo ; un id inconnu donne la page 404.</li></ul>
       <p class="label">Pour aller plus loin</p>
-      <ul class="checks bon"><li><b>Mot de passe</b> : le changer depuis le tableau de bord (l’actuel, le nouveau, la confirmation), comme l’exercice 2 de la notion 03.</li><li><b>Adresse protégée</b> : demander le mot de passe actuel pour changer d’adresse ; un poste resté ouvert ne suffit plus.</li><li><b>Retirer sa photo</b> : un bouton dans un formulaire POST avec jeton, qui supprime le fichier (<code>unlink()</code>).</li><li><b>Revenir à Composer</b> : un <code>composer.json</code> (rubrique <code>autoload</code> : <code>App\</code> → <code>src/</code>, et <code>helpers.php</code> dans <code>files</code>), <code>composer dump-autoload</code>, puis les deux lignes de l’étape 1 s’échangent dans l’autre sens ; <code>composer require</code> remplace <code>chargerEnv()</code> (phpdotenv) et <code>lib/</code> (Dompdf).</li><li><b>Prêter et rentrer</b> : sur la fiche, un formulaire POST réservé à l’équipe, avec la liste des emprunteurs (<code>EmprunteurRepository</code>, séance 5) et une date de retour ; puis un <b>bon de prêt</b> en PDF, envoyé par mail à l’emprunteur.</li></ul>
+      <ul class="checks bon"><li><b>Mot de passe</b> : le changer depuis le tableau de bord (l’actuel, le nouveau, la confirmation), comme l’exercice 2 de la notion 03.</li><li><b>Adresse protégée</b> : demander le mot de passe actuel pour changer d’adresse ; un poste resté ouvert ne suffit plus.</li><li><b>Retirer sa photo</b> : un bouton dans un formulaire POST avec jeton, qui supprime le fichier (<code>unlink()</code>).</li><li><b>Revenir à Composer</b> : un <code>composer.json</code> (rubrique <code>autoload</code> : <code>App\</code> → <code>src/</code>, et <code>helpers.php</code> dans <code>files</code>), <code>composer dump-autoload</code>, puis <code>vendor/autoload.php</code> remplace <code>src/autoload.php</code> ; <code>composer require</code> remplace <code>chargerEnv()</code> (phpdotenv) et <code>lib/</code> (Dompdf).</li><li><b>Prêter et rentrer</b> : les tables <code>emprunteur</code> et <code>pret</code> sont déjà dans la base. Une entité <code>Emprunteur</code> et son repository (comme en séance 5), puis, sur la fiche, un formulaire POST réservé à l’équipe : la liste des emprunteurs et une date de retour ; enfin un <b>bon de prêt</b> en PDF, envoyé par mail à l’emprunteur.</li></ul>
     </article>
     <article class="tile s4 tuto-etape">
-  <div class="tile-head"><span class="tuto-num">01</span><div><p class="eyebrow">Étape 1</p><h3 class="section-title sm">Le point de départ, sans Composer</h3></div></div>
-  <div class="tuto-texte"><p>On repart de la Matériothèque à la fin du tutoriel de la séance 6 : la liste, la fiche, le formulaire d’ajout avec jeton et validation, rangés selon le MVC. Ce tutoriel lui ajoute <b>toute la séance 7</b>, dans l’ordre des notions : <b>une recherche</b> sans faille (formulaire GET, notion 01) ; <b>une photo</b> pour chaque équipement (notion 02) ; <b>les comptes de l’équipe</b>, la connexion, l’ajout réservé et <b>un tableau de bord</b> où chacun modifie ses informations et sa <b>photo de profil</b> (notions 03 et 02) ; <b>un mail d’alerte</b> en HTML quand un compte change (notion 04) ; <b>la fiche PDF</b> de chaque équipement, avec sa photo (notion 05).</p><p>Et le tout <b>sans Composer</b>, comme les démos de la séance. Dans ce projet, Composer faisait deux choses : <b>charger nos classes</b> (<code>vendor/autoload.php</code>, et <code>helpers.php</code> avec elles) et <b>lire le <code>.env</code></b> (la bibliothèque phpdotenv). Deux lignes de <code>public/index.php</code> en dépendaient ; elles changent, et une dizaine de lignes écrites à la main les remplacent. Le MVC, lui, ne bouge pas : contrôleurs, repositories et vues ne savent pas qui charge leurs classes.</p><p>Copiez le dossier du projet sous un nouveau nom (par exemple <code>materiotheque-s7</code>) ; dans la copie, supprimez <code>vendor/</code>, <code>composer.json</code> et <code>composer.lock</code>, ainsi que les scripts d’essai des séances 4 et 5 (<code>demo.php</code>, <code>test-connexion.php</code>, <code>bin/</code>) : ils ne servent pas au site. Puis lancez Mailpit, et le serveur avec l’option de la notion 04 : le mail de l’étape 13 partira sans rien relancer.</p></div>
-  <p class="file">Le projet, sans Composer</p><pre class="code "><code>materiotheque-s7/
+  <div class="tile-head"><span class="tuto-num">01</span><div><p class="eyebrow">Étape 1</p><h3 class="section-title sm">Le dossier, la base et le .env</h3></div></div>
+  <div class="tuto-texte"><p>Ce tutoriel construit la Matériothèque <b>complète</b>, depuis un dossier vide. Chaque bloc est un <b>fichier entier</b> : copiez-le (bouton « Copier ») dans le fichier dont le chemin est écrit au-dessus. Le projet est rangé selon le MVC et tourne <b>sans Composer</b>. Les étapes 1 à 4 posent le socle, la Matériothèque de la séance 6 : la liste, la fiche, l’ajout avec jeton et validation. Les étapes 5 à 11 ajoutent la séance 7, notion par notion ; l’étape 12 assemble le tout, et le site se lance.</p><p class="tuto-reprise"><b>Point de reprise.</b> Vous êtes allé au bout de la synthèse de la séance 6 ? Les fichiers des étapes 1 à 4 sont déjà chez vous, à l’identique s’ils suivent sa correction (en cas de doute, recopiez-les), ainsi que la base et le <code>.env</code>. <b>Passez directement à l’étape 5</b> : elle explique comment repartir de votre dossier.</p><p>Créez le dossier <code>materiotheque-s7</code> ; l’arborescence ci-dessous donne, pour chaque fichier, l’étape qui le fournit. Importez <code>materiotheque.sql</code> dans phpMyAdmin (onglet SQL) : la base <code>materiotheque</code>, ses quatre équipements, et deux tables pour les prêts, qui serviront dans « Pour aller plus loin ». Le <code>.env</code> garde les accès à la base hors du code : ici, les réglages de WAMP (compte <code>root</code>, sans mot de passe) ; avec MAMP, <code>DB_PASS=root</code>.</p></div>
+  <p class="file">Le projet complet : chaque fichier, et l’étape qui le donne</p><pre class="code "><code>materiotheque-s7/
+├── lib/
+│   └── dompdf/                                 étape 11
 ├── public/
-│   ├── index.php        le front controller : deux lignes changent
-│   └── style.css
+│   ├── avatars/
+│   │   └── defaut.svg                          étape 9
+│   ├── photos/                                 étape 7
+│   ├── index.php                               étape 12
+│   └── style.css                               étape 12
 ├── src/
-│   ├── autoload.php     NOUVEAU : charge nos classes (remplace vendor/autoload.php)
-│   ├── helpers.php      e(), et chargerEnv() qui lit le .env (remplace phpdotenv)
-│   └── Controller/  Core/  Entity/  Enum/  Exception/  Repository/  Service/
+│   ├── Controller/
+│   │   ├── AbstractController.php              étape 12
+│   │   ├── AuthController.php                  étape 8
+│   │   ├── CompteController.php                étape 9
+│   │   ├── EquipementController.php            étape 12
+│   │   └── ErreurController.php                étape 4
+│   ├── Core/
+│   │   ├── Auth.php                            étape 8
+│   │   ├── Csrf.php                            étape 2
+│   │   ├── Database.php                        étape 2
+│   │   └── Router.php                          étape 2
+│   ├── Entity/
+│   │   ├── Empruntable.php                     étape 3
+│   │   ├── Equipement.php                      étape 3
+│   │   ├── Micro.php                           étape 3
+│   │   ├── Ordinateur.php                      étape 3
+│   │   ├── Utilisateur.php                     étape 8
+│   │   └── Videoprojecteur.php                 étape 3
+│   ├── Exception/
+│   │   ├── EquipementIndisponibleException.php   étape 3
+│   │   └── MateriothequeException.php          étape 3
+│   ├── Repository/
+│   │   ├── EquipementRepository.php            étape 6
+│   │   └── UtilisateurRepository.php           étape 8
+│   ├── Service/
+│   │   ├── EnvoiImage.php                      étape 7
+│   │   ├── EnvoiMail.php                       étape 10
+│   │   ├── FabriqueEquipement.php              étape 4
+│   │   └── ValidateurEquipement.php            étape 4
+│   ├── autoload.php                            étape 5
+│   └── helpers.php                             étape 5
 ├── templates/
-├── .env                 inchangé
-└── materiotheque.sql
-                         plus de vendor/, ni de composer.json, ni de composer.lock</code></pre><p class="file">src/autoload.php</p><pre class="code "><code data-hl>&lt;?php
+│   ├── auth/
+│   │   └── connexion.php                       étape 8
+│   ├── compte/
+│   │   └── index.php                           étape 9
+│   ├── equipement/
+│   │   ├── form.php                            étape 7
+│   │   ├── index.php                           étape 6
+│   │   ├── pdf.php                             étape 11
+│   │   └── show.php                            étape 7
+│   ├── erreur/
+│   │   └── 404.php                             étape 4
+│   ├── mail/
+│   │   └── profil-modifie.php                  étape 10
+│   └── layout.php                              étape 12
+├── .env                                        étape 1
+├── .gitignore                                  étape 5
+├── materiotheque-s7.sql                        étape 8
+└── materiotheque.sql                           étape 1</code></pre><p class="file">materiotheque.sql</p><pre class="code "><code>CREATE DATABASE materiotheque CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+USE materiotheque;
+
+CREATE TABLE equipement (
+    id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+    type ENUM(&#x27;ordinateur&#x27;, &#x27;videoprojecteur&#x27;, &#x27;micro&#x27;) NOT NULL,
+    reference VARCHAR(20) NOT NULL UNIQUE,
+    libelle VARCHAR(100) NOT NULL,
+    disponible BOOLEAN NOT NULL DEFAULT TRUE,
+    os VARCHAR(30) NULL,
+    lumens INT UNSIGNED NULL,
+    sans_fil BOOLEAN NULL
+);
+
+CREATE TABLE emprunteur (
+    id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+    nom VARCHAR(100) NOT NULL,
+    email VARCHAR(180) NOT NULL UNIQUE
+);
+
+CREATE TABLE pret (
+    id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+    equipement_id INT UNSIGNED NOT NULL,
+    emprunteur_id INT UNSIGNED NOT NULL,
+    retour_prevu DATE NOT NULL,
+    rendu_le DATE NULL,
+    FOREIGN KEY (equipement_id) REFERENCES equipement (id),
+    FOREIGN KEY (emprunteur_id) REFERENCES emprunteur (id)
+);
+
+INSERT INTO equipement (type, reference, libelle, os, lumens, sans_fil) VALUES
+    (&#x27;ordinateur&#x27;, &#x27;PC-01&#x27;, &#x27;Portable Dell&#x27;, &#x27;Linux&#x27;, NULL, NULL),
+    (&#x27;ordinateur&#x27;, &#x27;PC-02&#x27;, &#x27;MacBook Air&#x27;, &#x27;macOS&#x27;, NULL, NULL),
+    (&#x27;videoprojecteur&#x27;, &#x27;VP-03&#x27;, &#x27;Epson EB&#x27;, NULL, 3300, NULL),
+    (&#x27;micro&#x27;, &#x27;MIC-07&#x27;, &#x27;Shure SM58&#x27;, NULL, NULL, FALSE);
+
+INSERT INTO emprunteur (nom, email) VALUES
+    (&#x27;Léa Martin&#x27;, &#x27;lea.martin@campus.fr&#x27;),
+    (&#x27;Tom Durand&#x27;, &#x27;tom.durand@campus.fr&#x27;);</code></pre><p class="file">.env</p><pre class="code "><code>DB_HOST=127.0.0.1
+DB_NAME=materiotheque
+DB_USER=root
+DB_PASS=</code></pre><p class="tuto-test"><b>Vérifier :</b> dans phpMyAdmin, la base <code>materiotheque</code> et sa table <code>equipement</code> : PC-01, PC-02, VP-03 et MIC-07.</p><div class="tuto-panne"><b>En cas de problème :</b> « Can't create database 'materiotheque'; database exists » : la base existe déjà (séances 4 à 6). Si elle a ses quatre équipements, gardez-la ; sinon, supprimez-la dans phpMyAdmin (onglet Opérations) et recommencez. MySQL sur un autre port (WAMP le place parfois sur 3308) : <code>DB_HOST="127.0.0.1;port=3308"</code>, <b>entre guillemets</b> (le <code>;</code> est expliqué à l’étape 5).</div>
+</article>
+<article class="tile s4 tuto-etape">
+  <div class="tile-head"><span class="tuto-num">02</span><div><p class="eyebrow">Étape 2</p><h3 class="section-title sm">Le cœur : la connexion, le routeur, le jeton</h3></div></div>
+  <div class="tuto-texte">Trois classes techniques, dans <code>src/Core/</code>. <code>Database</code> ouvre <b>une seule</b> connexion PDO, avec les réglages du <code>.env</code>. <code>Router</code> associe « méthode + chemin » à une action de contrôleur ; <code>{id}</code> attrape un nombre dans l’adresse (<code>/equipements/3</code>). <code>Csrf</code> fabrique le jeton à recopier dans chaque formulaire POST, et le vérifie. Chaque classe a son fichier, nommé comme elle, dans le dossier de son <code>namespace</code> (<code>App\Core\Router</code> → <code>src/Core/Router.php</code>) : c’est ainsi que le chargeur de l’étape 5 la retrouvera.</div>
+  <p class="file">src/Core/Database.php</p><pre class="code "><code data-hl>&lt;?php
+declare(strict_types=1);
+
+namespace App\Core;
+
+use PDO;
+
+class Database
+{
+    // La connexion est gardée ici après sa création (static : une seule pour tout le script)
+    private static ?PDO $pdo = null;
+
+    public static function connexion(): PDO
+    {
+        if (self::$pdo === null) {
+            // L&#x27;adresse est fabriquée à partir du .env : DB_HOST et DB_NAME
+            $dsn = sprintf(&#x27;mysql:host=%s;dbname=%s;charset=utf8mb4&#x27;, $_ENV[&#x27;DB_HOST&#x27;], $_ENV[&#x27;DB_NAME&#x27;]);
+
+            // Le compte et le mot de passe viennent aussi du .env : DB_USER et DB_PASS
+            self::$pdo = new PDO($dsn, $_ENV[&#x27;DB_USER&#x27;], $_ENV[&#x27;DB_PASS&#x27;], [
+                PDO::ATTR_ERRMODE =&gt; PDO::ERRMODE_EXCEPTION,
+                PDO::ATTR_DEFAULT_FETCH_MODE =&gt; PDO::FETCH_ASSOC,
+            ]);
+        }
+        return self::$pdo;   // les appels suivants réutilisent la même connexion
+    }
+}</code></pre><p class="file">src/Core/Router.php</p><pre class="code "><code data-hl>&lt;?php
+declare(strict_types=1);
+
+namespace App\Core;
+
+class Router
+{
+    // Toutes les routes, rangées par méthode HTTP :
+    // [&#x27;GET&#x27; =&gt; [&#x27;/equipements&#x27; =&gt; [EquipementController::class, &#x27;index&#x27;], …], &#x27;POST&#x27; =&gt; […]]
+    private array $routes = [];
+
+    // Enregistrer une route GET : afficher une page
+    public function get(string $chemin, array $action): void
+    {
+        $this-&gt;routes[&#x27;GET&#x27;][$chemin] = $action;
+    }
+
+    // Enregistrer une route POST : recevoir un formulaire (séance 7)
+    public function post(string $chemin, array $action): void
+    {
+        $this-&gt;routes[&#x27;POST&#x27;][$chemin] = $action;
+    }
+
+    /**
+     * Chercher la route qui correspond à la requête et appeler la bonne méthode du bon contrôleur.
+     * $fabrique : une fonction qui sait créer un contrôleur à partir du nom de sa classe.
+     * Renvoie true si une route a répondu, false sinon (le front controller affichera alors une 404).
+     */
+    public function dispatch(string $methode, string $uri, callable $fabrique): bool
+    {
+        // 1. Garder seulement le chemin : « /equipements?tri=libelle » devient « /equipements »
+        $chemin = parse_url($uri, PHP_URL_PATH);
+
+        // 2. Essayer, une par une, les routes de cette méthode (GET ou POST)
+        foreach ($this-&gt;routes[$methode] ?? [] as $modele =&gt; $action) {
+            // {id} veut dire « un nombre » : « /equipements/{id} » devient le motif #^/equipements/(\d+)$#
+            // (\d+ = un ou plusieurs chiffres ; ^ et $ = le chemin entier, pas un morceau)
+            $motif = &#x27;#^&#x27; . str_replace(&#x27;{id}&#x27;, &#x27;(\d+)&#x27;, $modele) . &#x27;$#&#x27;;
+
+            if (preg_match($motif, $chemin, $morceaux)) {
+                // $morceaux[0] = le chemin entier ; $morceaux[1] = le nombre trouvé à la place de {id}
+                $parametres = array_map(&#x27;intval&#x27;, array_slice($morceaux, 1));   // « 12 » devient 12
+
+                [$classe, $methodeControleur] = $action;          // ex. EquipementController::class, &#x27;show&#x27;
+                $controleur = $fabrique($classe);                 // ex. new EquipementController(…)
+                $controleur-&gt;$methodeControleur(...$parametres);  // ex. $controleur-&gt;show(12)
+                return true;
+            }
+        }
+
+        return false;   // 3. aucune route ne correspond
+    }
+}</code></pre><p class="file">src/Core/Csrf.php</p><pre class="code "><code data-hl>&lt;?php
+declare(strict_types=1);
+
+namespace App\Core;
+
+// Le jeton anti-CSRF : un secret par visiteur, rangé dans sa session,
+// recopié dans chaque formulaire (champ caché), puis vérifié à la réception.
+class Csrf
+{
+    // Le jeton de ce visiteur ; il est créé la première fois qu&#x27;on en a besoin
+    public static function jeton(): string
+    {
+        if (empty($_SESSION[&#x27;csrf&#x27;])) {
+            $_SESSION[&#x27;csrf&#x27;] = bin2hex(random_bytes(32));   // 64 caractères impossibles à deviner
+        }
+        return $_SESSION[&#x27;csrf&#x27;];
+    }
+
+    // Le jeton reçu avec le formulaire est-il le bon ?
+    public static function verifier(?string $recu): bool
+    {
+        $attendu = $_SESSION[&#x27;csrf&#x27;] ?? &#x27;&#x27;;
+
+        // Refuser si la session n&#x27;a pas de jeton, ou si rien n&#x27;est reçu :
+        // sinon une chaîne vide comparée à une chaîne vide passerait
+        if ($attendu === &#x27;&#x27; || $recu === null || $recu === &#x27;&#x27;) {
+            return false;
+        }
+        return hash_equals($attendu, $recu);   // comparaison prévue pour les secrets
+    }
+}</code></pre><p class="file">Terminal · relire un fichier copié, sans l’exécuter</p><pre class="code "><code>php -l src/Core/Router.php</code></pre><p class="tuto-test"><b>Vérifier :</b> <code>php -l src/Core/Router.php</code> → « No syntax errors detected » : le fichier est complet et bien recopié. Faites de même pour chaque fichier copié. Le site se lance à l’étape 12, quand tous les fichiers sont en place.</p><div class="tuto-panne"><b>En cas de problème :</b> « Parse error … on line 12 » : le copier-coller a coupé le fichier ; recopiez le bloc en entier (le bouton « Copier » le prend tout).</div>
+</article>
+<article class="tile s4 tuto-etape">
+  <div class="tile-head"><span class="tuto-num">03</span><div><p class="eyebrow">Étape 3</p><h3 class="section-title sm">Le modèle : les équipements</h3></div></div>
+  <div class="tuto-texte">Les entités de la séance 5. <code>Equipement</code> est une classe <b>abstraite</b> : on ne crée que ses enfants, <code>Ordinateur</code>, <code>Videoprojecteur</code> et <code>Micro</code>, qui précisent leur type, leur durée de prêt et leurs caractéristiques. L’interface <code>Empruntable</code> fixe ce qu’un objet prêtable sait faire. <code>sortir()</code> refuse un équipement déjà sorti : elle lance une exception de la Matériothèque, une classe à elle, rangée dans <code>src/Exception/</code>.</div>
+  <p class="file">src/Entity/Empruntable.php</p><pre class="code "><code data-hl>&lt;?php
+declare(strict_types=1);
+
+namespace App\Entity;
+
+// Une interface est un contrat : toute classe qui « implements Empruntable »
+// DOIT écrire ces trois méthodes. Elle ne contient aucun code.
+interface Empruntable
+{
+    public function estDisponible(): bool;
+    public function dureeMaxJours(): int;
+    public function decrire(): string;
+}</code></pre><p class="file">src/Entity/Equipement.php</p><pre class="code "><code data-hl>&lt;?php
+declare(strict_types=1);
+
+namespace App\Entity;
+
+use App\Exception\EquipementIndisponibleException;
+use InvalidArgumentException;
+use LogicException;
+
+abstract class Equipement implements Empruntable
+{
+    private ?int $id = null;             // NOUVEAU : le numéro en base, null tant que l&#x27;objet n&#x27;y est pas
+    private bool $disponible = true;
+
+    public function __construct(
+        protected readonly string $reference,
+        protected string $libelle,
+    ) {}
+
+    abstract public function dureeMaxJours(): int;
+    abstract public function type(): string;             // NOUVEAU : la valeur de la colonne type
+    abstract public function caracteristiques(): array;  // NOUVEAU : les colonnes propres à l&#x27;enfant
+
+    public function getId(): ?int { return $this-&gt;id; }  // NOUVEAU
+
+    // NOUVEAU : le repository donne son numéro à l&#x27;objet, une seule fois
+    public function attribuerId(int $id): void
+    {
+        if ($this-&gt;id !== null) {
+            throw new LogicException(&quot;{$this-&gt;reference} a déjà l&#x27;identifiant {$this-&gt;id}&quot;);
+        }
+        $this-&gt;id = $id;
+    }
+
+    // NOUVEAU : changer le libellé, mais jamais pour une chaîne vide (servira en séance 7)
+    public function renommer(string $libelle): void
+    {
+        if (trim($libelle) === &#x27;&#x27;) {
+            throw new InvalidArgumentException(&#x27;Le libellé ne peut pas être vide&#x27;);
+        }
+        $this-&gt;libelle = $libelle;
+    }
+
+    public function getReference(): string { return $this-&gt;reference; }
+    public function getLibelle(): string { return $this-&gt;libelle; }
+    public function estDisponible(): bool { return $this-&gt;disponible; }
+
+    public function decrire(): string
+    {
+        return &quot;{$this-&gt;libelle} ({$this-&gt;reference})&quot;;
+    }
+
+    public function sortir(): void
+    {
+        if (!$this-&gt;disponible) {
+            throw new EquipementIndisponibleException(&quot;{$this-&gt;reference} est déjà sorti&quot;);
+        }
+        $this-&gt;disponible = false;
+    }
+
+    public function rentrer(): void
+    {
+        $this-&gt;disponible = true;
+    }
+}</code></pre><p class="file">src/Entity/Ordinateur.php</p><pre class="code "><code data-hl>&lt;?php
+declare(strict_types=1);
+
+namespace App\Entity;
+
+// extends : Ordinateur hérite de tout ce qu&#x27;a Equipement
+class Ordinateur extends Equipement
+{
+    public function __construct(string $reference, string $libelle, private string $os)
+    {
+        parent::__construct($reference, $libelle);   // le parent range la référence et le libellé
+    }
+
+    public function dureeMaxJours(): int { return 14; }
+    public function type(): string { return &#x27;ordinateur&#x27;; }
+    public function caracteristiques(): array { return [&#x27;os&#x27; =&gt; $this-&gt;os]; }
+
+    // On reprend la description du parent et on ajoute le système
+    public function decrire(): string { return parent::decrire() . &quot; · {$this-&gt;os}&quot;; }
+}</code></pre><p class="file">src/Entity/Videoprojecteur.php</p><pre class="code "><code data-hl>&lt;?php
+declare(strict_types=1);
+
+namespace App\Entity;
+
+class Videoprojecteur extends Equipement
+{
+    public function __construct(string $reference, string $libelle, private int $lumens)
+    {
+        parent::__construct($reference, $libelle);
+    }
+
+    public function dureeMaxJours(): int { return 2; }
+    public function type(): string { return &#x27;videoprojecteur&#x27;; }
+    public function caracteristiques(): array { return [&#x27;lumens&#x27; =&gt; $this-&gt;lumens]; }
+    public function decrire(): string { return parent::decrire() . &quot; · {$this-&gt;lumens} lm&quot;; }
+}</code></pre><p class="file">src/Entity/Micro.php</p><pre class="code "><code data-hl>&lt;?php
+declare(strict_types=1);
+
+namespace App\Entity;
+
+class Micro extends Equipement
+{
+    public function __construct(string $reference, string $libelle, private bool $sansFil)
+    {
+        parent::__construct($reference, $libelle);
+    }
+
+    public function dureeMaxJours(): int { return 3; }
+    public function type(): string { return &#x27;micro&#x27;; }
+    public function caracteristiques(): array { return [&#x27;sans_fil&#x27; =&gt; (int) $this-&gt;sansFil]; }
+    public function estSansFil(): bool { return $this-&gt;sansFil; }
+
+    public function decrire(): string
+    {
+        // L&#x27;opérateur ternaire : condition ? valeur si vrai : valeur si faux
+        return parent::decrire() . &#x27; · &#x27; . ($this-&gt;sansFil ? &#x27;sans fil&#x27; : &#x27;filaire&#x27;);
+    }
+}</code></pre><p class="file">src/Exception/MateriothequeException.php</p><pre class="code "><code data-hl>&lt;?php
+declare(strict_types=1);
+
+namespace App\Exception;
+
+use RuntimeException;
+
+// La « famille » de toutes les erreurs métier de la Matériothèque.
+// abstract : on ne lance jamais cette exception directement, seulement ses enfants.
+// Un seul catch (MateriothequeException $e) attrape tous les enfants.
+abstract class MateriothequeException extends RuntimeException {}</code></pre><p class="file">src/Exception/EquipementIndisponibleException.php</p><pre class="code "><code data-hl>&lt;?php
+declare(strict_types=1);
+
+namespace App\Exception;
+
+// Lancée quand on veut sortir un équipement déjà sorti
+class EquipementIndisponibleException extends MateriothequeException {}</code></pre><p class="tuto-test"><b>Vérifier :</b> chaque fichier copié se relit sans erreur avec <code>php -l</code>. Le site se lance à l’étape 12, quand tous les fichiers sont en place.</p>
+</article>
+<article class="tile s4 tuto-etape">
+  <div class="tile-head"><span class="tuto-num">04</span><div><p class="eyebrow">Étape 4</p><h3 class="section-title sm">L’ajout : validation et fabrique ; la page 404</h3></div></div>
+  <div class="tuto-texte">Deux services de la séance 6, pour le formulaire d’ajout. <code>ValidateurEquipement</code> rend un message par champ refusé (un tableau vide : tout va bien). <code>FabriqueEquipement</code> crée le bon objet selon le type : depuis la saisie du formulaire, ou depuis une ligne de la base. <code>ErreurController</code> affiche la page 404, quand aucune route ne correspond à l’adresse demandée.</div>
+  <p class="file">src/Service/ValidateurEquipement.php</p><pre class="code "><code data-hl>&lt;?php
+declare(strict_types=1);
+
+namespace App\Service;
+
+// Vérifie la saisie du formulaire d&#x27;ajout. Renvoie un message d&#x27;erreur par champ refusé
+// (tableau vide = tout est bon). Le formulaire du navigateur peut être contourné :
+// c&#x27;est ici, sur le serveur, que l&#x27;on décide.
+class ValidateurEquipement
+{
+    public const TYPES = [&#x27;ordinateur&#x27;, &#x27;videoprojecteur&#x27;, &#x27;micro&#x27;];
+
+    public function valider(array $saisie): array
+    {
+        $erreurs = [];
+
+        // Le type : une valeur de la liste, rien d&#x27;autre
+        if (!in_array($saisie[&#x27;type&#x27;], self::TYPES, true)) {
+            $erreurs[&#x27;type&#x27;] = &#x27;Choisissez un type dans la liste&#x27;;
+        }
+
+        // La référence : 2 ou 3 lettres majuscules, un tiret, 2 chiffres (PC-04, MIC-12)
+        // ^ et $ : toute la saisie doit respecter le format, pas seulement un morceau
+        if (!preg_match(&#x27;/^[A-Z]{2,3}-\d{2}$/&#x27;, $saisie[&#x27;reference&#x27;])) {
+            $erreurs[&#x27;reference&#x27;] = &#x27;Format attendu : 2 ou 3 lettres, un tiret, 2 chiffres (ex. PC-04)&#x27;;
+        }
+
+        // Le libellé : obligatoire, 100 caractères au plus (la taille de la colonne)
+        if ($saisie[&#x27;libelle&#x27;] === &#x27;&#x27;) {
+            $erreurs[&#x27;libelle&#x27;] = &#x27;Le libellé est obligatoire&#x27;;
+        } elseif (mb_strlen($saisie[&#x27;libelle&#x27;]) &gt; 100) {
+            $erreurs[&#x27;libelle&#x27;] = &#x27;Le libellé dépasse 100 caractères&#x27;;
+        }
+
+        // Le champ propre à chaque type
+        if ($saisie[&#x27;type&#x27;] === &#x27;ordinateur&#x27; &amp;&amp; $saisie[&#x27;os&#x27;] === &#x27;&#x27;) {
+            $erreurs[&#x27;os&#x27;] = &#x27;Indiquez le système de l’ordinateur&#x27;;
+        }
+        if ($saisie[&#x27;type&#x27;] === &#x27;videoprojecteur&#x27;) {
+            // filter_var renvoie le nombre si la saisie est un entier entre 100 et 20000, sinon false
+            $lumens = filter_var($saisie[&#x27;lumens&#x27;], FILTER_VALIDATE_INT,
+                [&#x27;options&#x27; =&gt; [&#x27;min_range&#x27; =&gt; 100, &#x27;max_range&#x27; =&gt; 20000]]);
+            if ($lumens === false) {
+                $erreurs[&#x27;lumens&#x27;] = &#x27;La luminosité est un nombre entier entre 100 et 20000&#x27;;
+            }
+        }
+
+        return $erreurs;
+    }
+}</code></pre><p class="file">src/Service/FabriqueEquipement.php</p><pre class="code "><code data-hl>&lt;?php
+declare(strict_types=1);
+
+namespace App\Service;
+
+use App\Entity\{Equipement, Micro, Ordinateur, Videoprojecteur};
+
+class FabriqueEquipement
+{
+    // Une ligne de la table equipement devient le bon objet, selon la colonne type
+    public static function depuisLigne(array $l): Equipement
+    {
+        $e = match ($l[&#x27;type&#x27;]) {
+            &#x27;ordinateur&#x27; =&gt; new Ordinateur($l[&#x27;reference&#x27;], $l[&#x27;libelle&#x27;], $l[&#x27;os&#x27;]),
+            &#x27;videoprojecteur&#x27; =&gt; new Videoprojecteur($l[&#x27;reference&#x27;], $l[&#x27;libelle&#x27;], (int) $l[&#x27;lumens&#x27;]),
+            &#x27;micro&#x27; =&gt; new Micro($l[&#x27;reference&#x27;], $l[&#x27;libelle&#x27;], (bool) $l[&#x27;sans_fil&#x27;]),
+        };
+        $e-&gt;attribuerId((int) $l[&#x27;id&#x27;]);   // l&#x27;objet retient son numéro en base
+        if (!$l[&#x27;disponible&#x27;]) {
+            $e-&gt;sortir();                  // un équipement sorti en base est sorti en PHP
+        }
+        return $e;
+    }
+
+    // NOUVEAU : une saisie de formulaire DÉJÀ VALIDÉE devient le bon objet
+    public static function depuisSaisie(array $s): Equipement
+    {
+        return match ($s[&#x27;type&#x27;]) {
+            &#x27;ordinateur&#x27; =&gt; new Ordinateur($s[&#x27;reference&#x27;], $s[&#x27;libelle&#x27;], $s[&#x27;os&#x27;]),
+            &#x27;videoprojecteur&#x27; =&gt; new Videoprojecteur($s[&#x27;reference&#x27;], $s[&#x27;libelle&#x27;], (int) $s[&#x27;lumens&#x27;]),
+            &#x27;micro&#x27; =&gt; new Micro($s[&#x27;reference&#x27;], $s[&#x27;libelle&#x27;], $s[&#x27;sans_fil&#x27;]),
+        };
+    }
+}</code></pre><p class="file">src/Controller/ErreurController.php</p><pre class="code "><code data-hl>&lt;?php
+declare(strict_types=1);
+
+namespace App\Controller;
+
+class ErreurController extends AbstractController
+{
+    // Appelée par le front controller quand aucune route ne correspond
+    public function introuvable(): void
+    {
+        $this-&gt;render(&#x27;erreur/404&#x27;, [&#x27;titre&#x27; =&gt; &#x27;Page introuvable&#x27;], 404);
+    }
+}</code></pre><p class="file">templates/erreur/404.php</p><pre class="code "><code data-hl>&lt;h1&gt;Page introuvable&lt;/h1&gt;
+&lt;p&gt;Cette page n’existe pas, ou plus.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;/equipements&quot;&gt;Retour au parc&lt;/a&gt;&lt;/p&gt;</code></pre><p class="tuto-test"><b>Vérifier :</b> chaque fichier copié se relit sans erreur avec <code>php -l</code>. Le site se lance à l’étape 12, quand tous les fichiers sont en place.</p>
+</article>
+<article class="tile s4 tuto-etape">
+  <div class="tile-head"><span class="tuto-num">05</span><div><p class="eyebrow">Étape 5</p><h3 class="section-title sm">Point de reprise : se passer de Composer</h3></div></div>
+  <div class="tuto-texte"><p class="tuto-reprise"><b>Vous reprenez la séance 6 ?</b> Copiez le dossier de votre projet sous le nom <code>materiotheque-s7</code>. Dans la copie, supprimez <code>vendor/</code>, <code>composer.json</code>, <code>composer.lock</code> et les scripts d’essai des séances 4 et 5 (<code>demo.php</code>, <code>test-connexion.php</code>, <code>bin/</code>), qui chargeaient Composer. Gardez votre <code>.env</code> et votre base. À partir d’ici, chaque fichier est <b>nouveau</b>, ou <b>remplace</b> en entier celui de la séance 6 : c’est écrit à côté de son nom.</p><p>Composer faisait deux choses dans ce projet : <b>charger nos classes</b> et <b>lire le <code>.env</code></b> (avec la bibliothèque phpdotenv). Deux remplaçants, écrits à la main. <code>src/autoload.php</code> confie à PHP, avec <code>spl_autoload_register()</code>, une fonction qui trouve le fichier d’une classe d’après son nom, la première fois qu’on s’en sert : on n’écrit jamais un <code>require</code> par classe. <code>chargerEnv()</code>, dans <code>helpers.php</code>, lit le <code>.env</code> avec <code>parse_ini_file()</code>, comme la démo de la notion 02 ; <code>helpers.php</code> contient aussi les deux fonctions de la photo de profil (étape 9). Le <code>.gitignore</code> ne cite plus <code>vendor/</code>, mais les images envoyées par les utilisateurs.</p></div>
+  <p class="file">src/autoload.php (nouveau)</p><pre class="code "><code data-hl>&lt;?php
 declare(strict_types=1);
 
 // src/autoload.php : remplace vendor/autoload.php. Le projet charge lui-même ses classes, sans Composer.
@@ -4591,7 +5055,7 @@ spl_autoload_register(function (string $classe): void {
 });
 
 // Les fonctions sans classe (e(), chargerEnv()…) : un seul fichier, chargé une fois pour toutes
-require __DIR__ . &#x27;/helpers.php&#x27;;</code></pre><p class="file">src/helpers.php (remplace tout le fichier : chargerEnv() en plus)</p><pre class="code "><code data-hl>&lt;?php
+require __DIR__ . &#x27;/helpers.php&#x27;;</code></pre><p class="file">src/helpers.php (remplace la version de la séance 6)</p><pre class="code "><code data-hl>&lt;?php
 declare(strict_types=1);
 
 // Ce fichier n&#x27;a pas de classe : src/autoload.php le charge à chaque fois (avec Composer, c&#x27;était la rubrique &quot;files&quot;).
@@ -4615,20 +5079,148 @@ function chargerEnv(string $fichier): void
     }
     // += n&#x27;ajoute que les clés absentes : un réglage déjà défini (par le serveur) n&#x27;est pas écrasé
     $_ENV += $reglages;
-}</code></pre><p class="file">public/index.php (le haut : deux lignes changent)</p><pre class="code "><code data-hl>// Sans Composer : notre chargeur de classes (il charge aussi helpers.php)
-require __DIR__ . &#x27;/../src/autoload.php&#x27;;
+}
 
-use App\Controller\{EquipementController, ErreurController};
-use App\Core\{Database, Router};
-use App\Repository\EquipementRepository;
+// Séance 7 : le fichier de la photo de profil d&#x27;un utilisateur, rangé dans public/avatars/
+function cheminAvatar(int $id): string
+{
+    return __DIR__ . &#x27;/../public/avatars/utilisateur-&#x27; . $id . &#x27;.jpg&#x27;;
+}
 
-// 1. Préparer : lire le .env (sans phpdotenv), ouvrir la connexion à la base
-chargerEnv(dirname(__DIR__) . &#x27;/.env&#x27;);</code></pre><p class="file">Terminal · Windows : le site, qui confie ses mails à Mailpit</p><pre class="code "><code>php -d SMTP=localhost -d smtp_port=1025 -S localhost:8000 -t public</code></pre><p class="file">Terminal · Mac et Linux : le site, qui confie ses mails à Mailpit</p><pre class="code "><code>php -d sendmail_path=&quot;$(which mailpit) sendmail&quot; -S localhost:8000 -t public</code></pre><p class="tuto-test"><b>Vérifier :</b> <code>/equipements</code> s’affiche comme avant, la fiche et l’ajout aussi : le site tourne sans <code>vendor/</code>. Pour voir le chargeur au travail, ajoutez provisoirement <code>echo $chemin, '&lt;br&gt;';</code> avant le <code>require</code> : la page liste les fichiers chargés, et seulement ceux dont elle a besoin.</p><div class="tuto-panne"><b>En cas de problème :</b> « Failed opening required '…/vendor/autoload.php' » : une des deux lignes de Composer est restée. « Class "App\…" not found » : le fichier n’est pas là où le nom de la classe l’annonce (majuscules comprises : Mac et Linux y tiennent, Windows non). « Connexion à la base impossible » alors que tout marchait avec Composer : pour <code>parse_ini_file()</code>, <code>;</code> commence un commentaire. <code>DB_HOST=127.0.0.1;port=3308</code> devient <code>127.0.0.1</code> : écrivez la valeur entre guillemets, <code>DB_HOST="127.0.0.1;port=3308"</code>. Et <code>#</code> n’est pas un commentaire pour elle (« syntax error » sur une ligne <code>#</code> avec des parenthèses). Pas de projet de la séance 6 à jour : partez de sa correction (dossier <code>synthese-1-materiotheque-mvc</code> : le <code>.env</code> et la base <code>materiotheque</code>, comme l’explique son <code>README.md</code> ; inutile de lancer <code>composer install</code>).</div>
+// … et son adresse, pour &lt;img src=&quot;…&quot;&gt;. Pas encore de photo : la silhouette par défaut.
+function urlAvatar(int $id): string
+{
+    $fichier = cheminAvatar($id);
+    if (!is_file($fichier)) {
+        return &#x27;/avatars/defaut.svg&#x27;;
+    }
+    // ?v=… : la date de modification du fichier (filemtime). Elle change avec la photo :
+    // le navigateur charge alors la nouvelle au lieu de réafficher l&#x27;ancienne, gardée dans son cache.
+    return &#x27;/avatars/utilisateur-&#x27; . $id . &#x27;.jpg?v=&#x27; . filemtime($fichier);
+}</code></pre><p class="file">.gitignore (remplace la version de la séance 6)</p><pre class="code "><code>.env
+public/photos/*.jpg
+public/avatars/utilisateur-*.jpg</code></pre><p class="tuto-test"><b>Vérifier :</b> chaque fichier copié se relit sans erreur avec <code>php -l</code>. Le site se lance à l’étape 12, quand tous les fichiers sont en place.</p><div class="tuto-panne"><b>En cas de problème :</b> Pour <code>parse_ini_file()</code>, <code>;</code> commence un commentaire : <code>DB_HOST=127.0.0.1;port=3308</code> devient <code>127.0.0.1</code>, et la page affichera « Connexion à la base impossible ». Écrivez <code>DB_HOST="127.0.0.1;port=3308"</code>. Et <code>#</code> n’est pas un commentaire pour elle : une ligne <code># …</code> avec des parenthèses donne « syntax error ». phpdotenv acceptait les deux.</div>
 </article>
 <article class="tile s4 tuto-etape">
-  <div class="tile-head"><span class="tuto-num">02</span><div><p class="eyebrow">Étape 2</p><h3 class="section-title sm">La recherche dans le repository</h3></div></div>
-  <div class="tuto-texte">Une seule méthode reçoit les trois filtres. Elle construit la phrase SQL <b>morceau par morceau</b> : une condition par filtre rempli, réunies par <code>AND</code>. Les valeurs passent toujours par des marqueurs (<code>:texte</code>) : jamais de saisie collée dans le SQL (notion 01). <code>LIKE '%mac%'</code> trouve « mac » n’importe où dans le texte.</div>
-  <p class="file">src/Repository/EquipementRepository.php (ajout, à la fin de la classe)</p><pre class="code "><code data-hl>    /**
+  <div class="tile-head"><span class="tuto-num">06</span><div><p class="eyebrow">Étape 6</p><h3 class="section-title sm">La recherche (notion 01)</h3></div></div>
+  <div class="tuto-texte">Un formulaire de recherche sur la liste du parc : texte, liste, case à cocher. Il ne modifie rien, donc il est en <b>GET</b> : pas de jeton, et l’adresse obtenue se partage (<code>/equipements?texte=mac&amp;type=ordinateur&amp;dispo=1</code>). <code>rechercher()</code>, dans le repository, construit la phrase SQL <b>morceau par morceau</b> : une condition par filtre rempli, réunies par <code>AND</code>. Les valeurs passent toujours par des marqueurs (<code>:texte</code>) : jamais de saisie collée dans le SQL. <code>LIKE '%mac%'</code> trouve « mac » n’importe où. La vue réaffiche chaque filtre (<code>value</code>, <code>selected</code>, <code>checked</code>), et toute saisie passe par <code>e()</code>. L’action qui lit <code>$_GET</code>, <code>index()</code>, est dans <code>EquipementController</code> (étape 12) : une case non cochée n’est pas envoyée (<code>isset()</code>), un type inventé est ignoré.</div>
+  <p class="file">src/Repository/EquipementRepository.php (remplace la version de la séance 6)</p><pre class="code "><code data-hl>&lt;?php
+declare(strict_types=1);
+
+namespace App\Repository;
+
+use App\Entity\Equipement;
+use App\Service\FabriqueEquipement;
+use PDO;
+
+class EquipementRepository
+{
+    // Le Repository range TOUTES les phrases SQL de la table equipement.
+    // Le reste du code ne parle qu&#x27;en objets : findAll() renvoie des Equipement, pas des lignes.
+
+    // Les colonnes autorisées pour le tri (voir findAllTries)
+    private const TRIS = [&#x27;libelle&#x27;, &#x27;reference&#x27;, &#x27;type&#x27;];
+
+    // Le repository reçoit la connexion PDO : il ne la crée pas lui-même
+    public function __construct(private PDO $pdo) {}
+
+    /** Tous les équipements, triés par référence. @return Equipement[] */
+    public function findAll(): array
+    {
+        // Formule 2 : aucune valeur ne vient de l&#x27;extérieur, query() suffit
+        $lignes = $this-&gt;pdo-&gt;query(&#x27;SELECT * FROM equipement ORDER BY reference&#x27;)-&gt;fetchAll();
+
+        // array_map applique la fabrique à chaque ligne : un tableau de lignes devient un tableau d&#x27;objets
+        return array_map(fn(array $l) =&gt; FabriqueEquipement::depuisLigne($l), $lignes);
+    }
+
+    /** Un équipement par son id, ou null. */
+    public function find(int $id): ?Equipement
+    {
+        // Formule 4, en trois temps : préparer la phrase avec un marqueur...
+        $stmt = $this-&gt;pdo-&gt;prepare(&#x27;SELECT * FROM equipement WHERE id = :id&#x27;);
+        // ... l&#x27;exécuter en donnant la valeur du marqueur...
+        $stmt-&gt;execute([&#x27;id&#x27; =&gt; $id]);
+        // ... puis lire la ligne trouvée (false si aucune)
+        $ligne = $stmt-&gt;fetch();
+        return $ligne ? FabriqueEquipement::depuisLigne($ligne) : null;
+    }
+
+    /** Un équipement par sa référence (PC-01…), ou null s&#x27;il n&#x27;existe pas. */
+    public function findByReference(string $reference): ?Equipement
+    {
+        // La même formule 4 que find(), sur la colonne reference
+        $stmt = $this-&gt;pdo-&gt;prepare(&#x27;SELECT * FROM equipement WHERE reference = :reference&#x27;);
+        $stmt-&gt;execute([&#x27;reference&#x27; =&gt; $reference]);
+        $ligne = $stmt-&gt;fetch();
+        return $ligne ? FabriqueEquipement::depuisLigne($ligne) : null;
+    }
+
+    /** Enregistre un nouvel équipement, quel que soit son type. */
+    public function insert(Equipement $e): void
+    {
+        // Formule 5 : un marqueur par colonne ; jamais l&#x27;id, c&#x27;est la base qui le choisit
+        $stmt = $this-&gt;pdo-&gt;prepare(
+            &#x27;INSERT INTO equipement (type, reference, libelle, disponible, os, lumens, sans_fil)
+             VALUES (:type, :reference, :libelle, :disponible, :os, :lumens, :sans_fil)&#x27;
+        );
+        // Les trois colonnes propres aux types sont vides par défaut,
+        // puis caracteristiques() remplit celle de l&#x27;objet (os, lumens ou sans_fil)
+        $valeurs = array_merge(
+            [&#x27;os&#x27; =&gt; null, &#x27;lumens&#x27; =&gt; null, &#x27;sans_fil&#x27; =&gt; null],
+            $e-&gt;caracteristiques(),
+            [
+                &#x27;type&#x27; =&gt; $e-&gt;type(),
+                &#x27;reference&#x27; =&gt; $e-&gt;getReference(),
+                &#x27;libelle&#x27; =&gt; $e-&gt;getLibelle(),
+                &#x27;disponible&#x27; =&gt; (int) $e-&gt;estDisponible(),
+            ],
+        );
+        $stmt-&gt;execute($valeurs);
+        $e-&gt;attribuerId((int) $this-&gt;pdo-&gt;lastInsertId());   // le numéro choisi par la base
+    }
+
+    /** Enregistre le libellé et la disponibilité d&#x27;un équipement déjà en base. */
+    public function update(Equipement $e): void
+    {
+        // Formule 6 : SANS le WHERE, tous les équipements seraient modifiés
+        $stmt = $this-&gt;pdo-&gt;prepare(
+            &#x27;UPDATE equipement SET libelle = :libelle, disponible = :disponible WHERE id = :id&#x27;
+        );
+        $stmt-&gt;execute([
+            &#x27;libelle&#x27; =&gt; $e-&gt;getLibelle(),
+            &#x27;disponible&#x27; =&gt; (int) $e-&gt;estDisponible(),   // true devient 1, false devient 0
+            &#x27;id&#x27; =&gt; $e-&gt;getId(),
+        ]);
+    }
+
+    /** Supprime un équipement ; renvoie true si une ligne a été supprimée. */
+    public function delete(int $id): bool
+    {
+        // Formule 7 : SANS le WHERE, toute la table serait vidée
+        $stmt = $this-&gt;pdo-&gt;prepare(&#x27;DELETE FROM equipement WHERE id = :id&#x27;);
+        $stmt-&gt;execute([&#x27;id&#x27; =&gt; $id]);
+        return $stmt-&gt;rowCount() === 1;
+    }
+
+    /**
+     * Tous les équipements, triés selon le choix de l&#x27;utilisateur (séance 6).
+     * Un nom de colonne ne peut pas passer par un marqueur : on le compare à une liste
+     * de valeurs autorisées (liste blanche). Ainsi, seule une valeur écrite par nous
+     * entre dans la phrase SQL.
+     * @return Equipement[]
+     */
+    public function findAllTries(string $tri = &#x27;libelle&#x27;, string $sens = &#x27;ASC&#x27;): array
+    {
+        if (!in_array($tri, self::TRIS, true)) {
+            $tri = &#x27;libelle&#x27;;
+        }
+        $sens = strtoupper($sens) === &#x27;DESC&#x27; ? &#x27;DESC&#x27; : &#x27;ASC&#x27;;
+        $lignes = $this-&gt;pdo-&gt;query(&quot;SELECT * FROM equipement ORDER BY $tri $sens&quot;)-&gt;fetchAll();
+        return array_map(fn(array $l) =&gt; FabriqueEquipement::depuisLigne($l), $lignes);
+    }
+
+    /**
      * Rechercher avec les filtres du formulaire de la liste (séance 7).
      *   $texte : un morceau de libellé ou de référence (&#x27;&#x27; = pas de filtre)
      *   $type  : &#x27;ordinateur&#x27;, &#x27;videoprojecteur&#x27;, &#x27;micro&#x27; (&#x27;&#x27; = tous les types)
@@ -4663,39 +5255,8 @@ chargerEnv(dirname(__DIR__) . &#x27;/.env&#x27;);</code></pre><p class="file">Te
         $stmt = $this-&gt;pdo-&gt;prepare($sql);
         $stmt-&gt;execute($valeurs);
         return array_map(fn(array $l) =&gt; FabriqueEquipement::depuisLigne($l), $stmt-&gt;fetchAll());
-    }</code></pre><div class="tuto-panne"><b>En cas de problème :</b> « Invalid parameter number » : chaque marqueur ne peut servir qu’une fois, d’où <code>:texte</code> et <code>:texte2</code> pour les deux colonnes.</div>
-</article>
-<article class="tile s4 tuto-etape">
-  <div class="tile-head"><span class="tuto-num">03</span><div><p class="eyebrow">Étape 3</p><h3 class="section-title sm">Le contrôleur lit les filtres</h3></div></div>
-  <div class="tuto-texte">Les filtres arrivent dans l’adresse, donc dans <code>$_GET</code>. Une case non cochée n’est pas envoyée : <code>isset()</code>. Une valeur de liste inventée est ignorée. Le contrôleur donne aussi les filtres à la vue, pour qu’elle garde le formulaire rempli.</div>
-  <p class="file">src/Controller/EquipementController.php · index() (remplace l’ancienne)</p><pre class="code "><code data-hl>    // GET /equipements : la liste du parc, avec le formulaire de recherche (séance 7)
-    public function index(): void
-    {
-        // 1. Lire les filtres dans l&#x27;adresse : /equipements?texte=mac&amp;type=ordinateur&amp;dispo=1
-        $filtres = [
-            &#x27;texte&#x27; =&gt; trim($_GET[&#x27;texte&#x27;] ?? &#x27;&#x27;),
-            &#x27;type&#x27; =&gt; $_GET[&#x27;type&#x27;] ?? &#x27;&#x27;,
-            &#x27;dispo&#x27; =&gt; isset($_GET[&#x27;dispo&#x27;]),          // une case non cochée n&#x27;est pas envoyée
-        ];
-        if (!in_array($filtres[&#x27;type&#x27;], [&#x27;&#x27;, &#x27;ordinateur&#x27;, &#x27;videoprojecteur&#x27;, &#x27;micro&#x27;], true)) {
-            $filtres[&#x27;type&#x27;] = &#x27;&#x27;;                       // une valeur inventée : on l&#x27;ignore
-        }
-
-        // 2. Demander les données au modèle
-        $liste = $this-&gt;equipements-&gt;rechercher($filtres[&#x27;texte&#x27;], $filtres[&#x27;type&#x27;], $filtres[&#x27;dispo&#x27;]);
-
-        // 3. Choisir la vue : elle reçoit aussi les filtres, pour garder le formulaire rempli
-        $this-&gt;render(&#x27;equipement/index&#x27;, [
-            &#x27;titre&#x27; =&gt; &#x27;Le parc&#x27;,
-            &#x27;equipements&#x27; =&gt; $liste,
-            &#x27;filtres&#x27; =&gt; $filtres,
-        ]);
-    }</code></pre>
-</article>
-<article class="tile s4 tuto-etape">
-  <div class="tile-head"><span class="tuto-num">04</span><div><p class="eyebrow">Étape 4</p><h3 class="section-title sm">Le formulaire de recherche dans la vue</h3></div></div>
-  <div class="tuto-texte">Un formulaire <code>method="get"</code> : pas de jeton (il ne modifie rien), et l’adresse obtenue peut être partagée ou mise en favori (<code>/equipements?texte=mac&amp;type=ordinateur&amp;dispo=1</code>). Chaque champ réaffiche la valeur demandée : <code>value</code>, <code>selected</code>, <code>checked</code>, et la saisie passe par <code>e()</code> : un texte piégé s’affiche sans s’exécuter.</div>
-  <p class="file">templates/equipement/index.php (le début : remplacez-le, jusqu’au titre compris)</p><pre class="code "><code data-hl>&lt;?php
+    }
+}</code></pre><p class="file">templates/equipement/index.php (remplace la version de la séance 6)</p><pre class="code "><code data-hl>&lt;?php
 // La liste du parc. Variables reçues du contrôleur : $equipements (des objets Equipement),
 // $filtres (ce qui a été demandé dans le formulaire de recherche)
 ?&gt;
@@ -4713,15 +5274,30 @@ chargerEnv(dirname(__DIR__) . &#x27;/.env&#x27;);</code></pre><p class="file">Te
   &lt;label&gt;&lt;input type=&quot;checkbox&quot; name=&quot;dispo&quot; value=&quot;1&quot; &lt;?= $filtres[&#x27;dispo&#x27;] ? &#x27;checked&#x27; : &#x27;&#x27; ?&gt;&gt; Disponibles seulement&lt;/label&gt;
   &lt;button&gt;Filtrer&lt;/button&gt;
   &lt;a href=&quot;/equipements&quot;&gt;Tout afficher&lt;/a&gt;
-&lt;/form&gt;</code></pre><p class="file">public/style.css (ajout, à la fin)</p><pre class="code "><code data-hl>/* Séance 7 : la recherche et la photo */
-.recherche { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; background: #fff; padding: 14px 16px; border-radius: 12px; margin: 16px 0; }
-.recherche input, .recherche select { font: inherit; padding: 8px 10px; border: 1.5px solid #cbd5e1; border-radius: 8px; }
-.photo { max-width: 100%; border-radius: 12px; margin: 12px 0; }</code></pre><p class="tuto-test"><b>Vérifier :</b> « mac » → PC-02 seul ; « pc » → PC-01 et PC-02 (la référence compte aussi) ; « Micros » → MIC-07, et la liste reste sur « Micros » ; un type inventé dans l’adresse (<code>type=pirate</code>) → la liste complète ; <code>' OR 1=1 --</code> → aucun résultat (les marqueurs protègent) ; <code>&lt;script&gt;</code> → réaffiché comme du texte.</p>
+&lt;/form&gt;
+&lt;p&gt;&lt;?= count($equipements) ?&gt; équipements · &lt;a href=&quot;/equipements/nouveau&quot;&gt;Ajouter un équipement&lt;/a&gt;&lt;/p&gt;
+
+&lt;table&gt;
+  &lt;tr&gt;&lt;th&gt;Référence&lt;/th&gt;&lt;th&gt;Équipement&lt;/th&gt;&lt;th&gt;État&lt;/th&gt;&lt;/tr&gt;
+  &lt;?php foreach ($equipements as $equipement): ?&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;?= e($equipement-&gt;getReference()) ?&gt;&lt;/td&gt;
+      &lt;td&gt;&lt;a href=&quot;/equipements/&lt;?= $equipement-&gt;getId() ?&gt;&quot;&gt;&lt;?= e($equipement-&gt;getLibelle()) ?&gt;&lt;/a&gt;&lt;/td&gt;
+      &lt;td&gt;
+        &lt;?php if ($equipement-&gt;estDisponible()): ?&gt;
+          &lt;span class=&quot;badge disponible&quot;&gt;Disponible&lt;/span&gt;
+        &lt;?php else: ?&gt;
+          &lt;span class=&quot;badge sorti&quot;&gt;Sorti&lt;/span&gt;
+        &lt;?php endif; ?&gt;
+      &lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;?php endforeach; ?&gt;
+&lt;/table&gt;</code></pre><p class="tuto-test"><b>Vérifier :</b> chaque fichier copié se relit sans erreur avec <code>php -l</code>. Le site se lance à l’étape 12, quand tous les fichiers sont en place.</p><div class="tuto-panne"><b>En cas de problème :</b> « Invalid parameter number » : chaque marqueur ne sert qu’une fois, d’où <code>:texte</code> et <code>:texte2</code> pour les deux colonnes.</div>
 </article>
 <article class="tile s4 tuto-etape">
-  <div class="tile-head"><span class="tuto-num">05</span><div><p class="eyebrow">Étape 5</p><h3 class="section-title sm">Un service pour les images</h3></div></div>
-  <div class="tuto-texte">Les vérifications de la notion 02, rangées dans une classe : <code>verifier()</code> renvoie un message ou <code>''</code>, <code>enregistrerMiniature()</code> réduit l’image avec GD. On l’utilise directement depuis le fichier temporaire : pas besoin de garder l’original. Il servira deux fois : pour la photo des équipements (étape 6) et pour la photo de profil (étape 12).</div>
-  <p class="file">src/Service/EnvoiImage.php</p><pre class="code "><code data-hl>&lt;?php
+  <div class="tile-head"><span class="tuto-num">07</span><div><p class="eyebrow">Étape 7</p><h3 class="section-title sm">La photo des équipements (notion 02)</h3></div></div>
+  <div class="tuto-texte">Les vérifications de la notion 02, rangées dans un service. <code>verifier()</code> renvoie un message, ou <code>''</code> si tout va bien : erreur d’envoi, taille, et vrai type du fichier, lu par <code>finfo</code> (pas son nom). <code>enregistrerMiniature()</code> réduit l’image avec GD, directement depuis le fichier temporaire. Le formulaire d’ajout gagne <code>enctype="multipart/form-data"</code> et un champ fichier ; la photo est facultative. Elle est rangée sous le nom <code>equipement-&lt;id&gt;.jpg</code> dans <code>public/photos/</code> : <b>créez ce dossier</b>. Pas besoin de nouvelle colonne : l’id suffit à retrouver la photo. La fiche l’affiche, avec le lien « Fiche PDF » (étape 11). Le même service resservira pour la photo de profil (étape 9).</div>
+  <p class="file">src/Service/EnvoiImage.php (nouveau)</p><pre class="code "><code data-hl>&lt;?php
 declare(strict_types=1);
 
 namespace App\Service;
@@ -4757,68 +5333,58 @@ class EnvoiImage
         $image = imagecreatefromstring(file_get_contents($fichier[&#x27;tmp_name&#x27;]));
         imagejpeg(imagescale($image, $largeur), $cible, 80);   // 80 : la qualité JPEG, sur 100
     }
-}</code></pre>
-</article>
-<article class="tile s4 tuto-etape">
-  <div class="tile-head"><span class="tuto-num">06</span><div><p class="eyebrow">Étape 6</p><h3 class="section-title sm">Le champ photo dans l’ajout</h3></div></div>
-  <div class="tuto-texte">Quatre retouches. Le formulaire : <code>enctype</code> et un <code>input type="file"</code>. <code>store()</code> : la photo est facultative (erreur 4 = aucun fichier, on l’ignore), mais si un fichier arrive, il doit être une vraie image ; elle est rangée après l’insertion, sous le nom <code>equipement-&lt;id&gt;.jpg</code> : pas besoin de nouvelle colonne. <code>show()</code> dit à la vue si la photo existe, et la fiche l’affiche. Créez le dossier <code>public/photos/</code>.</div>
-  <p class="file">templates/equipement/form.php (la balise &lt;form&gt; : remplacez-la)</p><pre class="code "><code data-hl>&lt;!-- enctype : obligatoire dès que le formulaire envoie un fichier --&gt;
-&lt;form method=&quot;post&quot; action=&quot;/equipements&quot; class=&quot;formulaire&quot; enctype=&quot;multipart/form-data&quot;&gt;</code></pre><p class="file">templates/equipement/form.php (le champ photo, juste avant le bouton « Ajouter »)</p><pre class="code "><code data-hl>  &lt;label for=&quot;photo&quot;&gt;Photo (facultative : JPEG, PNG ou WebP, 2 Mo maximum)&lt;/label&gt;
+}</code></pre><p class="file">templates/equipement/form.php (remplace la version de la séance 6)</p><pre class="code "><code data-hl>&lt;?php
+// Le formulaire d&#x27;ajout. Variables : $saisie (ce qui a été tapé ; vide au départ),
+// $erreurs (un message par champ refusé), $csrf (le jeton, donné par render())
+?&gt;
+&lt;p&gt;&lt;a href=&quot;/equipements&quot;&gt;← Retour au parc&lt;/a&gt;&lt;/p&gt;
+&lt;h1&gt;Ajouter un équipement&lt;/h1&gt;
+
+&lt;?php if ($erreurs !== []): ?&gt;
+  &lt;p class=&quot;alerte&quot;&gt;Le formulaire contient des erreurs : corrigez les champs signalés.&lt;/p&gt;
+&lt;?php endif; ?&gt;
+
+&lt;!-- enctype : obligatoire dès que le formulaire envoie un fichier --&gt;
+&lt;form method=&quot;post&quot; action=&quot;/equipements&quot; class=&quot;formulaire&quot; enctype=&quot;multipart/form-data&quot;&gt;
+  &lt;input type=&quot;hidden&quot; name=&quot;csrf&quot; value=&quot;&lt;?= e($csrf) ?&gt;&quot;&gt;
+
+  &lt;label for=&quot;type&quot;&gt;Type&lt;/label&gt;
+  &lt;select id=&quot;type&quot; name=&quot;type&quot;&gt;
+    &lt;option value=&quot;&quot;&gt;Choisir…&lt;/option&gt;
+    &lt;option value=&quot;ordinateur&quot; &lt;?= ($saisie[&#x27;type&#x27;] ?? &#x27;&#x27;) === &#x27;ordinateur&#x27; ? &#x27;selected&#x27; : &#x27;&#x27; ?&gt;&gt;Ordinateur&lt;/option&gt;
+    &lt;option value=&quot;videoprojecteur&quot; &lt;?= ($saisie[&#x27;type&#x27;] ?? &#x27;&#x27;) === &#x27;videoprojecteur&#x27; ? &#x27;selected&#x27; : &#x27;&#x27; ?&gt;&gt;Vidéoprojecteur&lt;/option&gt;
+    &lt;option value=&quot;micro&quot; &lt;?= ($saisie[&#x27;type&#x27;] ?? &#x27;&#x27;) === &#x27;micro&#x27; ? &#x27;selected&#x27; : &#x27;&#x27; ?&gt;&gt;Micro&lt;/option&gt;
+  &lt;/select&gt;
+  &lt;?php if (isset($erreurs[&#x27;type&#x27;])): ?&gt;&lt;p class=&quot;erreur&quot;&gt;&lt;?= e($erreurs[&#x27;type&#x27;]) ?&gt;&lt;/p&gt;&lt;?php endif; ?&gt;
+
+  &lt;label for=&quot;reference&quot;&gt;Référence (ex. PC-04)&lt;/label&gt;
+  &lt;input id=&quot;reference&quot; name=&quot;reference&quot; value=&quot;&lt;?= e($saisie[&#x27;reference&#x27;] ?? &#x27;&#x27;) ?&gt;&quot;&gt;
+  &lt;?php if (isset($erreurs[&#x27;reference&#x27;])): ?&gt;&lt;p class=&quot;erreur&quot;&gt;&lt;?= e($erreurs[&#x27;reference&#x27;]) ?&gt;&lt;/p&gt;&lt;?php endif; ?&gt;
+
+  &lt;label for=&quot;libelle&quot;&gt;Libellé&lt;/label&gt;
+  &lt;input id=&quot;libelle&quot; name=&quot;libelle&quot; value=&quot;&lt;?= e($saisie[&#x27;libelle&#x27;] ?? &#x27;&#x27;) ?&gt;&quot;&gt;
+  &lt;?php if (isset($erreurs[&#x27;libelle&#x27;])): ?&gt;&lt;p class=&quot;erreur&quot;&gt;&lt;?= e($erreurs[&#x27;libelle&#x27;]) ?&gt;&lt;/p&gt;&lt;?php endif; ?&gt;
+
+  &lt;fieldset&gt;
+    &lt;legend&gt;Selon le type, remplissez UN de ces champs&lt;/legend&gt;
+
+    &lt;label for=&quot;os&quot;&gt;Ordinateur : système&lt;/label&gt;
+    &lt;input id=&quot;os&quot; name=&quot;os&quot; value=&quot;&lt;?= e($saisie[&#x27;os&#x27;] ?? &#x27;&#x27;) ?&gt;&quot;&gt;
+    &lt;?php if (isset($erreurs[&#x27;os&#x27;])): ?&gt;&lt;p class=&quot;erreur&quot;&gt;&lt;?= e($erreurs[&#x27;os&#x27;]) ?&gt;&lt;/p&gt;&lt;?php endif; ?&gt;
+
+    &lt;label for=&quot;lumens&quot;&gt;Vidéoprojecteur : luminosité (lumens)&lt;/label&gt;
+    &lt;input id=&quot;lumens&quot; name=&quot;lumens&quot; value=&quot;&lt;?= e($saisie[&#x27;lumens&#x27;] ?? &#x27;&#x27;) ?&gt;&quot;&gt;
+    &lt;?php if (isset($erreurs[&#x27;lumens&#x27;])): ?&gt;&lt;p class=&quot;erreur&quot;&gt;&lt;?= e($erreurs[&#x27;lumens&#x27;]) ?&gt;&lt;/p&gt;&lt;?php endif; ?&gt;
+
+    &lt;label&gt;&lt;input type=&quot;checkbox&quot; name=&quot;sans_fil&quot; &lt;?= !empty($saisie[&#x27;sans_fil&#x27;]) ? &#x27;checked&#x27; : &#x27;&#x27; ?&gt;&gt; Micro : sans fil&lt;/label&gt;
+  &lt;/fieldset&gt;
+
+  &lt;label for=&quot;photo&quot;&gt;Photo (facultative : JPEG, PNG ou WebP, 2 Mo maximum)&lt;/label&gt;
   &lt;input type=&quot;file&quot; id=&quot;photo&quot; name=&quot;photo&quot; accept=&quot;image/jpeg, image/png, image/webp&quot;&gt;
-  &lt;?php if (isset($erreurs[&#x27;photo&#x27;])): ?&gt;&lt;p class=&quot;erreur&quot;&gt;&lt;?= e($erreurs[&#x27;photo&#x27;]) ?&gt;&lt;/p&gt;&lt;?php endif; ?&gt;</code></pre><p class="file">src/Controller/EquipementController.php (en haut : la ligne use App\Service)</p><pre class="code "><code data-hl>use App\Service\{EnvoiImage, FabriqueEquipement, ValidateurEquipement};</code></pre><p class="file">src/Controller/EquipementController.php · store() (remplacez le corps de la méthode, de « // 1. » jusqu’à la fin)</p><pre class="code "><code data-hl>        // 1. Le formulaire vient-il bien de notre site ?
-        $this-&gt;verifierCsrf();
+  &lt;?php if (isset($erreurs[&#x27;photo&#x27;])): ?&gt;&lt;p class=&quot;erreur&quot;&gt;&lt;?= e($erreurs[&#x27;photo&#x27;]) ?&gt;&lt;/p&gt;&lt;?php endif; ?&gt;
 
-        // 2. Lire et nettoyer la saisie
-        $saisie = $this-&gt;lireSaisie();
-
-        // 3. Valider (et vérifier que la référence n&#x27;est pas déjà prise)
-        $erreurs = (new ValidateurEquipement())-&gt;valider($saisie);
-        if (!isset($erreurs[&#x27;reference&#x27;]) &amp;&amp; $this-&gt;equipements-&gt;findByReference($saisie[&#x27;reference&#x27;]) !== null) {
-            $erreurs[&#x27;reference&#x27;] = &#x27;Cette référence existe déjà&#x27;;
-        }
-
-        // 3 bis. La photo (séance 7) : facultative, mais si un fichier est envoyé, il doit être une vraie image
-        $photo = $_FILES[&#x27;photo&#x27;] ?? null;
-        if ($photo !== null &amp;&amp; $photo[&#x27;error&#x27;] === UPLOAD_ERR_NO_FILE) {
-            $photo = null;                               // aucun fichier choisi : rien à vérifier
-        }
-        if ($photo !== null) {
-            $erreurPhoto = (new EnvoiImage())-&gt;verifier($photo);
-            if ($erreurPhoto !== &#x27;&#x27;) {
-                $erreurs[&#x27;photo&#x27;] = $erreurPhoto;
-            }
-        }
-
-        // 4a. Des erreurs : on réaffiche le formulaire, rempli, avec les messages (code 422)
-        if ($erreurs !== []) {
-            $this-&gt;render(&#x27;equipement/form&#x27;, [
-                &#x27;titre&#x27; =&gt; &#x27;Ajouter un équipement&#x27;,
-                &#x27;saisie&#x27; =&gt; $saisie,
-                &#x27;erreurs&#x27; =&gt; $erreurs,
-            ], 422);
-            return;
-        }
-
-        // 4b. Tout est bon : l&#x27;objet, puis la base
-        $equipement = FabriqueEquipement::depuisSaisie($saisie);
-        $this-&gt;equipements-&gt;insert($equipement);
-
-        // 5. La photo : rangée APRÈS l&#x27;insertion, car son nom contient l&#x27;id choisi par la base
-        if ($photo !== null) {
-            (new EnvoiImage())-&gt;enregistrerMiniature($photo, $this-&gt;cheminPhoto($equipement-&gt;getId()), 600);
-        }
-
-        // 6. La redirection (Post/Redirect/Get)
-        $this-&gt;rediriger(&#x27;/equipements/&#x27; . $equipement-&gt;getId(), &#x27;Équipement ajouté&#x27;);
-    }</code></pre><p class="file">src/Controller/EquipementController.php · show() (la fin : la vue reçoit une donnée de plus)</p><pre class="code "><code data-hl>        $this-&gt;render(&#x27;equipement/show&#x27;, [
-            &#x27;titre&#x27; =&gt; $equipement-&gt;getLibelle(),
-            &#x27;equipement&#x27; =&gt; $equipement,
-            &#x27;aUnePhoto&#x27; =&gt; is_file($this-&gt;cheminPhoto($id)),   // séance 7 : true si la photo existe
-        ]);</code></pre><p class="file">src/Controller/EquipementController.php (ajout, juste avant private function introuvable())</p><pre class="code "><code data-hl>    // Où ranger (et retrouver) la photo d&#x27;un équipement (séance 7)
-    private function cheminPhoto(int $id): string
-    {
-        return __DIR__ . &#x27;/../../public/photos/equipement-&#x27; . $id . &#x27;.jpg&#x27;;
-    }</code></pre><p class="file">templates/equipement/show.php (remplace tout le fichier)</p><pre class="code "><code data-hl>&lt;?php
+  &lt;button&gt;Ajouter&lt;/button&gt;
+&lt;/form&gt;</code></pre><p class="file">templates/equipement/show.php (remplace la version de la séance 6)</p><pre class="code "><code data-hl>&lt;?php
 // La fiche d&#x27;un équipement. Variables reçues : $equipement (un objet Equipement), $aUnePhoto (true/false)
 ?&gt;
 &lt;p&gt;&lt;a href=&quot;/equipements&quot;&gt;← Retour au parc&lt;/a&gt;&lt;/p&gt;
@@ -4835,12 +5401,12 @@ class EnvoiImage
   &lt;dt&gt;État&lt;/dt&gt;           &lt;dd&gt;&lt;?= $equipement-&gt;estDisponible() ? &#x27;Disponible&#x27; : &#x27;Sorti&#x27; ?&gt;&lt;/dd&gt;
 &lt;/dl&gt;
 
-&lt;p class=&quot;actions&quot;&gt;&lt;a class=&quot;bouton&quot; href=&quot;/equipements/&lt;?= $equipement-&gt;getId() ?&gt;/pdf&quot;&gt;Fiche PDF&lt;/a&gt;&lt;/p&gt;</code></pre><p class="tuto-test"><b>Vérifier :</b> Ajout sans photo → accepté, la fiche n’a pas d’image. Faux JPEG (un texte renommé en <code>.jpg</code>) → « Formats acceptés : JPEG, PNG ou WebP » (422). Une vraie image → la fiche l’affiche, réduite à 600 px de large. Le lien « Fiche PDF » mène encore à « Page introuvable » : il sert à l’étape 14.</p><div class="tuto-panne"><b>En cas de problème :</b> « Class &quot;App\Controller\EnvoiImage&quot; not found » : la ligne <code>use App\Service\{EnvoiImage, …}</code> n’a pas été modifiée. « failed to open stream » : le dossier <code>public/photos/</code> n’existe pas.</div>
+&lt;p class=&quot;actions&quot;&gt;&lt;a class=&quot;bouton&quot; href=&quot;/equipements/&lt;?= $equipement-&gt;getId() ?&gt;/pdf&quot;&gt;Fiche PDF&lt;/a&gt;&lt;/p&gt;</code></pre><p class="tuto-test"><b>Vérifier :</b> chaque fichier copié se relit sans erreur avec <code>php -l</code>. Le site se lance à l’étape 12, quand tous les fichiers sont en place.</p><div class="tuto-panne"><b>En cas de problème :</b> « failed to open stream » à l’enregistrement : le dossier <code>public/photos/</code> n’existe pas. « Fichier trop lourd » pour une photo de 3 Mo : la limite de PHP est de 2 Mo (<code>upload_max_filesize</code>).</div>
 </article>
 <article class="tile s4 tuto-etape">
-  <div class="tile-head"><span class="tuto-num">07</span><div><p class="eyebrow">Étape 7</p><h3 class="section-title sm">Les comptes de l’équipe : la table, l’entité, le repository</h3></div></div>
-  <div class="tuto-texte">Notion 03, en version courte : pas d’inscription libre, ce sont les comptes de l’équipe de la Matériothèque, créés par l’administrateur. Exécutez <code>materiotheque-s7.sql</code> dans phpMyAdmin (onglet SQL) : il crée la table <code>utilisateur</code> et deux comptes d’essai, Nadia (<code>nadia@campus.fr</code>, mot de passe <code>lampe-boussole-34</code>) et Karim (<code>karim@campus.fr</code>, <code>tulipe-girafe-71</code>). La colonne <code>mot_de_passe</code> range le <b>hachage</b> calculé par <code>password_hash()</code>, jamais le mot de passe. L’entité <code>Utilisateur</code> garde ce hachage pour elle : aucune méthode ne le rend, seule <code>verifierMotDePasse()</code> s’en sert. Le repository range le SQL de la table, comme celui des équipements.</div>
-  <p class="file">materiotheque-s7.sql</p><pre class="code "><code>-- Séance 7 : les comptes de l&#x27;équipe de la Matériothèque.
+  <div class="tile-head"><span class="tuto-num">08</span><div><p class="eyebrow">Étape 8</p><h3 class="section-title sm">Les comptes et la connexion (notion 03)</h3></div></div>
+  <div class="tuto-texte"><p>Notion 03, en version courte : pas d’inscription libre, ce sont les comptes de l’équipe de la Matériothèque, créés par l’administrateur. Exécutez <code>materiotheque-s7.sql</code> dans phpMyAdmin (onglet SQL) : la table <code>utilisateur</code> et deux comptes d’essai, Nadia (<code>nadia@campus.fr</code>, mot de passe <code>lampe-boussole-34</code>) et Karim (<code>karim@campus.fr</code>, <code>tulipe-girafe-71</code>). La colonne <code>mot_de_passe</code> range le <b>hachage</b> calculé par <code>password_hash()</code>, jamais le mot de passe ; l’entité <code>Utilisateur</code> le garde pour elle, seule <code>verifierMotDePasse()</code> s’en sert.</p><p><code>Auth</code> range la session, comme <code>Csrf</code> : <code>connecter()</code> change l’identifiant de session (<code>session_regenerate_id()</code>) puis retient l’id et le prénom ; <code>utilisateur()</code> dit qui est connecté ; <code>deconnecter()</code> vide la session. <code>AuthController</code> : un seul message d’échec, que l’adresse soit inconnue ou le mot de passe faux (422) ; après la connexion, direction le parc ; la déconnexion est un formulaire POST avec jeton, jamais un simple lien. Le contrôleur parent (étape 12) donne <code>$connecte</code> à toutes les vues, et <code>exigerConnexion()</code> réserve l’ajout à l’équipe.</p></div>
+  <p class="file">materiotheque-s7.sql (nouveau)</p><pre class="code "><code>-- Séance 7 : les comptes de l&#x27;équipe de la Matériothèque.
 -- À exécuter une fois, après materiotheque.sql (phpMyAdmin : onglet SQL).
 USE materiotheque;
 
@@ -4856,7 +5422,7 @@ CREATE TABLE utilisateur (
 -- Les hachages ont été calculés avec password_hash() : chacun contient son propre sel.
 INSERT INTO utilisateur (prenom, email, mot_de_passe) VALUES
     (&#x27;Nadia&#x27;, &#x27;nadia@campus.fr&#x27;, &#x27;$2y$12$pU1n9grybjeo5sXsG0fize/KH2iaksdK4uLlfBfweIC5VPgPlAsQu&#x27;),
-    (&#x27;Karim&#x27;, &#x27;karim@campus.fr&#x27;, &#x27;$2y$12$v3E5YFxka92hAoZ2Qm1TIOrdfb.CtumjMVmzRMWqABHaR5k8G2KOS&#x27;);</code></pre><p class="file">src/Entity/Utilisateur.php</p><pre class="code "><code data-hl>&lt;?php
+    (&#x27;Karim&#x27;, &#x27;karim@campus.fr&#x27;, &#x27;$2y$12$v3E5YFxka92hAoZ2Qm1TIOrdfb.CtumjMVmzRMWqABHaR5k8G2KOS&#x27;);</code></pre><p class="file">src/Entity/Utilisateur.php (nouveau)</p><pre class="code "><code data-hl>&lt;?php
 declare(strict_types=1);
 
 namespace App\Entity;
@@ -4898,7 +5464,7 @@ class Utilisateur
         $this-&gt;prenom = $prenom;
         $this-&gt;email = strtolower($email);   // rangée en minuscules, comme celle des emprunteurs
     }
-}</code></pre><p class="file">src/Repository/UtilisateurRepository.php</p><pre class="code "><code data-hl>&lt;?php
+}</code></pre><p class="file">src/Repository/UtilisateurRepository.php (nouveau)</p><pre class="code "><code data-hl>&lt;?php
 declare(strict_types=1);
 
 namespace App\Repository;
@@ -4942,12 +5508,7 @@ class UtilisateurRepository
     {
         return new Utilisateur((int) $ligne[&#x27;id&#x27;], $ligne[&#x27;prenom&#x27;], $ligne[&#x27;email&#x27;], $ligne[&#x27;mot_de_passe&#x27;], $ligne[&#x27;cree_le&#x27;]);
     }
-}</code></pre><p class="tuto-test"><b>Vérifier :</b> dans phpMyAdmin, la table <code>utilisateur</code> contient Nadia et Karim, et leur <code>mot_de_passe</code> commence par <code>$2y$12$</code> : un hachage, pas le mot de passe.</p><div class="tuto-panne"><b>En cas de problème :</b> « Table 'utilisateur' already exists » : le script a déjà été exécuté, rien à refaire. Pour un autre compte, calculez son hachage avec <code>php -r "echo password_hash('son-mot-de-passe', PASSWORD_DEFAULT);"</code>, puis ajoutez une ligne.</div>
-</article>
-<article class="tile s4 tuto-etape">
-  <div class="tile-head"><span class="tuto-num">08</span><div><p class="eyebrow">Étape 8</p><h3 class="section-title sm">La session : qui est connecté ?</h3></div></div>
-  <div class="tuto-texte">Les fonctions de <code>inc/auth.php</code> (notion 03), rangées dans une classe <code>Auth</code>, comme <code>Csrf</code> : <code>connecter()</code> change l’identifiant de session puis retient l’id et le prénom, jamais le mot de passe ; <code>utilisateur()</code> dit qui est connecté ; <code>deconnecter()</code> vide la session. <code>AbstractController</code> gagne deux choses : <code>render()</code> donne <code>$connecte</code> à toutes les vues et au layout, et <code>exigerConnexion()</code>, à appeler tout en haut d’une action réservée. Le layout affiche, à droite, « Connexion », ou le prénom et le bouton « Déconnexion ».</div>
-  <p class="file">src/Core/Auth.php</p><pre class="code "><code data-hl>&lt;?php
+}</code></pre><p class="file">src/Core/Auth.php (nouveau)</p><pre class="code "><code data-hl>&lt;?php
 declare(strict_types=1);
 
 namespace App\Core;
@@ -4972,7 +5533,7 @@ class Auth
         $_SESSION[&#x27;utilisateur&#x27;] = [&#x27;id&#x27; =&gt; $id, &#x27;prenom&#x27; =&gt; $prenom];
     }
 
-    /** Le prénom a changé (tableau de bord, étape 11) : mettre à jour la copie gardée dans la session. */
+    /** Le prénom a changé (tableau de bord) : mettre à jour la copie gardée dans la session. */
     public static function changerPrenom(string $prenom): void
     {
         $_SESSION[&#x27;utilisateur&#x27;][&#x27;prenom&#x27;] = $prenom;
@@ -4984,7 +5545,375 @@ class Auth
         $_SESSION = [];                // l&#x27;utilisateur, le jeton CSRF, tout
         session_regenerate_id(true);
     }
-}</code></pre><p class="file">src/Controller/AbstractController.php (remplace tout le fichier)</p><pre class="code "><code data-hl>&lt;?php
+}</code></pre><p class="file">src/Controller/AuthController.php (nouveau)</p><pre class="code "><code data-hl>&lt;?php
+declare(strict_types=1);
+
+namespace App\Controller;
+
+use App\Core\Auth;
+use App\Repository\UtilisateurRepository;
+
+// Se connecter et se déconnecter (séance 7, notion 03)
+class AuthController extends AbstractController
+{
+    public function __construct(private UtilisateurRepository $utilisateurs) {}
+
+    // GET /connexion : le formulaire de connexion
+    public function formulaire(): void
+    {
+        // Déjà connecté : le formulaire ne sert à rien
+        if (Auth::utilisateur() !== null) {
+            $this-&gt;rediriger(&#x27;/equipements&#x27;);
+        }
+        $this-&gt;render(&#x27;auth/connexion&#x27;, [&#x27;titre&#x27; =&gt; &#x27;Connexion&#x27;, &#x27;email&#x27; =&gt; &#x27;&#x27;, &#x27;erreur&#x27; =&gt; &#x27;&#x27;]);
+    }
+
+    // POST /connexion : vérifier l&#x27;adresse et le mot de passe
+    public function connexion(): void
+    {
+        $this-&gt;verifierCsrf();
+
+        // 1. Lire. Le mot de passe ne passe pas par trim() : une espace peut en faire partie.
+        $email = trim($_POST[&#x27;email&#x27;] ?? &#x27;&#x27;);
+        $motDePasse = $_POST[&#x27;mot_de_passe&#x27;] ?? &#x27;&#x27;;
+
+        // 2. Chercher le compte par son adresse, puis vérifier le mot de passe
+        $utilisateur = $this-&gt;utilisateurs-&gt;findByEmail($email);
+        if ($utilisateur === null || !$utilisateur-&gt;verifierMotDePasse($motDePasse)) {
+            // UN SEUL message, que l&#x27;adresse soit inconnue ou le mot de passe faux :
+            // deux messages différents diraient à un pirate quelles adresses ont un compte
+            $this-&gt;render(&#x27;auth/connexion&#x27;, [
+                &#x27;titre&#x27; =&gt; &#x27;Connexion&#x27;,
+                &#x27;email&#x27; =&gt; $email,             // l&#x27;adresse est réaffichée ; le mot de passe, jamais
+                &#x27;erreur&#x27; =&gt; &#x27;Adresse ou mot de passe incorrect&#x27;,
+            ], 422);
+            return;
+        }
+
+        // 3. C&#x27;est bon : retenir l&#x27;utilisateur dans la session, puis direction le parc
+        Auth::connecter($utilisateur-&gt;getId(), $utilisateur-&gt;getPrenom());
+        $this-&gt;rediriger(&#x27;/equipements&#x27;, &#x27;Bonjour &#x27; . $utilisateur-&gt;getPrenom() . &#x27; !&#x27;);
+    }
+
+    // POST /deconnexion : un formulaire avec son jeton, pas un simple lien (notion 03)
+    public function deconnexion(): void
+    {
+        $this-&gt;verifierCsrf();
+        Auth::deconnecter();
+        $this-&gt;rediriger(&#x27;/equipements&#x27;, &#x27;Vous êtes déconnecté&#x27;);
+    }
+}</code></pre><p class="file">templates/auth/connexion.php (nouveau)</p><pre class="code "><code data-hl>&lt;?php
+// Le formulaire de connexion. Variables : $email (réaffiché après une erreur ; le mot de passe, jamais),
+// $erreur (le message d&#x27;échec, ou &#x27;&#x27;), $csrf (le jeton, donné par render())
+?&gt;
+&lt;h1&gt;Connexion&lt;/h1&gt;
+&lt;p&gt;L’ajout d’équipements et le tableau de bord sont réservés à l’équipe de la Matériothèque.&lt;/p&gt;
+
+&lt;form method=&quot;post&quot; action=&quot;/connexion&quot; class=&quot;formulaire&quot;&gt;
+  &lt;input type=&quot;hidden&quot; name=&quot;csrf&quot; value=&quot;&lt;?= e($csrf) ?&gt;&quot;&gt;
+
+  &lt;label for=&quot;email&quot;&gt;Adresse e-mail&lt;/label&gt;
+  &lt;input type=&quot;email&quot; id=&quot;email&quot; name=&quot;email&quot; value=&quot;&lt;?= e($email) ?&gt;&quot; autocomplete=&quot;email&quot;&gt;
+
+  &lt;!-- Pas de value=&quot;…&quot; : un mot de passe n&#x27;est jamais réaffiché.
+       autocomplete=&quot;current-password&quot; : le gestionnaire de mots de passe le remplit. --&gt;
+  &lt;label for=&quot;mot_de_passe&quot;&gt;Mot de passe&lt;/label&gt;
+  &lt;input type=&quot;password&quot; id=&quot;mot_de_passe&quot; name=&quot;mot_de_passe&quot; autocomplete=&quot;current-password&quot;&gt;
+  &lt;?php if ($erreur !== &#x27;&#x27;): ?&gt;&lt;p class=&quot;erreur&quot;&gt;&lt;?= e($erreur) ?&gt;&lt;/p&gt;&lt;?php endif; ?&gt;
+
+  &lt;button&gt;Se connecter&lt;/button&gt;
+&lt;/form&gt;</code></pre><p class="tuto-test"><b>Vérifier :</b> dans phpMyAdmin, la table <code>utilisateur</code> contient Nadia et Karim, et leur <code>mot_de_passe</code> commence par <code>$2y$12$</code> : un hachage, pas le mot de passe. Et chaque fichier copié se relit sans erreur avec <code>php -l</code>. Le site se lance à l’étape 12, quand tous les fichiers sont en place.</p><div class="tuto-panne"><b>En cas de problème :</b> « Table 'utilisateur' already exists » : le script a déjà été exécuté, rien à refaire. Pour un autre compte, calculez son hachage avec <code>php -r "echo password_hash('son-mot-de-passe', PASSWORD_DEFAULT);"</code>, puis ajoutez une ligne. « Formulaire expiré ou invalide » (403) : le champ caché <code>csrf</code> manque dans un formulaire.</div>
+</article>
+<article class="tile s4 tuto-etape">
+  <div class="tile-head"><span class="tuto-num">09</span><div><p class="eyebrow">Étape 9</p><h3 class="section-title sm">Le tableau de bord : informations et photo de profil</h3></div></div>
+  <div class="tuto-texte"><p>Une page réservée, <code>/compte</code>, où mène le prénom de l’en-tête. La session ne garde que l’id et le prénom : <code>utilisateurConnecte()</code> relit le compte dans la base (s’il a été supprimé entre-temps, l’utilisateur est déconnecté). Le parc en chiffres vient de <code>findAll()</code> : pas de nouveau SQL.</p><p><b>Mes informations</b> : un formulaire POST avec jeton, traité comme l’ajout d’un équipement : lire, valider (prénom obligatoire ; adresse valide pour <code>filter_var()</code> et pas déjà celle d’un autre compte), réafficher en cas d’erreur (422), sinon enregistrer, mettre à jour le prénom gardé dans la session, et rediriger. La fin de <code>modifier()</code> envoie le mail d’alerte : c’est l’étape 10.</p><p><b>Ma photo de profil</b> : le service de l’étape 7, une miniature de 200 px rangée sous <code>public/avatars/utilisateur-&lt;id&gt;.jpg</code> ; sans photo, la silhouette <code>defaut.svg</code>. <code>urlAvatar()</code> (<code>helpers.php</code>, étape 5) ajoute <code>?v=…</code>, qui change avec la photo : le navigateur charge la nouvelle au lieu de réafficher l’ancienne, gardée dans son cache.</p></div>
+  <p class="file">src/Controller/CompteController.php (nouveau)</p><pre class="code "><code data-hl>&lt;?php
+declare(strict_types=1);
+
+namespace App\Controller;
+
+use App\Core\Auth;
+use App\Entity\Utilisateur;
+use App\Repository\{EquipementRepository, UtilisateurRepository};
+use App\Service\{EnvoiImage, EnvoiMail};   // la photo de profil (notion 02) et le mail d&#x27;alerte (notion 04)
+
+// Le tableau de bord de l&#x27;utilisateur connecté : ses informations, sa photo de profil (séance 7)
+class CompteController extends AbstractController
+{
+    public function __construct(
+        private UtilisateurRepository $utilisateurs,
+        private EquipementRepository $equipements,
+    ) {}
+
+    // GET /compte : le tableau de bord
+    public function index(): void
+    {
+        $this-&gt;afficher($this-&gt;utilisateurConnecte());
+    }
+
+    // POST /compte : modifier son prénom et son adresse
+    public function modifier(): void
+    {
+        $utilisateur = $this-&gt;utilisateurConnecte();
+        $this-&gt;verifierCsrf();
+
+        // 1. Lire et nettoyer la saisie ; l&#x27;adresse est rangée en minuscules
+        $saisie = [
+            &#x27;prenom&#x27; =&gt; trim($_POST[&#x27;prenom&#x27;] ?? &#x27;&#x27;),
+            &#x27;email&#x27; =&gt; strtolower(trim($_POST[&#x27;email&#x27;] ?? &#x27;&#x27;)),
+        ];
+
+        // 2. Valider : un message par champ refusé
+        $erreurs = [];
+        if ($saisie[&#x27;prenom&#x27;] === &#x27;&#x27; || mb_strlen($saisie[&#x27;prenom&#x27;]) &gt; 60) {
+            $erreurs[&#x27;prenom&#x27;] = &#x27;Le prénom est obligatoire (60 caractères au plus)&#x27;;
+        }
+        if (mb_strlen($saisie[&#x27;email&#x27;]) &gt; 180 || !filter_var($saisie[&#x27;email&#x27;], FILTER_VALIDATE_EMAIL)) {
+            $erreurs[&#x27;email&#x27;] = &#x27;Adresse e-mail invalide&#x27;;
+        } else {
+            // L&#x27;adresse sert à se connecter : deux comptes ne peuvent pas avoir la même
+            $autre = $this-&gt;utilisateurs-&gt;findByEmail($saisie[&#x27;email&#x27;]);
+            if ($autre !== null &amp;&amp; $autre-&gt;getId() !== $utilisateur-&gt;getId()) {
+                $erreurs[&#x27;email&#x27;] = &#x27;Cette adresse est déjà celle d’un autre compte&#x27;;
+            }
+        }
+        if ($erreurs !== []) {
+            $this-&gt;afficher($utilisateur, $saisie, $erreurs, 422);   // le formulaire revient, rempli
+            return;
+        }
+
+        // 3. Rien n&#x27;a changé : inutile d&#x27;enregistrer, et surtout d&#x27;envoyer un mail
+        $avant = [&#x27;prenom&#x27; =&gt; $utilisateur-&gt;getPrenom(), &#x27;email&#x27; =&gt; $utilisateur-&gt;getEmail()];
+        if ($saisie === $avant) {
+            $this-&gt;rediriger(&#x27;/compte&#x27;, &#x27;Aucune modification&#x27;);
+        }
+
+        // 4. Enregistrer : l&#x27;objet, la base, puis la copie du prénom gardée dans la session
+        $utilisateur-&gt;modifierProfil($saisie[&#x27;prenom&#x27;], $saisie[&#x27;email&#x27;]);
+        $this-&gt;utilisateurs-&gt;modifierProfil($utilisateur);
+        Auth::changerPrenom($utilisateur-&gt;getPrenom());
+
+        // 5. Le mail d&#x27;alerte, à l&#x27;ANCIENNE adresse : si quelqu&#x27;un d&#x27;autre a modifié le compte,
+        //    le vrai propriétaire est prévenu, à une adresse qu&#x27;il lit encore
+        $html = $this-&gt;capturer(&#x27;mail/profil-modifie&#x27;, [&#x27;avant&#x27; =&gt; $avant, &#x27;apres&#x27; =&gt; $saisie]);
+        $envoye = (new EnvoiMail())-&gt;envoyerHtml($avant[&#x27;email&#x27;], &#x27;Matériothèque : vos informations ont été modifiées&#x27;, $html);
+
+        $this-&gt;rediriger(&#x27;/compte&#x27;, $envoye
+            ? &#x27;Informations enregistrées : un mail de confirmation est parti à &#x27; . $avant[&#x27;email&#x27;]
+            : &#x27;Informations enregistrées, mais le mail de confirmation n’a pas pu partir (Mailpit est-il lancé ?)&#x27;);
+    }
+
+    // POST /compte/avatar : changer sa photo de profil
+    public function avatar(): void
+    {
+        $utilisateur = $this-&gt;utilisateurConnecte();
+        $this-&gt;verifierCsrf();
+
+        // Ici, l&#x27;image est obligatoire : c&#x27;est le seul champ du formulaire
+        $fichier = $_FILES[&#x27;avatar&#x27;] ?? null;
+        if ($fichier === null || $fichier[&#x27;error&#x27;] === UPLOAD_ERR_NO_FILE) {
+            $erreur = &#x27;Choisissez une image&#x27;;
+        } else {
+            $erreur = (new EnvoiImage())-&gt;verifier($fichier);   // le service des photos du parc (notion 02)
+        }
+        if ($erreur !== &#x27;&#x27;) {
+            $this-&gt;afficher($utilisateur, null, [&#x27;avatar&#x27; =&gt; $erreur], 422);
+            return;
+        }
+
+        // Une miniature de 200 px de large, rangée sous le nom utilisateur-&lt;id&gt;.jpg : elle remplace l&#x27;ancienne
+        (new EnvoiImage())-&gt;enregistrerMiniature($fichier, cheminAvatar($utilisateur-&gt;getId()), 200);
+        $this-&gt;rediriger(&#x27;/compte&#x27;, &#x27;Photo de profil enregistrée&#x27;);
+    }
+
+    // L&#x27;utilisateur connecté, relu dans la base : la session ne garde que son id et son prénom
+    private function utilisateurConnecte(): Utilisateur
+    {
+        $connecte = $this-&gt;exigerConnexion();          // pas connecté : direction /connexion
+        $utilisateur = $this-&gt;utilisateurs-&gt;find($connecte[&#x27;id&#x27;]);
+        if ($utilisateur === null) {
+            // Le compte a été supprimé entre-temps (dans phpMyAdmin…) : on déconnecte
+            Auth::deconnecter();
+            $this-&gt;rediriger(&#x27;/connexion&#x27;, &#x27;Ce compte n’existe plus&#x27;);
+        }
+        return $utilisateur;
+    }
+
+    // Afficher le tableau de bord.
+    //   $saisie  : ce qui a été tapé dans « Mes informations » (null = les valeurs du compte)
+    //   $erreurs : un message par champ refusé ; $code : 422 quand un formulaire est refusé
+    private function afficher(Utilisateur $utilisateur, ?array $saisie = null, array $erreurs = [], int $code = 200): void
+    {
+        // Le parc en chiffres : array_filter garde les équipements disponibles, count les compte
+        $parc = $this-&gt;equipements-&gt;findAll();
+        $disponibles = count(array_filter($parc, fn($e) =&gt; $e-&gt;estDisponible()));
+
+        $this-&gt;render(&#x27;compte/index&#x27;, [
+            &#x27;titre&#x27; =&gt; &#x27;Tableau de bord&#x27;,
+            &#x27;utilisateur&#x27; =&gt; $utilisateur,
+            &#x27;chiffres&#x27; =&gt; [&#x27;total&#x27; =&gt; count($parc), &#x27;disponibles&#x27; =&gt; $disponibles, &#x27;sortis&#x27; =&gt; count($parc) - $disponibles],
+            &#x27;saisie&#x27; =&gt; $saisie ?? [&#x27;prenom&#x27; =&gt; $utilisateur-&gt;getPrenom(), &#x27;email&#x27; =&gt; $utilisateur-&gt;getEmail()],
+            &#x27;erreurs&#x27; =&gt; $erreurs,
+        ], $code);
+    }
+}</code></pre><p class="file">templates/compte/index.php (nouveau)</p><pre class="code "><code data-hl>&lt;?php
+// Le tableau de bord de l&#x27;utilisateur connecté (séance 7).
+// Variables : $utilisateur (un objet Utilisateur), $chiffres (le parc en chiffres),
+// $saisie et $erreurs (pour les formulaires « Mes informations » et « Ma photo de profil »), $csrf (le jeton, donné par render())
+?&gt;
+&lt;h1&gt;Tableau de bord&lt;/h1&gt;
+&lt;p class=&quot;date&quot;&gt;Bonjour &lt;?= e($utilisateur-&gt;getPrenom()) ?&gt; · &lt;?= e($utilisateur-&gt;getEmail()) ?&gt; · compte créé le &lt;?= $utilisateur-&gt;getCreeLe() ?&gt;&lt;/p&gt;
+
+&lt;div class=&quot;tableau&quot;&gt;
+  &lt;section class=&quot;carte&quot;&gt;
+    &lt;h2&gt;Le parc en chiffres&lt;/h2&gt;
+    &lt;p class=&quot;chiffres&quot;&gt;
+      &lt;span&gt;&lt;b&gt;&lt;?= $chiffres[&#x27;total&#x27;] ?&gt;&lt;/b&gt; équipements&lt;/span&gt;
+      &lt;span&gt;&lt;b&gt;&lt;?= $chiffres[&#x27;disponibles&#x27;] ?&gt;&lt;/b&gt; disponibles&lt;/span&gt;
+      &lt;span&gt;&lt;b&gt;&lt;?= $chiffres[&#x27;sortis&#x27;] ?&gt;&lt;/b&gt; sortis&lt;/span&gt;
+    &lt;/p&gt;
+    &lt;p&gt;&lt;a class=&quot;bouton&quot; href=&quot;/equipements/nouveau&quot;&gt;Ajouter un équipement&lt;/a&gt;&lt;/p&gt;
+  &lt;/section&gt;
+
+  &lt;section class=&quot;carte&quot;&gt;
+    &lt;h2&gt;Mes informations&lt;/h2&gt;
+    &lt;form method=&quot;post&quot; action=&quot;/compte&quot; class=&quot;formulaire&quot;&gt;
+      &lt;input type=&quot;hidden&quot; name=&quot;csrf&quot; value=&quot;&lt;?= e($csrf) ?&gt;&quot;&gt;
+
+      &lt;label for=&quot;prenom&quot;&gt;Prénom&lt;/label&gt;
+      &lt;input id=&quot;prenom&quot; name=&quot;prenom&quot; value=&quot;&lt;?= e($saisie[&#x27;prenom&#x27;]) ?&gt;&quot; autocomplete=&quot;given-name&quot;&gt;
+      &lt;?php if (isset($erreurs[&#x27;prenom&#x27;])): ?&gt;&lt;p class=&quot;erreur&quot;&gt;&lt;?= e($erreurs[&#x27;prenom&#x27;]) ?&gt;&lt;/p&gt;&lt;?php endif; ?&gt;
+
+      &lt;label for=&quot;email&quot;&gt;Adresse e-mail (elle sert à se connecter)&lt;/label&gt;
+      &lt;input type=&quot;email&quot; id=&quot;email&quot; name=&quot;email&quot; value=&quot;&lt;?= e($saisie[&#x27;email&#x27;]) ?&gt;&quot; autocomplete=&quot;email&quot;&gt;
+      &lt;?php if (isset($erreurs[&#x27;email&#x27;])): ?&gt;&lt;p class=&quot;erreur&quot;&gt;&lt;?= e($erreurs[&#x27;email&#x27;]) ?&gt;&lt;/p&gt;&lt;?php endif; ?&gt;
+
+      &lt;button&gt;Enregistrer&lt;/button&gt;
+    &lt;/form&gt;
+  &lt;/section&gt;
+
+  &lt;section class=&quot;carte&quot;&gt;
+    &lt;h2&gt;Ma photo de profil&lt;/h2&gt;
+    &lt;img class=&quot;avatar grand&quot; src=&quot;&lt;?= e(urlAvatar($utilisateur-&gt;getId())) ?&gt;&quot; alt=&quot;Ma photo de profil&quot;&gt;
+
+    &lt;!-- Un fichier : enctype obligatoire, comme pour la photo d&#x27;un équipement --&gt;
+    &lt;form method=&quot;post&quot; action=&quot;/compte/avatar&quot; class=&quot;formulaire&quot; enctype=&quot;multipart/form-data&quot;&gt;
+      &lt;input type=&quot;hidden&quot; name=&quot;csrf&quot; value=&quot;&lt;?= e($csrf) ?&gt;&quot;&gt;
+      &lt;label for=&quot;avatar&quot;&gt;Nouvelle photo (JPEG, PNG ou WebP, 2 Mo maximum)&lt;/label&gt;
+      &lt;input type=&quot;file&quot; id=&quot;avatar&quot; name=&quot;avatar&quot; accept=&quot;image/jpeg, image/png, image/webp&quot;&gt;
+      &lt;?php if (isset($erreurs[&#x27;avatar&#x27;])): ?&gt;&lt;p class=&quot;erreur&quot;&gt;&lt;?= e($erreurs[&#x27;avatar&#x27;]) ?&gt;&lt;/p&gt;&lt;?php endif; ?&gt;
+      &lt;button&gt;Envoyer la photo&lt;/button&gt;
+    &lt;/form&gt;
+  &lt;/section&gt;
+&lt;/div&gt;</code></pre><p class="file">public/avatars/defaut.svg (nouveau)</p><pre class="code "><code>&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 64 64&quot;&gt;
+  &lt;rect width=&quot;64&quot; height=&quot;64&quot; fill=&quot;#e2e8f0&quot;/&gt;
+  &lt;circle cx=&quot;32&quot; cy=&quot;25&quot; r=&quot;11&quot; fill=&quot;#94a3b8&quot;/&gt;
+  &lt;path d=&quot;M12 58c1-12 10-19 20-19s19 7 20 19z&quot; fill=&quot;#94a3b8&quot;/&gt;
+&lt;/svg&gt;</code></pre><p class="tuto-test"><b>Vérifier :</b> chaque fichier copié se relit sans erreur avec <code>php -l</code>. Le site se lance à l’étape 12, quand tous les fichiers sont en place.</p><div class="tuto-panne"><b>En cas de problème :</b> L’en-tête garde l’ancien prénom : la ligne <code>Auth::changerPrenom(…)</code> manque. La photo ne change pas à l’écran : le <code>?v=…</code> manque dans <code>urlAvatar()</code>. « failed to open stream » : le dossier <code>public/avatars/</code> n’existe pas (il est créé avec <code>defaut.svg</code>).</div>
+</article>
+<article class="tile s4 tuto-etape">
+  <div class="tile-head"><span class="tuto-num">10</span><div><p class="eyebrow">Étape 10</p><h3 class="section-title sm">Le mail d’alerte (notion 04)</h3></div></div>
+  <div class="tuto-texte">Quand les informations d’un compte changent, un mail HTML part à l’<b>ancienne</b> adresse. Pourquoi l’ancienne ? Si quelqu’un d’autre a modifié le compte (un poste resté ouvert, une session volée), le vrai propriétaire est prévenu, à une adresse qu’il lit encore. C’est la fin de <code>modifier()</code> (étape 9) : si rien n’a changé, ni enregistrement ni mail ; sinon, le HTML du mail vient d’une vue, fabriquée sans être affichée par <code>capturer()</code> (le contrôleur parent, étape 12), puis le service <code>EnvoiMail</code> l’envoie avec <code>mail()</code>. Dans la vue, des styles <code>style="…"</code> dans chaque balise (les messageries ignorent souvent <code>&lt;style&gt;</code>), chaque donnée passe par <code>e()</code>, et les commentaires sont en PHP : un commentaire HTML partirait dans le mail.</div>
+  <p class="file">src/Service/EnvoiMail.php (nouveau)</p><pre class="code "><code data-hl>&lt;?php
+declare(strict_types=1);
+
+namespace App\Service;
+
+// Envoyer un mail écrit en HTML (séance 7, notion 04).
+// En local, mail() le confie à Mailpit, qui le garde et l&#x27;affiche (http://localhost:8025) : rien ne part vraiment.
+class EnvoiMail
+{
+    private const EXPEDITEUR_NOM = &#x27;Matériothèque du campus&#x27;;
+    private const EXPEDITEUR_ADRESSE = &#x27;materiotheque@campus.test&#x27;;
+
+    /** Renvoie true si le serveur de mail a accepté le mail (ce n&#x27;est pas une garantie qu&#x27;il arrivera). */
+    public function envoyerHtml(string $a, string $sujet, string $html): bool
+    {
+        $entetes = [
+            // Un en-tête n&#x27;accepte que l&#x27;ASCII : le nom accentué est encodé, comme le sujet
+            &#x27;From&#x27; =&gt; mb_encode_mimeheader(self::EXPEDITEUR_NOM, &#x27;UTF-8&#x27;) . &#x27; &lt;&#x27; . self::EXPEDITEUR_ADRESSE . &#x27;&gt;&#x27;,
+            &#x27;MIME-Version&#x27; =&gt; &#x27;1.0&#x27;,
+            &#x27;Content-Type&#x27; =&gt; &#x27;text/html; charset=UTF-8&#x27;,   // la messagerie affiche le contenu comme une page HTML
+        ];
+        // Les en-têtes en TABLEAU : PHP refuse alors un retour à la ligne caché dans une valeur (pas de Bcc: pirate)
+        return mail($a, mb_encode_mimeheader($sujet, &#x27;UTF-8&#x27;), $html, $entetes);
+    }
+}</code></pre><p class="file">templates/mail/profil-modifie.php (nouveau)</p><pre class="code "><code data-hl>&lt;?php
+/*
+ * Le mail d&#x27;alerte envoyé quand un compte change (séance 7, notion 04).
+ * Variables : $avant et $apres, deux tableaux [&#x27;prenom&#x27; =&gt; …, &#x27;email&#x27; =&gt; …].
+ * Comme en notion 04 : un style=&quot;…&quot; dans chaque balise (les messageries ignorent souvent &lt;style&gt;),
+ * chaque donnée saisie passe par e(), et les commentaires sont en PHP (un commentaire HTML partirait dans le mail).
+ */
+?&gt;
+&lt;div style=&quot;font-family: Arial, sans-serif; max-width: 560px; color: #16181d;&quot;&gt;
+  &lt;h1 style=&quot;margin: 0 0 12px; font-size: 20px; color: #2563eb;&quot;&gt;Vos informations ont été modifiées&lt;/h1&gt;
+  &lt;p&gt;Bonjour &lt;?= e($apres[&#x27;prenom&#x27;]) ?&gt;,&lt;/p&gt;
+  &lt;p&gt;Les informations de votre compte de la Matériothèque viennent de changer :&lt;/p&gt;
+  &lt;table style=&quot;border-collapse: collapse; font-size: 15px;&quot;&gt;
+    &lt;tr style=&quot;background: #f1f5f9;&quot;&gt;
+      &lt;th style=&quot;padding: 8px; text-align: left;&quot;&gt;&lt;/th&gt;
+      &lt;th style=&quot;padding: 8px; text-align: left;&quot;&gt;Avant&lt;/th&gt;
+      &lt;th style=&quot;padding: 8px; text-align: left;&quot;&gt;Après&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td style=&quot;padding: 8px;&quot;&gt;&lt;b&gt;Prénom&lt;/b&gt;&lt;/td&gt;
+      &lt;td style=&quot;padding: 8px;&quot;&gt;&lt;?= e($avant[&#x27;prenom&#x27;]) ?&gt;&lt;/td&gt;
+      &lt;td style=&quot;padding: 8px;&quot;&gt;&lt;?= e($apres[&#x27;prenom&#x27;]) ?&gt;&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td style=&quot;padding: 8px;&quot;&gt;&lt;b&gt;Adresse&lt;/b&gt;&lt;/td&gt;
+      &lt;td style=&quot;padding: 8px;&quot;&gt;&lt;?= e($avant[&#x27;email&#x27;]) ?&gt;&lt;/td&gt;
+      &lt;td style=&quot;padding: 8px;&quot;&gt;&lt;?= e($apres[&#x27;email&#x27;]) ?&gt;&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/table&gt;
+  &lt;p&gt;Ce n’est pas vous ? Prévenez tout de suite l’équipe de la Matériothèque.&lt;/p&gt;
+  &lt;p style=&quot;color: #5b6270; font-size: 13px;&quot;&gt;Message envoyé le &lt;?= date(&#x27;d/m/Y&#x27;) ?&gt;.&lt;/p&gt;
+&lt;/div&gt;</code></pre><p class="tuto-test"><b>Vérifier :</b> chaque fichier copié se relit sans erreur avec <code>php -l</code>. Le site se lance à l’étape 12, quand tous les fichiers sont en place.</p><div class="tuto-panne"><b>En cas de problème :</b> « n’a pas pu partir » : Mailpit n’est pas lancé, ou le serveur PHP a été lancé sans l’option <code>-d</code> de l’étape 12 (avec <code>display_errors</code> activé, comme sur WAMP, l’avertissement « Failed to connect to mailserver » s’affiche aussi).</div>
+</article>
+<article class="tile s4 tuto-etape">
+  <div class="tile-head"><span class="tuto-num">11</span><div><p class="eyebrow">Étape 11</p><h3 class="section-title sm">La fiche PDF (notion 05)</h3></div></div>
+  <div class="tuto-texte">Sans Composer, Dompdf s’installe comme dans la démo : sur la page « Releases » du projet (<code>github.com/dompdf/dompdf/releases</code>), l’archive <b>dompdf-3.1.4.zip</b>, dézippée dans un dossier <code>lib/</code> à la racine. Un seul fichier est à charger, <code>lib/dompdf/autoload.inc.php</code> (une ligne de <code>public/index.php</code>, étape 12) : il charge Dompdf et les petites bibliothèques qu’il utilise, livrées dans l’archive. Notre chargeur laisse passer ces classes : leur nom ne commence pas par <code>App\</code>. La vue <code>pdf.php</code> est un document HTML complet (pas de layout), fabriqué par <code>capturer()</code>, comme le mail ; l’action <code>pdf()</code> est dans <code>EquipementController</code> (étape 12). La photo est glissée <b>dans</b> le document, encodée en base64 (<code>data:image/jpeg;base64,…</code>) : Dompdf n’a aucun fichier à aller chercher.</div>
+  <p class="file">Dompdf dans lib/</p><pre class="code "><code>materiotheque-s7/
+└── lib/
+    └── dompdf/                le dossier dézippé de dompdf-3.1.4.zip
+        ├── autoload.inc.php   le seul fichier à charger
+        └── vendor/            Dompdf et ses bibliothèques, déjà dans l&#x27;archive</code></pre><p class="file">templates/equipement/pdf.php (nouveau)</p><pre class="code "><code data-hl>&lt;?php
+// La fiche PDF d&#x27;un équipement. Variables : $equipement, $photo (le fichier de la photo, ou null).
+// Pas de layout : un document HTML complet, que Dompdf transforme en PDF.
+?&gt;
+&lt;!doctype html&gt;
+&lt;html lang=&quot;fr&quot;&gt;
+&lt;head&gt;
+&lt;meta charset=&quot;utf-8&quot;&gt;
+&lt;style&gt;
+  body { font-family: &quot;DejaVu Sans&quot;, sans-serif; color: #16181d; font-size: 14px; }
+  h1 { color: #2563eb; }
+  td { padding: 6px 12px; border-bottom: 1px solid #ccc; }
+  .photo { width: 300px; margin-bottom: 16px; }
+&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1&gt;Matériothèque · fiche équipement&lt;/h1&gt;
+  &lt;?php if ($photo !== null): ?&gt;
+    &lt;?php // La photo, encodée en base64 DANS le document : Dompdf n&#x27;a pas de fichier à aller chercher ?&gt;
+    &lt;img class=&quot;photo&quot; src=&quot;data:image/jpeg;base64,&lt;?= base64_encode(file_get_contents($photo)) ?&gt;&quot; alt=&quot;&quot;&gt;
+  &lt;?php endif; ?&gt;
+  &lt;table&gt;
+    &lt;tr&gt;&lt;td&gt;&lt;b&gt;Référence&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;?= e($equipement-&gt;getReference()) ?&gt;&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;&lt;b&gt;Libellé&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;?= e($equipement-&gt;getLibelle()) ?&gt;&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;&lt;b&gt;Type&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;?= e($equipement-&gt;type()) ?&gt;&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;&lt;b&gt;Durée maximale&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;?= $equipement-&gt;dureeMaxJours() ?&gt; jours&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;&lt;b&gt;État&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;?= $equipement-&gt;estDisponible() ? &#x27;Disponible&#x27; : &#x27;Sorti&#x27; ?&gt;&lt;/td&gt;&lt;/tr&gt;
+  &lt;/table&gt;
+  &lt;p&gt;Document édité le &lt;?= date(&#x27;d/m/Y&#x27;) ?&gt;.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre><p class="tuto-test"><b>Vérifier :</b> le fichier <code>lib/dompdf/autoload.inc.php</code> existe, à cet endroit exact. Et chaque fichier copié se relit sans erreur avec <code>php -l</code>. Le site se lance à l’étape 12, quand tous les fichiers sont en place.</p><div class="tuto-panne"><b>En cas de problème :</b> « Failed opening required '…/lib/dompdf/autoload.inc.php' » : le dézippage a créé un dossier de trop (par exemple <code>lib/dompdf-3.1.4/dompdf/</code>) ; il faut exactement <code>lib/dompdf/autoload.inc.php</code>. « Class "App\Controller\Dompdf" not found » : la ligne <code>use Dompdf\Dompdf;</code> manque dans le contrôleur, et PHP cherche la classe à côté de lui. La photo manque dans le PDF : vérifiez <code>'photo' =&gt; …</code> dans <code>pdf()</code>.</div>
+</article>
+<article class="tile s4 tuto-etape">
+  <div class="tile-head"><span class="tuto-num">12</span><div><p class="eyebrow">Étape 12</p><h3 class="section-title sm">L’assemblage : les contrôleurs, le layout, le front controller</h3></div></div>
+  <div class="tuto-texte"><p>Cinq fichiers réunissent tout. <code>AbstractController</code>, le parent des contrôleurs : <code>render()</code> donne à chaque vue <code>$flash</code>, <code>$csrf</code> et <code>$connecte</code> ; <code>exigerConnexion()</code> réserve une action à l’équipe ; <code>capturer()</code> fabrique le HTML du mail et du PDF. <code>EquipementController</code> : <code>index()</code> lit la recherche, <code>create()</code> et <code>store()</code> sont réservés et reçoivent la photo, <code>pdf()</code> fabrique la fiche. Le layout affiche « Connexion », ou la photo, le prénom et le bouton « Déconnexion ». <code>public/index.php</code> charge nos classes et Dompdf, lit le <code>.env</code>, déclare toutes les routes et sait créer chaque contrôleur.</p><p>Puis lancez Mailpit, et le serveur avec l’option de la notion 04 : le site confie ses mails à Mailpit.</p></div>
+  <p class="file">src/Controller/AbstractController.php (remplace la version de la séance 6)</p><pre class="code "><code data-hl>&lt;?php
 declare(strict_types=1);
 
 namespace App\Controller;
@@ -4992,7 +5921,7 @@ namespace App\Controller;
 use App\Core\{Auth, Csrf};
 
 // Le parent de tous les contrôleurs : render(), rediriger(), verifierCsrf(),
-// et depuis la séance 7 : exigerConnexion()
+// et depuis la séance 7 : exigerConnexion() et capturer()
 abstract class AbstractController
 {
     /**
@@ -5050,7 +5979,182 @@ abstract class AbstractController
         }
         return $connecte;
     }
-}</code></pre><p class="file">templates/layout.php (remplace tout le fichier)</p><pre class="code "><code data-hl>&lt;?php
+
+    // Séance 7 : fabriquer le HTML d&#x27;une vue SANS l&#x27;afficher, pour un mail ou un PDF.
+    // Comme render(), sans layout : ob_start() capture ce que la vue affiche, ob_get_clean() le rend en texte.
+    protected function capturer(string $vue, array $donnees = []): string
+    {
+        extract($donnees);
+        ob_start();
+        require __DIR__ . &#x27;/../../templates/&#x27; . $vue . &#x27;.php&#x27;;
+        return ob_get_clean();
+    }
+}</code></pre><p class="file">src/Controller/EquipementController.php (remplace la version de la séance 6)</p><pre class="code "><code data-hl>&lt;?php
+declare(strict_types=1);
+
+namespace App\Controller;
+
+use App\Repository\EquipementRepository;
+use App\Service\{EnvoiImage, FabriqueEquipement, ValidateurEquipement};
+use Dompdf\Dompdf;   // la classe chargée par lib/dompdf/autoload.inc.php
+
+class EquipementController extends AbstractController
+{
+    // Le contrôleur reçoit le repository dont il a besoin : il ne crée pas la connexion lui-même
+    public function __construct(private EquipementRepository $equipements) {}
+
+    // GET /equipements : la liste du parc, avec le formulaire de recherche (séance 7)
+    public function index(): void
+    {
+        // 1. Lire les filtres dans l&#x27;adresse : /equipements?texte=mac&amp;type=ordinateur&amp;dispo=1
+        $filtres = [
+            &#x27;texte&#x27; =&gt; trim($_GET[&#x27;texte&#x27;] ?? &#x27;&#x27;),
+            &#x27;type&#x27; =&gt; $_GET[&#x27;type&#x27;] ?? &#x27;&#x27;,
+            &#x27;dispo&#x27; =&gt; isset($_GET[&#x27;dispo&#x27;]),          // une case non cochée n&#x27;est pas envoyée
+        ];
+        if (!in_array($filtres[&#x27;type&#x27;], [&#x27;&#x27;, &#x27;ordinateur&#x27;, &#x27;videoprojecteur&#x27;, &#x27;micro&#x27;], true)) {
+            $filtres[&#x27;type&#x27;] = &#x27;&#x27;;                       // une valeur inventée : on l&#x27;ignore
+        }
+
+        // 2. Demander les données au modèle
+        $liste = $this-&gt;equipements-&gt;rechercher($filtres[&#x27;texte&#x27;], $filtres[&#x27;type&#x27;], $filtres[&#x27;dispo&#x27;]);
+
+        // 3. Choisir la vue : elle reçoit aussi les filtres, pour garder le formulaire rempli
+        $this-&gt;render(&#x27;equipement/index&#x27;, [
+            &#x27;titre&#x27; =&gt; &#x27;Le parc&#x27;,
+            &#x27;equipements&#x27; =&gt; $liste,
+            &#x27;filtres&#x27; =&gt; $filtres,
+        ]);
+    }
+
+    // GET /equipements/{id} : la fiche d&#x27;un équipement
+    public function show(int $id): void
+    {
+        $equipement = $this-&gt;equipements-&gt;find($id);
+        if ($equipement === null) {
+            $this-&gt;introuvable();
+            return;
+        }
+        $this-&gt;render(&#x27;equipement/show&#x27;, [
+            &#x27;titre&#x27; =&gt; $equipement-&gt;getLibelle(),
+            &#x27;equipement&#x27; =&gt; $equipement,
+            &#x27;aUnePhoto&#x27; =&gt; is_file($this-&gt;cheminPhoto($id)),   // séance 7 : true si la photo existe
+        ]);
+    }
+
+    // GET /equipements/nouveau : le formulaire vide, réservé à l&#x27;équipe (séance 7)
+    public function create(): void
+    {
+        $this-&gt;exigerConnexion();   // un visiteur non connecté part vers /connexion, et le script s&#x27;arrête
+
+        $this-&gt;render(&#x27;equipement/form&#x27;, [
+            &#x27;titre&#x27; =&gt; &#x27;Ajouter un équipement&#x27;,
+            &#x27;saisie&#x27; =&gt; [],        // rien n&#x27;a encore été tapé
+            &#x27;erreurs&#x27; =&gt; [],
+        ]);
+    }
+
+    // POST /equipements : recevoir le formulaire d&#x27;ajout, réservé à l&#x27;équipe (séance 7)
+    public function store(): void
+    {
+        // 0. Réservé à l&#x27;équipe : AVANT tout le reste
+        $this-&gt;exigerConnexion();
+
+        // 1. Le formulaire vient-il bien de notre site ?
+        $this-&gt;verifierCsrf();
+
+        // 2. Lire et nettoyer la saisie
+        $saisie = $this-&gt;lireSaisie();
+
+        // 3. Valider (et vérifier que la référence n&#x27;est pas déjà prise)
+        $erreurs = (new ValidateurEquipement())-&gt;valider($saisie);
+        if (!isset($erreurs[&#x27;reference&#x27;]) &amp;&amp; $this-&gt;equipements-&gt;findByReference($saisie[&#x27;reference&#x27;]) !== null) {
+            $erreurs[&#x27;reference&#x27;] = &#x27;Cette référence existe déjà&#x27;;
+        }
+
+        // 3 bis. La photo (séance 7) : facultative, mais si un fichier est envoyé, il doit être une vraie image
+        $photo = $_FILES[&#x27;photo&#x27;] ?? null;
+        if ($photo !== null &amp;&amp; $photo[&#x27;error&#x27;] === UPLOAD_ERR_NO_FILE) {
+            $photo = null;                               // aucun fichier choisi : rien à vérifier
+        }
+        if ($photo !== null) {
+            $erreurPhoto = (new EnvoiImage())-&gt;verifier($photo);
+            if ($erreurPhoto !== &#x27;&#x27;) {
+                $erreurs[&#x27;photo&#x27;] = $erreurPhoto;
+            }
+        }
+
+        // 4a. Des erreurs : on réaffiche le formulaire, rempli, avec les messages (code 422)
+        if ($erreurs !== []) {
+            $this-&gt;render(&#x27;equipement/form&#x27;, [
+                &#x27;titre&#x27; =&gt; &#x27;Ajouter un équipement&#x27;,
+                &#x27;saisie&#x27; =&gt; $saisie,
+                &#x27;erreurs&#x27; =&gt; $erreurs,
+            ], 422);
+            return;
+        }
+
+        // 4b. Tout est bon : l&#x27;objet, puis la base
+        $equipement = FabriqueEquipement::depuisSaisie($saisie);
+        $this-&gt;equipements-&gt;insert($equipement);
+
+        // 5. La photo : rangée APRÈS l&#x27;insertion, car son nom contient l&#x27;id choisi par la base
+        if ($photo !== null) {
+            (new EnvoiImage())-&gt;enregistrerMiniature($photo, $this-&gt;cheminPhoto($equipement-&gt;getId()), 600);
+        }
+
+        // 6. La redirection (Post/Redirect/Get)
+        $this-&gt;rediriger(&#x27;/equipements/&#x27; . $equipement-&gt;getId(), &#x27;Équipement ajouté&#x27;);
+    }
+
+    // GET /equipements/{id}/pdf : la fiche de l&#x27;équipement en PDF (séance 7, notion 05)
+    public function pdf(int $id): void
+    {
+        $equipement = $this-&gt;equipements-&gt;find($id);
+        if ($equipement === null) {
+            $this-&gt;introuvable();
+            return;
+        }
+
+        // Le HTML du PDF vient d&#x27;une vue, comme le mail : capturer() le rend sous forme de texte
+        $photo = $this-&gt;cheminPhoto($id);
+        $html = $this-&gt;capturer(&#x27;equipement/pdf&#x27;, [
+            &#x27;equipement&#x27; =&gt; $equipement,
+            &#x27;photo&#x27; =&gt; is_file($photo) ? $photo : null,   // le fichier de la photo, ou null s&#x27;il n&#x27;y en a pas
+        ]);
+
+        $pdf = new Dompdf();
+        $pdf-&gt;loadHtml($html);
+        $pdf-&gt;setPaper(&#x27;A4&#x27;);
+        $pdf-&gt;render();
+        // Attachment =&gt; false : le PDF s&#x27;ouvre dans le navigateur au lieu d&#x27;être téléchargé
+        $pdf-&gt;stream(&#x27;fiche-&#x27; . $equipement-&gt;getReference() . &#x27;.pdf&#x27;, [&#x27;Attachment&#x27; =&gt; false]);
+    }
+
+    // Lire les champs du formulaire, sans espaces autour ; ?? &#x27;&#x27; si un champ manque
+    private function lireSaisie(): array
+    {
+        return [
+            &#x27;type&#x27; =&gt; $_POST[&#x27;type&#x27;] ?? &#x27;&#x27;,
+            &#x27;reference&#x27; =&gt; strtoupper(trim($_POST[&#x27;reference&#x27;] ?? &#x27;&#x27;)),   // pc-04 devient PC-04
+            &#x27;libelle&#x27; =&gt; trim($_POST[&#x27;libelle&#x27;] ?? &#x27;&#x27;),
+            &#x27;os&#x27; =&gt; trim($_POST[&#x27;os&#x27;] ?? &#x27;&#x27;),
+            &#x27;lumens&#x27; =&gt; trim($_POST[&#x27;lumens&#x27;] ?? &#x27;&#x27;),
+            &#x27;sans_fil&#x27; =&gt; isset($_POST[&#x27;sans_fil&#x27;]),   // une case non cochée n&#x27;est pas envoyée du tout
+        ];
+    }
+
+    // Où ranger (et retrouver) la photo d&#x27;un équipement (séance 7)
+    private function cheminPhoto(int $id): string
+    {
+        return __DIR__ . &#x27;/../../public/photos/equipement-&#x27; . $id . &#x27;.jpg&#x27;;
+    }
+
+    private function introuvable(): void
+    {
+        $this-&gt;render(&#x27;erreur/404&#x27;, [&#x27;titre&#x27; =&gt; &#x27;Équipement introuvable&#x27;], 404);
+    }
+}</code></pre><p class="file">templates/layout.php (remplace la version de la séance 6)</p><pre class="code "><code data-hl>&lt;?php
 // Le layout : le squelette commun à toutes les pages.
 // Il reçoit $titre (le titre de la page) et $contenu (le HTML de la vue, déjà fabriqué),
 // $flash : un message à afficher une fois (ou null),
@@ -5075,7 +6179,10 @@ abstract class AbstractController
       &lt;?php if ($connecte === null): ?&gt;
         &lt;a href=&quot;/connexion&quot;&gt;Connexion&lt;/a&gt;
       &lt;?php else: ?&gt;
-        &lt;a class=&quot;moi&quot; href=&quot;/compte&quot;&gt;&lt;?= e($connecte[&#x27;prenom&#x27;]) ?&gt;&lt;/a&gt;
+        &lt;a class=&quot;moi&quot; href=&quot;/compte&quot;&gt;
+          &lt;img class=&quot;avatar&quot; src=&quot;&lt;?= e(urlAvatar($connecte[&#x27;id&#x27;])) ?&gt;&quot; alt=&quot;&quot;&gt;
+          &lt;?= e($connecte[&#x27;prenom&#x27;]) ?&gt;
+        &lt;/a&gt;
         &lt;!-- Se déconnecter : un formulaire POST avec son jeton, pas un simple lien (notion 03) --&gt;
         &lt;form method=&quot;post&quot; action=&quot;/deconnexion&quot;&gt;
           &lt;input type=&quot;hidden&quot; name=&quot;csrf&quot; value=&quot;&lt;?= e($csrf) ?&gt;&quot;&gt;
@@ -5091,93 +6198,7 @@ abstract class AbstractController
     &lt;?= $contenu ?&gt;
   &lt;/main&gt;
 &lt;/body&gt;
-&lt;/html&gt;</code></pre><p class="file">public/style.css (ajout, à la fin)</p><pre class="code "><code data-hl>/* Séance 7 : la connexion, à droite de l&#x27;en-tête */
-.compte { display: flex; align-items: center; gap: 12px; }
-.compte form { margin: 0; }
-.moi { display: flex; align-items: center; gap: 8px; font-weight: 700; text-decoration: none; }
-button.petit { padding: 5px 12px; font-size: 14px; }</code></pre><p class="tuto-test"><b>Vérifier :</b> les pages s’affichent comme avant, avec « Connexion » à droite de l’en-tête. Le lien mène encore à « Page introuvable » : la connexion arrive à l’étape suivante.</p><div class="tuto-panne"><b>En cas de problème :</b> « Undefined variable $connecte » dans le layout : <code>AbstractController.php</code> n’a pas été remplacé.</div>
-</article>
-<article class="tile s4 tuto-etape">
-  <div class="tile-head"><span class="tuto-num">09</span><div><p class="eyebrow">Étape 9</p><h3 class="section-title sm">Se connecter, se déconnecter, et réserver l’ajout</h3></div></div>
-  <div class="tuto-texte">Un contrôleur de plus, <code>AuthController</code>, avec trois actions : afficher le formulaire, le vérifier, se déconnecter. Les règles de la notion 03 n’ont pas changé : un seul message d’échec, que l’adresse soit inconnue ou le mot de passe faux (422) ; la déconnexion est un formulaire POST avec jeton, jamais un simple lien. Après la connexion, direction le parc : c’est l’outil de travail de l’équipe. Le front controller déclare les trois routes, et sa fabrique sait créer les nouveaux contrôleurs (celui du tableau de bord arrive à l’étape 10). Enfin, une ligne tout en haut de <code>create()</code> et de <code>store()</code> réserve l’ajout à l’équipe.</div>
-  <p class="file">src/Controller/AuthController.php</p><pre class="code "><code data-hl>&lt;?php
-declare(strict_types=1);
-
-namespace App\Controller;
-
-use App\Core\Auth;
-use App\Repository\UtilisateurRepository;
-
-// Se connecter et se déconnecter (séance 7, notion 03)
-class AuthController extends AbstractController
-{
-    public function __construct(private UtilisateurRepository $utilisateurs) {}
-
-    // GET /connexion : le formulaire de connexion
-    public function formulaire(): void
-    {
-        // Déjà connecté : le formulaire ne sert à rien
-        if (Auth::utilisateur() !== null) {
-            $this-&gt;rediriger(&#x27;/equipements&#x27;);
-        }
-        $this-&gt;render(&#x27;auth/connexion&#x27;, [&#x27;titre&#x27; =&gt; &#x27;Connexion&#x27;, &#x27;email&#x27; =&gt; &#x27;&#x27;, &#x27;erreur&#x27; =&gt; &#x27;&#x27;]);
-    }
-
-    // POST /connexion : vérifier l&#x27;adresse et le mot de passe
-    public function connexion(): void
-    {
-        $this-&gt;verifierCsrf();
-
-        // 1. Lire. Le mot de passe ne passe pas par trim() : une espace peut en faire partie.
-        $email = trim($_POST[&#x27;email&#x27;] ?? &#x27;&#x27;);
-        $motDePasse = $_POST[&#x27;mot_de_passe&#x27;] ?? &#x27;&#x27;;
-
-        // 2. Chercher le compte par son adresse, puis vérifier le mot de passe
-        $utilisateur = $this-&gt;utilisateurs-&gt;findByEmail($email);
-        if ($utilisateur === null || !$utilisateur-&gt;verifierMotDePasse($motDePasse)) {
-            // UN SEUL message, que l&#x27;adresse soit inconnue ou le mot de passe faux :
-            // deux messages différents diraient à un pirate quelles adresses ont un compte
-            $this-&gt;render(&#x27;auth/connexion&#x27;, [
-                &#x27;titre&#x27; =&gt; &#x27;Connexion&#x27;,
-                &#x27;email&#x27; =&gt; $email,             // l&#x27;adresse est réaffichée ; le mot de passe, jamais
-                &#x27;erreur&#x27; =&gt; &#x27;Adresse ou mot de passe incorrect&#x27;,
-            ], 422);
-            return;
-        }
-
-        // 3. C&#x27;est bon : retenir l&#x27;utilisateur dans la session, puis direction le parc
-        Auth::connecter($utilisateur-&gt;getId(), $utilisateur-&gt;getPrenom());
-        $this-&gt;rediriger(&#x27;/equipements&#x27;, &#x27;Bonjour &#x27; . $utilisateur-&gt;getPrenom() . &#x27; !&#x27;);
-    }
-
-    // POST /deconnexion : un formulaire avec son jeton, pas un simple lien (notion 03)
-    public function deconnexion(): void
-    {
-        $this-&gt;verifierCsrf();
-        Auth::deconnecter();
-        $this-&gt;rediriger(&#x27;/equipements&#x27;, &#x27;Vous êtes déconnecté&#x27;);
-    }
-}</code></pre><p class="file">templates/auth/connexion.php</p><pre class="code "><code data-hl>&lt;?php
-// Le formulaire de connexion. Variables : $email (réaffiché après une erreur ; le mot de passe, jamais),
-// $erreur (le message d&#x27;échec, ou &#x27;&#x27;), $csrf (le jeton, donné par render())
-?&gt;
-&lt;h1&gt;Connexion&lt;/h1&gt;
-&lt;p&gt;L’ajout d’équipements et le tableau de bord sont réservés à l’équipe de la Matériothèque.&lt;/p&gt;
-
-&lt;form method=&quot;post&quot; action=&quot;/connexion&quot; class=&quot;formulaire&quot;&gt;
-  &lt;input type=&quot;hidden&quot; name=&quot;csrf&quot; value=&quot;&lt;?= e($csrf) ?&gt;&quot;&gt;
-
-  &lt;label for=&quot;email&quot;&gt;Adresse e-mail&lt;/label&gt;
-  &lt;input type=&quot;email&quot; id=&quot;email&quot; name=&quot;email&quot; value=&quot;&lt;?= e($email) ?&gt;&quot; autocomplete=&quot;email&quot;&gt;
-
-  &lt;!-- Pas de value=&quot;…&quot; : un mot de passe n&#x27;est jamais réaffiché.
-       autocomplete=&quot;current-password&quot; : le gestionnaire de mots de passe le remplit. --&gt;
-  &lt;label for=&quot;mot_de_passe&quot;&gt;Mot de passe&lt;/label&gt;
-  &lt;input type=&quot;password&quot; id=&quot;mot_de_passe&quot; name=&quot;mot_de_passe&quot; autocomplete=&quot;current-password&quot;&gt;
-  &lt;?php if ($erreur !== &#x27;&#x27;): ?&gt;&lt;p class=&quot;erreur&quot;&gt;&lt;?= e($erreur) ?&gt;&lt;/p&gt;&lt;?php endif; ?&gt;
-
-  &lt;button&gt;Se connecter&lt;/button&gt;
-&lt;/form&gt;</code></pre><p class="file">public/index.php (remplace tout le fichier)</p><pre class="code "><code data-hl>&lt;?php
+&lt;/html&gt;</code></pre><p class="file">public/index.php (remplace la version de la séance 6)</p><pre class="code "><code data-hl>&lt;?php
 declare(strict_types=1);
 
 // Le front controller : TOUTES les requêtes du site arrivent dans ce fichier.
@@ -5188,6 +6209,7 @@ session_start([&#x27;cookie_httponly&#x27; =&gt; true, &#x27;cookie_samesite&#x2
 
 // Sans Composer : notre chargeur de classes (il charge aussi helpers.php)
 require __DIR__ . &#x27;/../src/autoload.php&#x27;;
+require __DIR__ . &#x27;/../lib/dompdf/autoload.inc.php&#x27;;   // Dompdf (notion 05) : il charge ses propres classes
 
 use App\Controller\{AuthController, CompteController, EquipementController, ErreurController};
 use App\Core\{Database, Router};
@@ -5208,10 +6230,15 @@ $router-&gt;get(&#x27;/equipements&#x27;, [EquipementController::class, &#x27;in
 $router-&gt;get(&#x27;/equipements/nouveau&#x27;, [EquipementController::class, &#x27;create&#x27;]);
 $router-&gt;post(&#x27;/equipements&#x27;, [EquipementController::class, &#x27;store&#x27;]);
 $router-&gt;get(&#x27;/equipements/{id}&#x27;, [EquipementController::class, &#x27;show&#x27;]);
+$router-&gt;get(&#x27;/equipements/{id}/pdf&#x27;, [EquipementController::class, &#x27;pdf&#x27;]);
 // Séance 7 : se connecter, se déconnecter
 $router-&gt;get(&#x27;/connexion&#x27;, [AuthController::class, &#x27;formulaire&#x27;]);
 $router-&gt;post(&#x27;/connexion&#x27;, [AuthController::class, &#x27;connexion&#x27;]);
 $router-&gt;post(&#x27;/deconnexion&#x27;, [AuthController::class, &#x27;deconnexion&#x27;]);
+// Séance 7 : le tableau de bord, réservé à l&#x27;équipe
+$router-&gt;get(&#x27;/compte&#x27;, [CompteController::class, &#x27;index&#x27;]);
+$router-&gt;post(&#x27;/compte&#x27;, [CompteController::class, &#x27;modifier&#x27;]);
+$router-&gt;post(&#x27;/compte/avatar&#x27;, [CompteController::class, &#x27;avatar&#x27;]);
 
 // 3. La fabrique : comment créer chaque contrôleur, avec les repositories dont il a besoin.
 //    « use ($pdo) » permet à la fonction d&#x27;utiliser la variable $pdo créée plus haut.
@@ -5219,7 +6246,7 @@ $fabrique = function (string $classe) use ($pdo): object {
     return match ($classe) {
         EquipementController::class =&gt; new EquipementController(new EquipementRepository($pdo)),
         AuthController::class =&gt; new AuthController(new UtilisateurRepository($pdo)),
-        // Le tableau de bord (étape 10) a besoin des comptes ET des équipements
+        // Le tableau de bord a besoin des comptes ET des équipements
         CompteController::class =&gt; new CompteController(new UtilisateurRepository($pdo), new EquipementRepository($pdo)),
     };
 };
@@ -5228,100 +6255,54 @@ $fabrique = function (string $classe) use ($pdo): object {
 $trouvee = $router-&gt;dispatch($_SERVER[&#x27;REQUEST_METHOD&#x27;], $_SERVER[&#x27;REQUEST_URI&#x27;], $fabrique);
 if (!$trouvee) {
     (new ErreurController())-&gt;introuvable();
-}</code></pre><p class="file">src/Controller/EquipementController.php · create() (le début : une ligne en plus)</p><pre class="code "><code data-hl>    // GET /equipements/nouveau : le formulaire vide, réservé à l&#x27;équipe (séance 7)
-    public function create(): void
-    {
-        $this-&gt;exigerConnexion();   // un visiteur non connecté part vers /connexion, et le script s&#x27;arrête
+}</code></pre><p class="file">public/style.css (remplace la version de la séance 6)</p><pre class="code "><code data-hl>/* Mise en page simple de la Matériothèque */
+body { font-family: system-ui, sans-serif; max-width: 820px; margin: 40px auto; padding: 0 20px; color: #16181d; background: #eceef2; }
+h1 { margin-bottom: 4px; }
+h2 { margin-top: 32px; }
+.date { color: #5b6270; margin-top: 0; }
+table { width: 100%; border-collapse: collapse; background: #fff; border-radius: 12px; overflow: hidden; }
+th, td { text-align: left; padding: 10px 14px; border-bottom: 1px solid #e3e6eb; }
+th { background: #e8efff; }
+.badge { display: inline-block; padding: 3px 10px; border-radius: 999px; font-size: 14px; font-weight: 600; }
+.disponible, .en_cours { background: #e2f6ea; color: #14532d; }
+.sorti { background: #ffeede; color: #7c2d12; }
+.en_retard { background: #ffe8e6; color: #991b1b; }
+.refus li { background: #fff; padding: 8px 14px; margin-bottom: 6px; border-radius: 10px; list-style: none; }
+.refus { padding: 0; }
 
-        $this-&gt;render(&#x27;equipement/form&#x27;, [</code></pre><p class="file">src/Controller/EquipementController.php · store() (le début : une ligne en plus)</p><pre class="code "><code data-hl>    // POST /equipements : recevoir le formulaire d&#x27;ajout, réservé à l&#x27;équipe (séance 7)
-    public function store(): void
-    {
-        // 0. Réservé à l&#x27;équipe : AVANT tout le reste
-        $this-&gt;exigerConnexion();
+/* Séance 6 : l&#x27;en-tête, le menu et la fiche */
+a { color: #1d4ed8; }
+.entete { display: flex; align-items: center; justify-content: space-between; gap: 16px; background: #fff; padding: 14px 20px; border-radius: 14px; }
+.logo { font-weight: 800; text-decoration: none; color: #16181d; }
+nav { display: flex; gap: 16px; }
+.fiche { display: grid; grid-template-columns: 180px 1fr; gap: 8px 16px; background: #fff; padding: 16px 20px; border-radius: 12px; }
+.fiche dt { font-weight: 700; }
+.fiche dd { margin: 0; }
 
-        // 1. Le formulaire vient-il bien de notre site ?</code></pre><p class="tuto-test"><b>Vérifier :</b> un mauvais mot de passe, ou une adresse inconnue → le même message, « Adresse ou mot de passe incorrect » (422). Nadia avec <code>lampe-boussole-34</code> → le parc, « Bonjour Nadia ! », et son prénom dans l’en-tête ; dans les outils de développement (Application → Cookies), <code>PHPSESSID</code> a changé. « Déconnexion » → « Vous êtes déconnecté ». Déconnecté, « Ajouter » mène à la connexion, avec « Connectez-vous pour accéder à cette page ».</p><div class="tuto-panne"><b>En cas de problème :</b> « Formulaire expiré ou invalide » (403) : le champ caché <code>csrf</code> manque dans le formulaire de connexion ou de déconnexion. « Class &quot;App\Controller\AuthController&quot; not found » : le fichier n’est pas dans <code>src/Controller/</code>, ou son nom ne correspond pas à la classe.</div>
-</article>
-<article class="tile s4 tuto-etape">
-  <div class="tile-head"><span class="tuto-num">10</span><div><p class="eyebrow">Étape 10</p><h3 class="section-title sm">Le tableau de bord</h3></div></div>
-  <div class="tuto-texte">Une page réservée, <code>/compte</code>, où mène le prénom de l’en-tête. La session ne garde que l’id et le prénom : <code>utilisateurConnecte()</code> relit le compte dans la base (s’il a été supprimé entre-temps, l’utilisateur est déconnecté). Le tableau de bord montre aussi le parc en chiffres, calculés à partir de <code>findAll()</code> : pas de nouveau SQL. Deux commentaires marquent la place des formulaires des étapes 11 et 12.</div>
-  <p class="file">public/index.php (ajout, sous la route /deconnexion)</p><pre class="code "><code data-hl>// Séance 7 : le tableau de bord, réservé à l&#x27;équipe
-$router-&gt;get(&#x27;/compte&#x27;, [CompteController::class, &#x27;index&#x27;]);</code></pre><p class="file">src/Controller/CompteController.php</p><pre class="code "><code data-hl>&lt;?php
-declare(strict_types=1);
+/* Les formulaires et les messages */
+.flash { background: #e2f6ea; color: #14532d; padding: 10px 16px; border-radius: 12px; font-weight: 600; }
+.alerte { background: #ffe8e6; color: #991b1b; padding: 10px 16px; border-radius: 12px; }
+.formulaire { display: grid; gap: 6px; max-width: 480px; background: #fff; padding: 20px; border-radius: 12px; }
+.formulaire label { font-weight: 600; margin-top: 8px; }
+.formulaire input, .formulaire select { font: inherit; padding: 8px 10px; border: 1.5px solid #cbd5e1; border-radius: 8px; }
+.formulaire fieldset { border: 1.5px dashed #cbd5e1; border-radius: 10px; display: grid; gap: 6px; }
+.erreur { color: #b91c1c; margin: 0; font-size: 14px; }
+.actions { display: flex; gap: 12px; align-items: center; margin-top: 16px; }
+button, .bouton { font: inherit; font-weight: 700; padding: 8px 16px; border-radius: 999px; border: 0; background: #16181d; color: #fff; cursor: pointer; text-decoration: none; }
+button.danger { background: #b91c1c; }
 
-namespace App\Controller;
+/* Séance 7 : la recherche et la photo */
+.recherche { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; background: #fff; padding: 14px 16px; border-radius: 12px; margin: 16px 0; }
+.recherche input, .recherche select { font: inherit; padding: 8px 10px; border: 1.5px solid #cbd5e1; border-radius: 8px; }
+.photo { max-width: 100%; border-radius: 12px; margin: 12px 0; }
 
-use App\Core\Auth;
-use App\Entity\Utilisateur;
-use App\Repository\{EquipementRepository, UtilisateurRepository};
-use App\Service\{EnvoiImage, EnvoiMail};   // la photo de profil (étape 12) et le mail (étape 13)
+/* Séance 7 : la connexion, à droite de l&#x27;en-tête */
+.compte { display: flex; align-items: center; gap: 12px; }
+.compte form { margin: 0; }
+.moi { display: flex; align-items: center; gap: 8px; font-weight: 700; text-decoration: none; }
+button.petit { padding: 5px 12px; font-size: 14px; }
 
-// Le tableau de bord de l&#x27;utilisateur connecté : ses informations, sa photo de profil (séance 7)
-class CompteController extends AbstractController
-{
-    public function __construct(
-        private UtilisateurRepository $utilisateurs,
-        private EquipementRepository $equipements,
-    ) {}
-
-    // GET /compte : le tableau de bord
-    public function index(): void
-    {
-        $this-&gt;afficher($this-&gt;utilisateurConnecte());
-    }
-
-    // L&#x27;utilisateur connecté, relu dans la base : la session ne garde que son id et son prénom
-    private function utilisateurConnecte(): Utilisateur
-    {
-        $connecte = $this-&gt;exigerConnexion();          // pas connecté : direction /connexion
-        $utilisateur = $this-&gt;utilisateurs-&gt;find($connecte[&#x27;id&#x27;]);
-        if ($utilisateur === null) {
-            // Le compte a été supprimé entre-temps (dans phpMyAdmin…) : on déconnecte
-            Auth::deconnecter();
-            $this-&gt;rediriger(&#x27;/connexion&#x27;, &#x27;Ce compte n’existe plus&#x27;);
-        }
-        return $utilisateur;
-    }
-
-    // Afficher le tableau de bord.
-    //   $saisie  : ce qui a été tapé dans « Mes informations » (null = les valeurs du compte)
-    //   $erreurs : un message par champ refusé ; $code : 422 quand un formulaire est refusé
-    private function afficher(Utilisateur $utilisateur, ?array $saisie = null, array $erreurs = [], int $code = 200): void
-    {
-        // Le parc en chiffres : array_filter garde les équipements disponibles, count les compte
-        $parc = $this-&gt;equipements-&gt;findAll();
-        $disponibles = count(array_filter($parc, fn($e) =&gt; $e-&gt;estDisponible()));
-
-        $this-&gt;render(&#x27;compte/index&#x27;, [
-            &#x27;titre&#x27; =&gt; &#x27;Tableau de bord&#x27;,
-            &#x27;utilisateur&#x27; =&gt; $utilisateur,
-            &#x27;chiffres&#x27; =&gt; [&#x27;total&#x27; =&gt; count($parc), &#x27;disponibles&#x27; =&gt; $disponibles, &#x27;sortis&#x27; =&gt; count($parc) - $disponibles],
-            &#x27;saisie&#x27; =&gt; $saisie ?? [&#x27;prenom&#x27; =&gt; $utilisateur-&gt;getPrenom(), &#x27;email&#x27; =&gt; $utilisateur-&gt;getEmail()],
-            &#x27;erreurs&#x27; =&gt; $erreurs,
-        ], $code);
-    }
-}</code></pre><p class="file">templates/compte/index.php</p><pre class="code "><code data-hl>&lt;?php
-// Le tableau de bord de l&#x27;utilisateur connecté (séance 7).
-// Variables : $utilisateur (un objet Utilisateur), $chiffres (le parc en chiffres),
-// $saisie et $erreurs (pour les formulaires des étapes 11 et 12), $csrf (le jeton, donné par render())
-?&gt;
-&lt;h1&gt;Tableau de bord&lt;/h1&gt;
-&lt;p class=&quot;date&quot;&gt;Bonjour &lt;?= e($utilisateur-&gt;getPrenom()) ?&gt; · &lt;?= e($utilisateur-&gt;getEmail()) ?&gt; · compte créé le &lt;?= $utilisateur-&gt;getCreeLe() ?&gt;&lt;/p&gt;
-
-&lt;div class=&quot;tableau&quot;&gt;
-  &lt;section class=&quot;carte&quot;&gt;
-    &lt;h2&gt;Le parc en chiffres&lt;/h2&gt;
-    &lt;p class=&quot;chiffres&quot;&gt;
-      &lt;span&gt;&lt;b&gt;&lt;?= $chiffres[&#x27;total&#x27;] ?&gt;&lt;/b&gt; équipements&lt;/span&gt;
-      &lt;span&gt;&lt;b&gt;&lt;?= $chiffres[&#x27;disponibles&#x27;] ?&gt;&lt;/b&gt; disponibles&lt;/span&gt;
-      &lt;span&gt;&lt;b&gt;&lt;?= $chiffres[&#x27;sortis&#x27;] ?&gt;&lt;/b&gt; sortis&lt;/span&gt;
-    &lt;/p&gt;
-    &lt;p&gt;&lt;a class=&quot;bouton&quot; href=&quot;/equipements/nouveau&quot;&gt;Ajouter un équipement&lt;/a&gt;&lt;/p&gt;
-  &lt;/section&gt;
-
-  &lt;!-- Mes informations : étape 11 --&gt;
-
-  &lt;!-- Ma photo de profil : étape 12 --&gt;
-&lt;/div&gt;</code></pre><p class="file">public/style.css (ajout, à la fin)</p><pre class="code "><code data-hl>/* Séance 7 : le tableau de bord, et la photo de profil (ronde, quelle que soit la forme de l&#x27;image) */
+/* Séance 7 : le tableau de bord, et la photo de profil (ronde, quelle que soit la forme de l&#x27;image) */
 .tableau { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; align-items: start; }
 .carte { background: #fff; padding: 16px 20px; border-radius: 12px; }
 .carte h2 { margin-top: 0; }
@@ -5329,280 +6310,16 @@ class CompteController extends AbstractController
 .chiffres { display: flex; gap: 24px; }
 .chiffres b { display: block; font-size: 28px; }
 .avatar { width: 32px; height: 32px; border-radius: 50%; object-fit: cover; }
-.avatar.grand { width: 96px; height: 96px; }</code></pre><p class="tuto-test"><b>Vérifier :</b> connecté, un clic sur votre prénom → « Tableau de bord », votre adresse, la date de création du compte et le parc en chiffres. Déconnecté, <code>/compte</code> → la page de connexion.</p><div class="tuto-panne"><b>En cas de problème :</b> « Call to undefined method … afficher() » ou une page blanche : vérifiez que tout le fichier <code>CompteController.php</code> a été copié.</div>
+.avatar.grand { width: 96px; height: 96px; }</code></pre><p class="file">Terminal · Windows : le site, qui confie ses mails à Mailpit</p><pre class="code "><code>php -d SMTP=localhost -d smtp_port=1025 -S localhost:8000 -t public</code></pre><p class="file">Terminal · Mac et Linux : le site, qui confie ses mails à Mailpit</p><pre class="code "><code>php -d sendmail_path=&quot;$(which mailpit) sendmail&quot; -S localhost:8000 -t public</code></pre><p class="tuto-test"><b>Vérifier :</b> <code>http://localhost:8000</code> affiche le parc, avec le formulaire de recherche, et « Connexion » à droite de l’en-tête. Pour voir le chargeur au travail, ajoutez provisoirement <code>echo $chemin, '&lt;br&gt;';</code> avant le <code>require</code> de <code>src/autoload.php</code> : la page liste les fichiers chargés, une douzaine, et seulement ceux dont elle a besoin.</p><div class="tuto-panne"><b>En cas de problème :</b> « Failed opening required '…/vendor/autoload.php' » : l’ancien <code>public/index.php</code> est resté. « Class "App\…" not found » : le fichier n’est pas là où le nom de la classe l’annonce (majuscules comprises : Mac et Linux y tiennent, Windows non). « Class "Dompdf\Dompdf" not found » ou « …/lib/dompdf/autoload.inc.php » : Dompdf (étape 11). « Connexion à la base impossible » : le <code>.env</code> (étapes 1 et 5). « Undefined variable $connecte » : <code>AbstractController.php</code> n’a pas été remplacé.</div>
 </article>
 <article class="tile s4 tuto-etape">
-  <div class="tile-head"><span class="tuto-num">11</span><div><p class="eyebrow">Étape 11</p><h3 class="section-title sm">Modifier ses informations</h3></div></div>
-  <div class="tuto-texte">Un formulaire POST avec jeton, traité comme l’ajout d’un équipement : lire, valider, réafficher en cas d’erreur (422), sinon enregistrer et rediriger. L’adresse sert à se connecter : elle doit être valide (<code>filter_var()</code>) et ne pas être celle d’un autre compte. Après l’enregistrement, la copie du prénom gardée dans la session est mise à jour : sinon l’en-tête afficherait l’ancien prénom jusqu’à la prochaine connexion.</div>
-  <p class="file">public/index.php (ajout, sous la route GET /compte)</p><pre class="code "><code data-hl>$router-&gt;post(&#x27;/compte&#x27;, [CompteController::class, &#x27;modifier&#x27;]);</code></pre><p class="file">src/Controller/CompteController.php · modifier() (ajout, sous index())</p><pre class="code "><code data-hl>    // POST /compte : modifier son prénom et son adresse (étape 11)
-    public function modifier(): void
-    {
-        $utilisateur = $this-&gt;utilisateurConnecte();
-        $this-&gt;verifierCsrf();
-
-        // 1. Lire et nettoyer la saisie ; l&#x27;adresse est rangée en minuscules
-        $saisie = [
-            &#x27;prenom&#x27; =&gt; trim($_POST[&#x27;prenom&#x27;] ?? &#x27;&#x27;),
-            &#x27;email&#x27; =&gt; strtolower(trim($_POST[&#x27;email&#x27;] ?? &#x27;&#x27;)),
-        ];
-
-        // 2. Valider : un message par champ refusé
-        $erreurs = [];
-        if ($saisie[&#x27;prenom&#x27;] === &#x27;&#x27; || mb_strlen($saisie[&#x27;prenom&#x27;]) &gt; 60) {
-            $erreurs[&#x27;prenom&#x27;] = &#x27;Le prénom est obligatoire (60 caractères au plus)&#x27;;
-        }
-        if (mb_strlen($saisie[&#x27;email&#x27;]) &gt; 180 || !filter_var($saisie[&#x27;email&#x27;], FILTER_VALIDATE_EMAIL)) {
-            $erreurs[&#x27;email&#x27;] = &#x27;Adresse e-mail invalide&#x27;;
-        } else {
-            // L&#x27;adresse sert à se connecter : deux comptes ne peuvent pas avoir la même
-            $autre = $this-&gt;utilisateurs-&gt;findByEmail($saisie[&#x27;email&#x27;]);
-            if ($autre !== null &amp;&amp; $autre-&gt;getId() !== $utilisateur-&gt;getId()) {
-                $erreurs[&#x27;email&#x27;] = &#x27;Cette adresse est déjà celle d’un autre compte&#x27;;
-            }
-        }
-        if ($erreurs !== []) {
-            $this-&gt;afficher($utilisateur, $saisie, $erreurs, 422);   // le formulaire revient, rempli
-            return;
-        }
-
-        // 3. Enregistrer : l&#x27;objet, la base, puis la copie du prénom gardée dans la session
-        $utilisateur-&gt;modifierProfil($saisie[&#x27;prenom&#x27;], $saisie[&#x27;email&#x27;]);
-        $this-&gt;utilisateurs-&gt;modifierProfil($utilisateur);
-        Auth::changerPrenom($utilisateur-&gt;getPrenom());
-
-        $this-&gt;rediriger(&#x27;/compte&#x27;, &#x27;Informations enregistrées&#x27;);
-    }</code></pre><p class="file">templates/compte/index.php (à la place du commentaire « Mes informations : étape 11 »)</p><pre class="code "><code data-hl>  &lt;section class=&quot;carte&quot;&gt;
-    &lt;h2&gt;Mes informations&lt;/h2&gt;
-    &lt;form method=&quot;post&quot; action=&quot;/compte&quot; class=&quot;formulaire&quot;&gt;
-      &lt;input type=&quot;hidden&quot; name=&quot;csrf&quot; value=&quot;&lt;?= e($csrf) ?&gt;&quot;&gt;
-
-      &lt;label for=&quot;prenom&quot;&gt;Prénom&lt;/label&gt;
-      &lt;input id=&quot;prenom&quot; name=&quot;prenom&quot; value=&quot;&lt;?= e($saisie[&#x27;prenom&#x27;]) ?&gt;&quot; autocomplete=&quot;given-name&quot;&gt;
-      &lt;?php if (isset($erreurs[&#x27;prenom&#x27;])): ?&gt;&lt;p class=&quot;erreur&quot;&gt;&lt;?= e($erreurs[&#x27;prenom&#x27;]) ?&gt;&lt;/p&gt;&lt;?php endif; ?&gt;
-
-      &lt;label for=&quot;email&quot;&gt;Adresse e-mail (elle sert à se connecter)&lt;/label&gt;
-      &lt;input type=&quot;email&quot; id=&quot;email&quot; name=&quot;email&quot; value=&quot;&lt;?= e($saisie[&#x27;email&#x27;]) ?&gt;&quot; autocomplete=&quot;email&quot;&gt;
-      &lt;?php if (isset($erreurs[&#x27;email&#x27;])): ?&gt;&lt;p class=&quot;erreur&quot;&gt;&lt;?= e($erreurs[&#x27;email&#x27;]) ?&gt;&lt;/p&gt;&lt;?php endif; ?&gt;
-
-      &lt;button&gt;Enregistrer&lt;/button&gt;
-    &lt;/form&gt;
-  &lt;/section&gt;</code></pre><p class="tuto-test"><b>Vérifier :</b> prénom vide → « Le prénom est obligatoire » (422), et le formulaire garde la saisie ; <code>karim@campus.fr</code> → « Cette adresse est déjà celle d’un autre compte » ; « Nadia B. » → « Informations enregistrées », et l’en-tête suit ; <code>&lt;b&gt;Nadia&lt;/b&gt;</code> → affiché comme du texte, partout. Après un changement d’adresse, on se connecte avec la nouvelle.</p><div class="tuto-panne"><b>En cas de problème :</b> L’en-tête garde l’ancien prénom : la ligne <code>Auth::changerPrenom(…)</code> manque.</div>
+  <div class="tile-head"><span class="tuto-num">13</span><div><p class="eyebrow">Étape 13</p><h3 class="section-title sm">Le tour complet, notion par notion</h3></div></div>
+  <div class="tuto-texte"><p>Le site est en place : suivez ce parcours dans l’ordre, il passe par chaque notion. Si un résultat diffère, l’encadré « En cas de problème » de l’étape de la notion donne les causes les plus fréquentes.</p><ol><li><b>La recherche</b> (notion 01) : « mac » → PC-02 seul ; « Micros » → MIC-07, et la liste reste sur « Micros » ; <code>' OR 1=1 --</code> → aucun résultat (les marqueurs protègent) ; <code>&lt;script&gt;</code> → réaffiché comme du texte.</li><li><b>La connexion</b> (notion 03) : déconnecté, « Ajouter » mène à la connexion, avec « Connectez-vous pour accéder à cette page » ; un mauvais mot de passe ou une adresse inconnue → le même message, « Adresse ou mot de passe incorrect » ; Nadia → le parc, « Bonjour Nadia ! », et, dans les outils de développement (Application → Cookies), <code>PHPSESSID</code> a changé.</li><li><b>La photo</b> (notion 02) : un ajout sans photo est accepté ; un faux JPEG (un texte renommé en <code>.jpg</code>) → « Formats acceptés : JPEG, PNG ou WebP » ; une vraie image → la fiche l’affiche, réduite à 600 px de large.</li><li><b>Le tableau de bord</b> : un clic sur le prénom → les informations et le parc en chiffres ; l’adresse <code>karim@campus.fr</code> → « Cette adresse est déjà celle d’un autre compte » ; « Nadia B. » → « Informations enregistrées », et l’en-tête suit ; <code>&lt;b&gt;Nadia&lt;/b&gt;</code> → affiché comme du texte, partout.</li><li><b>Le mail</b> (notion 04), dans Mailpit (<code>http://localhost:8025</code>) : le changement de prénom a envoyé « Matériothèque : vos informations ont été modifiées », avec le tableau avant / après ; une adresse changée → le mail part à l’ancienne ; « Enregistrer » sans rien changer → « Aucune modification », et pas de mail.</li><li><b>La photo de profil</b> : sans fichier → « Choisissez une image » ; une vraie photo → dans le tableau de bord et, en petit, dans l’en-tête ; une deuxième remplace la première ; Karim, sans photo, garde la silhouette.</li><li><b>La fiche PDF</b> (notion 05) : « Fiche PDF » → la fiche s’ouvre dans le navigateur, avec la photo ; <code>/equipements/999/pdf</code> → la page 404 ; le PDF reste public, même déconnecté.</li><li><b>La déconnexion</b> : « Déconnexion » → « Vous êtes déconnecté », et « Ajouter » mène de nouveau à la connexion.</li></ol></div>
+  
 </article>
 <article class="tile s4 tuto-etape">
-  <div class="tile-head"><span class="tuto-num">12</span><div><p class="eyebrow">Étape 12</p><h3 class="section-title sm">La photo de profil</h3></div></div>
-  <div class="tuto-texte">Le service de l’étape 5 sert une deuxième fois : mêmes vérifications, une miniature de 200 px, rangée sous le nom <code>utilisateur-&lt;id&gt;.jpg</code> dans <code>public/avatars/</code>. Ici, l’image est obligatoire : c’est le seul champ du formulaire. Deux fonctions dans <code>helpers.php</code>, pour que le contrôleur, le tableau de bord et le layout cherchent la photo au même endroit ; sans photo, une silhouette par défaut. <code>?v=…</code> change quand la photo change : le navigateur charge alors la nouvelle au lieu de réafficher l’ancienne, gardée dans son cache. En CSS (étape 10), <code>object-fit: cover</code> remplit le rond sans déformer l’image.</div>
-  <p class="file">public/index.php (ajout, sous la route POST /compte)</p><pre class="code "><code data-hl>$router-&gt;post(&#x27;/compte/avatar&#x27;, [CompteController::class, &#x27;avatar&#x27;]);</code></pre><p class="file">src/Controller/CompteController.php · avatar() (ajout, sous modifier())</p><pre class="code "><code data-hl>    // POST /compte/avatar : changer sa photo de profil (étape 12)
-    public function avatar(): void
-    {
-        $utilisateur = $this-&gt;utilisateurConnecte();
-        $this-&gt;verifierCsrf();
-
-        // Ici, l&#x27;image est obligatoire : c&#x27;est le seul champ du formulaire
-        $fichier = $_FILES[&#x27;avatar&#x27;] ?? null;
-        if ($fichier === null || $fichier[&#x27;error&#x27;] === UPLOAD_ERR_NO_FILE) {
-            $erreur = &#x27;Choisissez une image&#x27;;
-        } else {
-            $erreur = (new EnvoiImage())-&gt;verifier($fichier);   // le service des photos du parc (étape 5)
-        }
-        if ($erreur !== &#x27;&#x27;) {
-            $this-&gt;afficher($utilisateur, null, [&#x27;avatar&#x27; =&gt; $erreur], 422);
-            return;
-        }
-
-        // Une miniature de 200 px de large, rangée sous le nom utilisateur-&lt;id&gt;.jpg : elle remplace l&#x27;ancienne
-        (new EnvoiImage())-&gt;enregistrerMiniature($fichier, cheminAvatar($utilisateur-&gt;getId()), 200);
-        $this-&gt;rediriger(&#x27;/compte&#x27;, &#x27;Photo de profil enregistrée&#x27;);
-    }</code></pre><p class="file">src/helpers.php (ajout, à la fin)</p><pre class="code "><code data-hl>// Séance 7 : le fichier de la photo de profil d&#x27;un utilisateur, rangé dans public/avatars/
-function cheminAvatar(int $id): string
-{
-    return __DIR__ . &#x27;/../public/avatars/utilisateur-&#x27; . $id . &#x27;.jpg&#x27;;
-}
-
-// … et son adresse, pour &lt;img src=&quot;…&quot;&gt;. Pas encore de photo : la silhouette par défaut.
-function urlAvatar(int $id): string
-{
-    $fichier = cheminAvatar($id);
-    if (!is_file($fichier)) {
-        return &#x27;/avatars/defaut.svg&#x27;;
-    }
-    // ?v=… : la date de modification du fichier (filemtime). Elle change avec la photo :
-    // le navigateur charge alors la nouvelle au lieu de réafficher l&#x27;ancienne, gardée dans son cache.
-    return &#x27;/avatars/utilisateur-&#x27; . $id . &#x27;.jpg?v=&#x27; . filemtime($fichier);
-}</code></pre><p class="file">public/avatars/defaut.svg (créez le dossier avatars/, puis ce fichier)</p><pre class="code "><code data-hl>&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 64 64&quot;&gt;
-  &lt;rect width=&quot;64&quot; height=&quot;64&quot; fill=&quot;#e2e8f0&quot;/&gt;
-  &lt;circle cx=&quot;32&quot; cy=&quot;25&quot; r=&quot;11&quot; fill=&quot;#94a3b8&quot;/&gt;
-  &lt;path d=&quot;M12 58c1-12 10-19 20-19s19 7 20 19z&quot; fill=&quot;#94a3b8&quot;/&gt;
-&lt;/svg&gt;</code></pre><p class="file">templates/compte/index.php (à la place du commentaire « Ma photo de profil : étape 12 »)</p><pre class="code "><code data-hl>  &lt;section class=&quot;carte&quot;&gt;
-    &lt;h2&gt;Ma photo de profil&lt;/h2&gt;
-    &lt;img class=&quot;avatar grand&quot; src=&quot;&lt;?= e(urlAvatar($utilisateur-&gt;getId())) ?&gt;&quot; alt=&quot;Ma photo de profil&quot;&gt;
-
-    &lt;!-- Un fichier : enctype obligatoire, comme pour la photo d&#x27;un équipement --&gt;
-    &lt;form method=&quot;post&quot; action=&quot;/compte/avatar&quot; class=&quot;formulaire&quot; enctype=&quot;multipart/form-data&quot;&gt;
-      &lt;input type=&quot;hidden&quot; name=&quot;csrf&quot; value=&quot;&lt;?= e($csrf) ?&gt;&quot;&gt;
-      &lt;label for=&quot;avatar&quot;&gt;Nouvelle photo (JPEG, PNG ou WebP, 2 Mo maximum)&lt;/label&gt;
-      &lt;input type=&quot;file&quot; id=&quot;avatar&quot; name=&quot;avatar&quot; accept=&quot;image/jpeg, image/png, image/webp&quot;&gt;
-      &lt;?php if (isset($erreurs[&#x27;avatar&#x27;])): ?&gt;&lt;p class=&quot;erreur&quot;&gt;&lt;?= e($erreurs[&#x27;avatar&#x27;]) ?&gt;&lt;/p&gt;&lt;?php endif; ?&gt;
-      &lt;button&gt;Envoyer la photo&lt;/button&gt;
-    &lt;/form&gt;
-  &lt;/section&gt;</code></pre><p class="file">templates/layout.php (le lien du prénom : la photo en plus)</p><pre class="code "><code data-hl>        &lt;a class=&quot;moi&quot; href=&quot;/compte&quot;&gt;
-          &lt;img class=&quot;avatar&quot; src=&quot;&lt;?= e(urlAvatar($connecte[&#x27;id&#x27;])) ?&gt;&quot; alt=&quot;&quot;&gt;
-          &lt;?= e($connecte[&#x27;prenom&#x27;]) ?&gt;
-        &lt;/a&gt;</code></pre><p class="tuto-test"><b>Vérifier :</b> « Envoyer la photo » sans fichier → « Choisissez une image » (422) ; un faux JPEG → « Formats acceptés : JPEG, PNG ou WebP » ; une vraie photo → elle apparaît dans le tableau de bord et, en petit, dans l’en-tête ; une deuxième photo remplace la première. Karim, sans photo, garde la silhouette.</p><div class="tuto-panne"><b>En cas de problème :</b> La photo ne change pas à l’écran : le <code>?v=…</code> manque dans <code>urlAvatar()</code>, le navigateur réaffiche l’ancienne. « Call to undefined function cheminAvatar() » : <code>helpers.php</code> n’a pas été enregistré, ou il n’est plus chargé (la dernière ligne de <code>src/autoload.php</code>, étape 1). « failed to open stream » : le dossier <code>public/avatars/</code> n’existe pas.</div>
-</article>
-<article class="tile s4 tuto-etape">
-  <div class="tile-head"><span class="tuto-num">13</span><div><p class="eyebrow">Étape 13</p><h3 class="section-title sm">Le mail d’alerte</h3></div></div>
-  <div class="tuto-texte">Notion 04 : quand les informations d’un compte changent, un mail HTML part à l’<b>ancienne</b> adresse. Pourquoi l’ancienne ? Si quelqu’un d’autre a modifié le compte (un poste resté ouvert, une session volée), le vrai propriétaire est prévenu, à une adresse qu’il lit encore. Le HTML du mail vient d’une vue, comme une page : <code>capturer()</code>, ajoutée au contrôleur parent, le fabrique sans l’afficher (elle resservira pour le PDF). La fonction d’envoi de la notion 04 devient un service, <code>EnvoiMail</code>. Enfin, si rien n’a changé, pas d’enregistrement ni de mail.</div>
-  <p class="file">src/Service/EnvoiMail.php</p><pre class="code "><code data-hl>&lt;?php
-declare(strict_types=1);
-
-namespace App\Service;
-
-// Envoyer un mail écrit en HTML (séance 7, notion 04).
-// En local, mail() le confie à Mailpit, qui le garde et l&#x27;affiche (http://localhost:8025) : rien ne part vraiment.
-class EnvoiMail
-{
-    private const EXPEDITEUR_NOM = &#x27;Matériothèque du campus&#x27;;
-    private const EXPEDITEUR_ADRESSE = &#x27;materiotheque@campus.test&#x27;;
-
-    /** Renvoie true si le serveur de mail a accepté le mail (ce n&#x27;est pas une garantie qu&#x27;il arrivera). */
-    public function envoyerHtml(string $a, string $sujet, string $html): bool
-    {
-        $entetes = [
-            // Un en-tête n&#x27;accepte que l&#x27;ASCII : le nom accentué est encodé, comme le sujet
-            &#x27;From&#x27; =&gt; mb_encode_mimeheader(self::EXPEDITEUR_NOM, &#x27;UTF-8&#x27;) . &#x27; &lt;&#x27; . self::EXPEDITEUR_ADRESSE . &#x27;&gt;&#x27;,
-            &#x27;MIME-Version&#x27; =&gt; &#x27;1.0&#x27;,
-            &#x27;Content-Type&#x27; =&gt; &#x27;text/html; charset=UTF-8&#x27;,   // la messagerie affiche le contenu comme une page HTML
-        ];
-        // Les en-têtes en TABLEAU : PHP refuse alors un retour à la ligne caché dans une valeur (pas de Bcc: pirate)
-        return mail($a, mb_encode_mimeheader($sujet, &#x27;UTF-8&#x27;), $html, $entetes);
-    }
-}</code></pre><p class="file">src/Controller/AbstractController.php (ajout, à la fin de la classe)</p><pre class="code "><code data-hl>    // Séance 7 : fabriquer le HTML d&#x27;une vue SANS l&#x27;afficher, pour un mail ou un PDF.
-    // Comme render(), sans layout : ob_start() capture ce que la vue affiche, ob_get_clean() le rend en texte.
-    protected function capturer(string $vue, array $donnees = []): string
-    {
-        extract($donnees);
-        ob_start();
-        require __DIR__ . &#x27;/../../templates/&#x27; . $vue . &#x27;.php&#x27;;
-        return ob_get_clean();
-    }</code></pre><p class="file">templates/mail/profil-modifie.php</p><pre class="code "><code data-hl>&lt;?php
-/*
- * Le mail d&#x27;alerte envoyé quand un compte change (séance 7, notion 04).
- * Variables : $avant et $apres, deux tableaux [&#x27;prenom&#x27; =&gt; …, &#x27;email&#x27; =&gt; …].
- * Comme en notion 04 : un style=&quot;…&quot; dans chaque balise (les messageries ignorent souvent &lt;style&gt;),
- * chaque donnée saisie passe par e(), et les commentaires sont en PHP (un commentaire HTML partirait dans le mail).
- */
-?&gt;
-&lt;div style=&quot;font-family: Arial, sans-serif; max-width: 560px; color: #16181d;&quot;&gt;
-  &lt;h1 style=&quot;margin: 0 0 12px; font-size: 20px; color: #2563eb;&quot;&gt;Vos informations ont été modifiées&lt;/h1&gt;
-  &lt;p&gt;Bonjour &lt;?= e($apres[&#x27;prenom&#x27;]) ?&gt;,&lt;/p&gt;
-  &lt;p&gt;Les informations de votre compte de la Matériothèque viennent de changer :&lt;/p&gt;
-  &lt;table style=&quot;border-collapse: collapse; font-size: 15px;&quot;&gt;
-    &lt;tr style=&quot;background: #f1f5f9;&quot;&gt;
-      &lt;th style=&quot;padding: 8px; text-align: left;&quot;&gt;&lt;/th&gt;
-      &lt;th style=&quot;padding: 8px; text-align: left;&quot;&gt;Avant&lt;/th&gt;
-      &lt;th style=&quot;padding: 8px; text-align: left;&quot;&gt;Après&lt;/th&gt;
-    &lt;/tr&gt;
-    &lt;tr&gt;
-      &lt;td style=&quot;padding: 8px;&quot;&gt;&lt;b&gt;Prénom&lt;/b&gt;&lt;/td&gt;
-      &lt;td style=&quot;padding: 8px;&quot;&gt;&lt;?= e($avant[&#x27;prenom&#x27;]) ?&gt;&lt;/td&gt;
-      &lt;td style=&quot;padding: 8px;&quot;&gt;&lt;?= e($apres[&#x27;prenom&#x27;]) ?&gt;&lt;/td&gt;
-    &lt;/tr&gt;
-    &lt;tr&gt;
-      &lt;td style=&quot;padding: 8px;&quot;&gt;&lt;b&gt;Adresse&lt;/b&gt;&lt;/td&gt;
-      &lt;td style=&quot;padding: 8px;&quot;&gt;&lt;?= e($avant[&#x27;email&#x27;]) ?&gt;&lt;/td&gt;
-      &lt;td style=&quot;padding: 8px;&quot;&gt;&lt;?= e($apres[&#x27;email&#x27;]) ?&gt;&lt;/td&gt;
-    &lt;/tr&gt;
-  &lt;/table&gt;
-  &lt;p&gt;Ce n’est pas vous ? Prévenez tout de suite l’équipe de la Matériothèque.&lt;/p&gt;
-  &lt;p style=&quot;color: #5b6270; font-size: 13px;&quot;&gt;Message envoyé le &lt;?= date(&#x27;d/m/Y&#x27;) ?&gt;.&lt;/p&gt;
-&lt;/div&gt;</code></pre><p class="file">src/Controller/CompteController.php · modifier() (la fin : remplacez-la, à partir de « // 3. »)</p><pre class="code "><code data-hl>        // 3. Rien n&#x27;a changé : inutile d&#x27;enregistrer, et surtout d&#x27;envoyer un mail
-        $avant = [&#x27;prenom&#x27; =&gt; $utilisateur-&gt;getPrenom(), &#x27;email&#x27; =&gt; $utilisateur-&gt;getEmail()];
-        if ($saisie === $avant) {
-            $this-&gt;rediriger(&#x27;/compte&#x27;, &#x27;Aucune modification&#x27;);
-        }
-
-        // 4. Enregistrer : l&#x27;objet, la base, puis la copie du prénom gardée dans la session
-        $utilisateur-&gt;modifierProfil($saisie[&#x27;prenom&#x27;], $saisie[&#x27;email&#x27;]);
-        $this-&gt;utilisateurs-&gt;modifierProfil($utilisateur);
-        Auth::changerPrenom($utilisateur-&gt;getPrenom());
-
-        // 5. Le mail d&#x27;alerte, à l&#x27;ANCIENNE adresse : si quelqu&#x27;un d&#x27;autre a modifié le compte,
-        //    le vrai propriétaire est prévenu, à une adresse qu&#x27;il lit encore
-        $html = $this-&gt;capturer(&#x27;mail/profil-modifie&#x27;, [&#x27;avant&#x27; =&gt; $avant, &#x27;apres&#x27; =&gt; $saisie]);
-        $envoye = (new EnvoiMail())-&gt;envoyerHtml($avant[&#x27;email&#x27;], &#x27;Matériothèque : vos informations ont été modifiées&#x27;, $html);
-
-        $this-&gt;rediriger(&#x27;/compte&#x27;, $envoye
-            ? &#x27;Informations enregistrées : un mail de confirmation est parti à &#x27; . $avant[&#x27;email&#x27;]
-            : &#x27;Informations enregistrées, mais le mail de confirmation n’a pas pu partir (Mailpit est-il lancé ?)&#x27;);
-    }</code></pre><p class="tuto-test"><b>Vérifier :</b> dans Mailpit (<code>http://localhost:8025</code>) : changez votre prénom → un mail « Matériothèque : vos informations ont été modifiées », envoyé à votre adresse, avec le tableau avant / après ; changez votre adresse → le mail part à l’ancienne ; « Enregistrer » sans rien changer → « Aucune modification », et pas de mail.</p><div class="tuto-panne"><b>En cas de problème :</b> « n’a pas pu partir » : Mailpit n’est pas lancé, ou le serveur PHP a été lancé sans l’option <code>-d</code> de l’étape 1 (avec <code>display_errors</code> activé, comme sur WAMP, l’avertissement « Failed to connect to mailserver » s’affiche aussi). « Call to undefined method … capturer() » : la méthode n’a pas été ajoutée dans <code>AbstractController</code>.</div>
-</article>
-<article class="tile s4 tuto-etape">
-  <div class="tile-head"><span class="tuto-num">14</span><div><p class="eyebrow">Étape 14</p><h3 class="section-title sm">La fiche PDF, avec la photo</h3></div></div>
-  <div class="tuto-texte">Notion 05. Sans Composer, Dompdf s’installe comme dans la démo : sur la page « Releases » du projet (<code>github.com/dompdf/dompdf/releases</code>), l’archive <b>dompdf-3.1.4.zip</b>, dézippée dans un dossier <code>lib/</code> à la racine. Un seul fichier est à charger, <code>lib/dompdf/autoload.inc.php</code> : il charge Dompdf et les petites bibliothèques qu’il utilise, livrées dans l’archive. Notre chargeur laisse passer ces classes : leur nom ne commence pas par <code>App\</code>. Puis une route, une action, une vue : <code>pdf.php</code> est un document HTML complet (pas de layout), fabriqué par <code>capturer()</code>, comme le mail. La photo est glissée <b>dans</b> le document, encodée en base64 (<code>data:image/jpeg;base64,…</code>) : Dompdf n’a aucun fichier à aller chercher. Le lien « Fiche PDF » est déjà sur la fiche (étape 6).</div>
-  <p class="file">Le projet : Dompdf dans lib/</p><pre class="code "><code>materiotheque-s7/
-├── lib/
-│   └── dompdf/                le dossier dézippé de dompdf-3.1.4.zip
-│       ├── autoload.inc.php   le seul fichier à charger
-│       └── vendor/            Dompdf et ses bibliothèques, déjà dans l&#x27;archive
-├── public/
-├── src/
-└── templates/</code></pre><p class="file">public/index.php (ajout, sous notre chargeur)</p><pre class="code "><code data-hl>require __DIR__ . &#x27;/../lib/dompdf/autoload.inc.php&#x27;;   // Dompdf (notion 05) : il charge ses propres classes</code></pre><p class="file">public/index.php (ajout, sous la route /equipements/{id})</p><pre class="code "><code data-hl>$router-&gt;get(&#x27;/equipements/{id}/pdf&#x27;, [EquipementController::class, &#x27;pdf&#x27;]);</code></pre><p class="file">src/Controller/EquipementController.php (ajout en haut, sous les autres use)</p><pre class="code "><code data-hl>use Dompdf\Dompdf;   // la classe chargée par lib/dompdf/autoload.inc.php</code></pre><p class="file">src/Controller/EquipementController.php · pdf() (ajout, sous store())</p><pre class="code "><code data-hl>    // GET /equipements/{id}/pdf : la fiche de l&#x27;équipement en PDF (séance 7, notion 05)
-    public function pdf(int $id): void
-    {
-        $equipement = $this-&gt;equipements-&gt;find($id);
-        if ($equipement === null) {
-            $this-&gt;introuvable();
-            return;
-        }
-
-        // Le HTML du PDF vient d&#x27;une vue, comme le mail : capturer() le rend sous forme de texte
-        $photo = $this-&gt;cheminPhoto($id);
-        $html = $this-&gt;capturer(&#x27;equipement/pdf&#x27;, [
-            &#x27;equipement&#x27; =&gt; $equipement,
-            &#x27;photo&#x27; =&gt; is_file($photo) ? $photo : null,   // le fichier de la photo, ou null s&#x27;il n&#x27;y en a pas
-        ]);
-
-        $pdf = new Dompdf();
-        $pdf-&gt;loadHtml($html);
-        $pdf-&gt;setPaper(&#x27;A4&#x27;);
-        $pdf-&gt;render();
-        // Attachment =&gt; false : le PDF s&#x27;ouvre dans le navigateur au lieu d&#x27;être téléchargé
-        $pdf-&gt;stream(&#x27;fiche-&#x27; . $equipement-&gt;getReference() . &#x27;.pdf&#x27;, [&#x27;Attachment&#x27; =&gt; false]);
-    }</code></pre><p class="file">templates/equipement/pdf.php</p><pre class="code "><code data-hl>&lt;?php
-// La fiche PDF d&#x27;un équipement. Variables : $equipement, $photo (le fichier de la photo, ou null).
-// Pas de layout : un document HTML complet, que Dompdf transforme en PDF.
-?&gt;
-&lt;!doctype html&gt;
-&lt;html lang=&quot;fr&quot;&gt;
-&lt;head&gt;
-&lt;meta charset=&quot;utf-8&quot;&gt;
-&lt;style&gt;
-  body { font-family: &quot;DejaVu Sans&quot;, sans-serif; color: #16181d; font-size: 14px; }
-  h1 { color: #2563eb; }
-  td { padding: 6px 12px; border-bottom: 1px solid #ccc; }
-  .photo { width: 300px; margin-bottom: 16px; }
-&lt;/style&gt;
-&lt;/head&gt;
-&lt;body&gt;
-  &lt;h1&gt;Matériothèque · fiche équipement&lt;/h1&gt;
-  &lt;?php if ($photo !== null): ?&gt;
-    &lt;?php // La photo, encodée en base64 DANS le document : Dompdf n&#x27;a pas de fichier à aller chercher ?&gt;
-    &lt;img class=&quot;photo&quot; src=&quot;data:image/jpeg;base64,&lt;?= base64_encode(file_get_contents($photo)) ?&gt;&quot; alt=&quot;&quot;&gt;
-  &lt;?php endif; ?&gt;
-  &lt;table&gt;
-    &lt;tr&gt;&lt;td&gt;&lt;b&gt;Référence&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;?= e($equipement-&gt;getReference()) ?&gt;&lt;/td&gt;&lt;/tr&gt;
-    &lt;tr&gt;&lt;td&gt;&lt;b&gt;Libellé&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;?= e($equipement-&gt;getLibelle()) ?&gt;&lt;/td&gt;&lt;/tr&gt;
-    &lt;tr&gt;&lt;td&gt;&lt;b&gt;Type&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;?= e($equipement-&gt;type()) ?&gt;&lt;/td&gt;&lt;/tr&gt;
-    &lt;tr&gt;&lt;td&gt;&lt;b&gt;Durée maximale&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;?= $equipement-&gt;dureeMaxJours() ?&gt; jours&lt;/td&gt;&lt;/tr&gt;
-    &lt;tr&gt;&lt;td&gt;&lt;b&gt;État&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;?= $equipement-&gt;estDisponible() ? &#x27;Disponible&#x27; : &#x27;Sorti&#x27; ?&gt;&lt;/td&gt;&lt;/tr&gt;
-  &lt;/table&gt;
-  &lt;p&gt;Document édité le &lt;?= date(&#x27;d/m/Y&#x27;) ?&gt;.&lt;/p&gt;
-&lt;/body&gt;
-&lt;/html&gt;</code></pre><p class="tuto-test"><b>Vérifier :</b> <code>/equipements/1/pdf</code> affiche la fiche en PDF ; celle d’un équipement ajouté avec une photo la montre ; <code>/equipements/999/pdf</code> → la page 404.</p><div class="tuto-panne"><b>En cas de problème :</b> « Failed opening required '…/lib/dompdf/autoload.inc.php' » : le dézippage a créé un dossier de trop (par exemple <code>lib/dompdf-3.1.4/dompdf/</code>) ; il faut exactement <code>lib/dompdf/autoload.inc.php</code>. « Class "Dompdf\Dompdf" not found » : la ligne <code>require</code> de <code>public/index.php</code> manque. « Class "App\Controller\Dompdf" not found » : c’est la ligne <code>use Dompdf\Dompdf;</code> qui manque, et PHP cherche la classe à côté du contrôleur. La photo manque dans le PDF : vérifiez <code>'photo' =&gt; …</code> dans <code>pdf()</code>.</div>
-</article>
-<article class="tile s4 tuto-etape">
-  <div class="tile-head"><span class="tuto-num">15</span><div><p class="eyebrow">Étape 15</p><h3 class="section-title sm">Le bilan</h3></div></div>
-  <div class="tuto-texte">La Matériothèque réunit maintenant toute la séance, rangée selon le MVC : le SQL dans les repositories (la recherche, les comptes) ; la session dans <code>Auth</code> ; les images dans le service <code>EnvoiImage</code>, utilisé deux fois ; le mail dans <code>EnvoiMail</code> et une vue ; le PDF dans une vue, fabriquée par <code>capturer()</code> comme le mail. Et les deux réflexes de la notion 01 partout : chaque formulaire POST a son jeton, chaque texte affiché passe par <code>e()</code>, jusque dans le mail et le PDF. Le tout sans Composer : un chargeur de classes d’une dizaine de lignes (<code>spl_autoload_register()</code>), le <code>.env</code> lu par <code>parse_ini_file()</code>, Dompdf dézippé dans <code>lib/</code>. Composer n’apporte rien au MVC : il automatise ces trois tâches, et gère en plus les versions et les mises à jour des bibliothèques.</div>
+  <div class="tile-head"><span class="tuto-num">14</span><div><p class="eyebrow">Étape 14</p><h3 class="section-title sm">Le bilan</h3></div></div>
+  <div class="tuto-texte">La Matériothèque réunit toute la séance, rangée selon le MVC : le SQL dans les repositories (la recherche, les comptes) ; la session dans <code>Auth</code> ; les images dans le service <code>EnvoiImage</code>, utilisé deux fois ; le mail dans <code>EnvoiMail</code> et une vue ; le PDF dans une vue, fabriquée par <code>capturer()</code> comme le mail. Et les deux réflexes de la notion 01 partout : chaque formulaire POST a son jeton, chaque texte affiché passe par <code>e()</code>, jusque dans le mail et le PDF. Le tout sans Composer : un chargeur de classes d’une dizaine de lignes (<code>spl_autoload_register()</code>), le <code>.env</code> lu par <code>parse_ini_file()</code>, Dompdf dézippé dans <code>lib/</code>. Composer n’apporte rien au MVC : il automatise ces trois tâches, et gère en plus les versions et les mises à jour des bibliothèques.</div>
   <p class="file">Fiche · les formulaires du fil rouge</p><pre class="code "><code>Formulaire         Méthode  Jeton  Réservé  Champs                        Où
 Recherche          GET      non    non      texte, liste, case            equipement/index.php → index()
 Ajout              POST     oui    oui      texte, liste, case, fichier   equipement/form.php  → store()
@@ -5613,22 +6330,22 @@ Photo de profil    POST     oui    oui      fichier                       compte
 (à faire) Prêt     POST     oui    oui      liste d&#x27;emprunteurs, date     voir « Pour aller plus loin »</code></pre>
 </article>
     
-    <div class="tile s4 corrige-tile"><div class="corrige-formateur"><p class="label">Notes formateur · les tests du tutoriel</p><p class="file">Terminal (le serveur pendant les tests)</p><pre class="code on-tint"><code>[200]: GET /equipements                   étape 1 : sans Composer
+    <div class="tile s4 corrige-tile"><div class="corrige-formateur"><p class="label">Notes formateur · les tests du tutoriel</p><p class="file">Terminal (le serveur pendant les tests)</p><pre class="code on-tint"><code>[200]: GET /equipements                   le site, construit depuis un dossier vide
 [200]: GET /equipements?texte=mac
 [200]: GET /equipements?type=micro
-[422]: POST /equipements                  faux JPEG
-[302]: POST /equipements                  avec photo
 [422]: POST /connexion                    mauvais mot de passe
 [302]: GET /equipements/nouveau           déconnecté : vers /connexion
 [302]: POST /connexion                    Nadia : vers /equipements
 [403]: POST /deconnexion                  sans jeton
+[422]: POST /equipements                  faux JPEG
+[302]: POST /equipements                  avec photo
 [200]: GET /compte                        le tableau de bord
 [422]: POST /compte                       l’adresse de Karim
 [302]: POST /compte                       « Nadia B. »
 [422]: POST /compte/avatar                sans fichier
 [302]: POST /compte/avatar                une vraie photo
 [200]: GET /equipements/6/pdf             avec la photo
-[404]: GET /equipements/999/pdf</code></pre><p class="note">Tutoriel rejoué étape par étape sur une copie de la Matériothèque de la séance 6, sans <code>vendor/</code> ni <code>composer.json</code> (PHP 8.4, MySQL 9.1, un faux Mailpit, Dompdf 3.1.4 dézippé dans <code>lib/</code> depuis l’archive de la notion 05) : 104 vérifications conformes, dont le site sans Composer dès l’étape 1, le chargeur qui ne charge que les classes utiles, l’injection SQL sans effet, le changement d’identifiant de session à la connexion, la miniature à 600 px et l’avatar à 200 px, le mail parti à l’ancienne adresse et la photo dans le PDF. Pendant les tests, le serveur a été lancé avec <code>-d opcache.enable=0</code> : avec OPcache (activé sur WAMP), un fichier modifié peut être relu jusqu’à 2 secondes plus tard. Prévoir <code>dompdf-3.1.4.zip</code> sur une clé USB si le réseau de l’école bloque GitHub.</p></div></div>
+[404]: GET /equipements/999/pdf</code></pre><p class="note">Projet construit deux fois en écrivant les fichiers de la page : depuis un dossier vide (étapes 1 à 12), puis depuis la correction de la séance 6 au point de reprise (étapes 5 à 12), sans <code>vendor/</code> ni <code>composer.json</code> (PHP 8.4, MySQL 9.1, un faux Mailpit, Dompdf 3.1.4 dézippé dans <code>lib/</code> depuis l’archive de la notion 05) : 195 vérifications conformes. Les fichiers des étapes 1 à 4 sont identiques à ceux de la correction de la séance 6 ; chaque fichier se relit sans erreur (<code>php -l</code>) ; les deux constructions passent le même tour complet (injection SQL sans effet, changement d’identifiant de session, miniature à 600 px et avatar à 200 px, mail à l’ancienne adresse, photo dans le PDF), et les messages des encadrés « En cas de problème » ont été provoqués. Pendant les tests, le serveur a été lancé avec <code>-d opcache.enable=0</code> : avec OPcache (activé sur WAMP), un fichier modifié peut être relu jusqu’à 2 secondes plus tard. Prévoir <code>dompdf-3.1.4.zip</code> sur une clé USB si le réseau de l’école bloque GitHub.</p></div></div>
   </div>
 </details><details class="sub" open>
   <summary><span class="sum-ico t-mint" aria-hidden="true"><svg class="ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><path d="M4 22v-7"/></svg></span>Synthèse 2 · TP mini-application : l’inscription à un atelier<span class="chev" aria-hidden="true"></span></summary>
