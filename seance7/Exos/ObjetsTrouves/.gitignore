@@ -1,0 +1,5 @@
+# Ne jamais partager les accès à la base
+.env
+
+# Les photos envoyées par les visiteurs
+/public/photos/

@@ -1,0 +1,16 @@
+body { font-family: system-ui, sans-serif; max-width: 760px; margin: 24px auto; padding: 0 16px; background: #faf7f2; color: #2b2118; }
+.entete { display: flex; justify-content: space-between; align-items: center; gap: 16px; background: #fff; padding: 14px 20px; border-radius: 14px; }
+.logo { font-weight: 800; text-decoration: none; color: #7c3f12; }
+nav { display: flex; gap: 16px; }
+a { color: #9a4a12; }
+table { border-collapse: collapse; background: #fff; border-radius: 12px; }
+td { padding: 8px 16px; border-bottom: 1px solid #eee3d6; }
+.etat { display: inline-block; background: #fff1dc; padding: 4px 12px; border-radius: 999px; font-weight: 600; }
+.formulaire { display: grid; gap: 6px; background: #fff; padding: 20px; border-radius: 12px; }
+.formulaire label { font-weight: 600; margin-top: 8px; }
+.formulaire input, .formulaire select, .formulaire textarea { font: inherit; padding: 8px 10px; border: 1.5px solid #d9c8b4; border-radius: 8px; }
+.erreur { color: #b91c1c; margin: 0; font-size: 14px; }
+.alerte { background: #ffe8e6; color: #991b1b; padding: 10px 16px; border-radius: 12px; }
+.discret { font-size: 13px; color: #6b5a49; }
+button, .bouton { font: inherit; font-weight: 700; padding: 10px 18px; border-radius: 999px; border: 0; background: #7c3f12; color: #fff; cursor: pointer; text-decoration: none; display: inline-block; }
+footer { margin-top: 32px; font-size: 13px; color: #6b5a49; }

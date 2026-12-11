@@ -1,0 +1,25 @@
+/* Les objets trouvés : un formulaire, puis la liste en cartes */
+
+/* La page : centrée, 860 pixels de large au plus */
+body { font-family: system-ui, sans-serif; max-width: 860px; margin: 24px auto; padding: 0 16px; background: #f4f5f7; color: #16181d; }
+
+/* Le formulaire : une grille d'une colonne, chaque élément sous le précédent */
+.formulaire { display: grid; gap: 6px; max-width: 520px; background: #fff; padding: 20px; border-radius: 14px; }
+.formulaire label { font-weight: 600; margin-top: 8px; }
+/* font: inherit : les champs reprennent la police de la page (sinon, le navigateur en impose une autre) */
+.formulaire input, .formulaire select { font: inherit; padding: 8px 10px; border: 1.5px solid #cbd5e1; border-radius: 8px; background: #fff; }
+/* justify-self: start : le bouton garde sa largeur au lieu de s'étirer sur toute la grille */
+button { justify-self: start; margin-top: 12px; font: inherit; font-weight: 700; padding: 10px 18px; border: 0; border-radius: 999px; background: #16181d; color: #fff; cursor: pointer; }
+
+/* Les messages : erreur sous un champ, remerciement après un ajout, ce que PHP a reçu (étape 3) */
+.erreur { color: #b91c1c; margin: 0; font-size: 14px; }
+.flash { background: #e2f6ea; color: #14532d; padding: 10px 16px; border-radius: 12px; font-weight: 600; }
+.recu { background: #fff; padding: 12px 16px; border-radius: 12px; overflow-x: auto; font-size: 13px; }
+
+/* La liste : autant de colonnes de 200 pixels (au moins) que la largeur le permet */
+.objets { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 16px; }
+.objet { background: #fff; border-radius: 14px; overflow: hidden; }
+/* Toutes les miniatures au même format 4/3 ; object-fit: cover recadre sans déformer */
+.objet img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.objet h3 { font-size: 16px; margin: 10px 12px 2px; }
+.objet p { margin: 0 12px 12px; color: #4a5060; font-size: 14px; }

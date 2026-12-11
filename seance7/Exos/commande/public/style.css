@@ -1,0 +1,31 @@
+/* Commande à emporter : la connexion, le formulaire de commande, la page de remerciement */
+
+/* La page : centrée, 640 pixels de large au plus */
+body { font-family: system-ui, sans-serif; max-width: 640px; margin: 24px auto; padding: 0 16px; background: #f4f5f7; color: #16181d; }
+
+/* Le formulaire : une grille d'une colonne, chaque élément sous le précédent */
+.formulaire { display: grid; gap: 6px; background: #fff; padding: 20px; border-radius: 14px; }
+/* > label : seulement les étiquettes placées directement dans le formulaire (pas celles de la carte) */
+.formulaire > label { font-weight: 600; margin-top: 8px; }
+.formulaire input, .formulaire select { font: inherit; padding: 8px 10px; border: 1.5px solid #cbd5e1; border-radius: 8px; background: #fff; }
+
+/* La carte : un cadre (fieldset) et son titre (legend) */
+fieldset { border: 1.5px solid #cbd5e1; border-radius: 12px; padding: 8px 14px 12px; margin: 0; }
+legend { font-weight: 700; padding: 0 6px; }
+/* Une ligne par article : le libellé à gauche, la quantité à droite (space-between) */
+.article { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 6px 0; border-bottom: 1px solid #eef0f3; }
+.article input { width: 72px; }
+.article small { color: #4a5060; }
+
+button { justify-self: start; margin-top: 12px; font: inherit; font-weight: 700; padding: 10px 18px; border: 0; border-radius: 999px; background: #16181d; color: #fff; cursor: pointer; }
+
+/* Les messages, le message « flash » de la connexion, et l'encadré de merci.php */
+.erreur { color: #b91c1c; margin: 4px 0 0; font-size: 14px; }
+.flash { background: #e2f6ea; color: #14532d; padding: 10px 16px; border-radius: 12px; font-weight: 600; }
+.carte { background: #e2f6ea; color: #14532d; padding: 12px 16px; border-radius: 12px; font-size: 18px; }
+
+/* Le bandeau du membre connecté : le prénom à gauche, « Se déconnecter » à droite */
+.membre { display: flex; justify-content: space-between; align-items: center; gap: 12px; background: #fff; padding: 8px 8px 8px 16px; border-radius: 999px; }
+.membre button { margin-top: 0; padding: 6px 14px; background: #fff; color: #16181d; border: 1.5px solid #cbd5e1; }
+/* L'adresse qui recevra le récapitulatif, sous le créneau */
+.destinataire { margin: 12px 0 0; color: #4a5060; }

@@ -1,0 +1,35 @@
+/* Mise en page simple de la Matériothèque */
+body { font-family: system-ui, sans-serif; max-width: 820px; margin: 40px auto; padding: 0 20px; color: #16181d; background: #eceef2; }
+h1 { margin-bottom: 4px; }
+h2 { margin-top: 32px; }
+.date { color: #5b6270; margin-top: 0; }
+table { width: 100%; border-collapse: collapse; background: #fff; border-radius: 12px; overflow: hidden; }
+th, td { text-align: left; padding: 10px 14px; border-bottom: 1px solid #e3e6eb; }
+th { background: #e8efff; }
+.badge { display: inline-block; padding: 3px 10px; border-radius: 999px; font-size: 14px; font-weight: 600; }
+.disponible, .en_cours { background: #e2f6ea; color: #14532d; }
+.sorti { background: #ffeede; color: #7c2d12; }
+.en_retard { background: #ffe8e6; color: #991b1b; }
+.refus li { background: #fff; padding: 8px 14px; margin-bottom: 6px; border-radius: 10px; list-style: none; }
+.refus { padding: 0; }
+
+/* Séance 6 : l'en-tête, le menu et la fiche */
+a { color: #1d4ed8; }
+.entete { display: flex; align-items: center; justify-content: space-between; gap: 16px; background: #fff; padding: 14px 20px; border-radius: 14px; }
+.logo { font-weight: 800; text-decoration: none; color: #16181d; }
+nav { display: flex; gap: 16px; }
+.fiche { display: grid; grid-template-columns: 180px 1fr; gap: 8px 16px; background: #fff; padding: 16px 20px; border-radius: 12px; }
+.fiche dt { font-weight: 700; }
+.fiche dd { margin: 0; }
+
+/* Les formulaires et les messages */
+.flash { background: #e2f6ea; color: #14532d; padding: 10px 16px; border-radius: 12px; font-weight: 600; }
+.alerte { background: #ffe8e6; color: #991b1b; padding: 10px 16px; border-radius: 12px; }
+.formulaire { display: grid; gap: 6px; max-width: 480px; background: #fff; padding: 20px; border-radius: 12px; }
+.formulaire label { font-weight: 600; margin-top: 8px; }
+.formulaire input, .formulaire select { font: inherit; padding: 8px 10px; border: 1.5px solid #cbd5e1; border-radius: 8px; }
+.formulaire fieldset { border: 1.5px dashed #cbd5e1; border-radius: 10px; display: grid; gap: 6px; }
+.erreur { color: #b91c1c; margin: 0; font-size: 14px; }
+.actions { display: flex; gap: 12px; align-items: center; margin-top: 16px; }
+button, .bouton { font: inherit; font-weight: 700; padding: 8px 16px; border-radius: 999px; border: 0; background: #16181d; color: #fff; cursor: pointer; text-decoration: none; }
+button.danger { background: #b91c1c; }
